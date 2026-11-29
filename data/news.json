@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T19:59:32.058Z",
+  "generated_at": "2026-11-29T07:23:45.115Z",
   "source_status": {
     "iksurfmag": "ok",
     "windsurf_uk": "ok",
@@ -8,6 +8,19 @@
     "google_surf": "ok"
   },
   "items": [
+    {
+      "id": "c1ec6d3a5e43",
+      "source": "windsurf_uk",
+      "source_name": "Windsurf Magazine",
+      "title": "PLAYLISTS OF THE PRO’S: MACIEK RUTKOWSKI",
+      "snippet": "PLAYLISTS OF THE PRO'S: MACIEK RUTKOWSKI PLAYLISTS OF THE PRO’S: MACIEK RUTKOWSKI You’re sitting on the beach, anxiously waiting for your next heat. The sun’s…",
+      "url": "https://www.windsurf.co.uk/playlists-of-the-pros-maciek-rutkowski/",
+      "date": "2026-11-29T06:00:00.000Z",
+      "image": "https://www.windsurf.co.uk/wp-content/uploads/2026/07/FV26_sl_POL23_01599-copy-800x600.jpg",
+      "tags": [
+        "wind"
+      ]
+    },
     {
       "id": "c50d4d6d0127",
       "source": "iksurfmag",
@@ -97,6 +110,18 @@
       ]
     },
     {
+      "id": "b8309dd5593f",
+      "source": "google_surf",
+      "source_name": "Google News: Surfing",
+      "title": "Highlights: Surf City El Salvador World Junior Championships 2026 - Day 3 - World Surf League",
+      "snippet": "Highlights: Surf City El Salvador World Junior Championships 2026 - Day 3 World Surf League",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNTzNINWpybmVndXNNVzNRdVNGYWxxSVlscFQ1U1VaX1NPU2M3MUI1WDBGZExIR3RXTW5heFh0SkdfczRZWmJxM1ctN2FuR1V3amtfUmxHRl9RZllRWWI0TFpWQlpnZ1ZrY2lzNTU2RDFkWjlqaDk3LURZTTAyT0N5a1loQS1KZS1UdzNPbkM1WjQzaFEtUW5ZMjJTYVZPbTY5dl9rdEVMOUktdnZfc2FvejZkMnhCQQ?oc=5",
+      "date": "2026-11-27T22:40:23.000Z",
+      "tags": [
+        "surf"
+      ]
+    },
+    {
       "id": "9fc404cc24c5",
       "source": "google_surf",
       "source_name": "Google News: Surfing",
@@ -109,15 +134,15 @@
       ]
     },
     {
-      "id": "dab893610f7f",
-      "source": "google_wing",
-      "source_name": "Google News: Wing Foil",
-      "title": "Mubadala and SailGP bring wing foiling to Abu Dhabi students - Live Sail Die",
-      "snippet": "Mubadala and SailGP bring wing foiling to Abu Dhabi students Live Sail Die",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQcjYwWmRmc2xMMHlDMzJ3Vm9jT1BwTERvMUw5amxJa3QyZW9pRktRYkYta2hlWEtUR21TMXRvRlFRNklMOHpYQUZ3MDdZSWcxRE4ybDF2MmFJbjFLWF9wcV9Nb283LWRMc0hSWFZUSkU5eHpRNEZFZ0dsbjBzRHJHcHVXd2h5WnkzS2c4TW1rdDBPdzVvSWc?oc=5",
-      "date": "2026-11-27T19:58:12.000Z",
+      "id": "7e970f210b59",
+      "source": "google_surf",
+      "source_name": "Google News: Surfing",
+      "title": "Round of 16: Alana Lopez's surging form takes her to World Junior Championships Quarterfinals at La Bocana - World Surf League",
+      "snippet": "Round of 16: Alana Lopez's surging form takes her to World Junior Championships Quarterfinals at La Bocana World Surf League",
+      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOQzExTThMZVVReHhRSU1KQmJidzFmLVpwQ1ZlZFBjblN6UlVuZkhPazlSNi14aG1xSlFvR3lGNHVSaUtHdWZoUVV1SXZBaXRnS1EtbnNDMGFnaWVBNGYwbFJDR1NFa0IwYjdUN3Q1WC1XWm94Wjdsam9JbXBYNHpLUUIwWmc4M2lCczVHYXhKMTVZQU8xdWh0YkhjQlo0ME5EMXZTOGNfM2RhSmwwQk1xTHk1VnBSbjJrSTN2c3RTNUpxdVowM0dFT2YwRHpuYTZLb0ZYSGNfbHNmYnBZWERj?oc=5",
+      "date": "2026-11-27T19:22:00.000Z",
       "tags": [
-        "wing"
+        "surf"
       ]
     },
     {
@@ -131,6 +156,18 @@
       "image": "https://www.iksurfmag.com/wp-content/uploads/2026/11/maxresdefault-104.jpg",
       "tags": [
         "kite"
+      ]
+    },
+    {
+      "id": "e504473e8656",
+      "source": "google_surf",
+      "source_name": "Google News: Surfing",
+      "title": "Round of 16: Darcy Dwyer's decimating backhand takes him to Surf City World Junior Championships Quarters - World Surf League",
+      "snippet": "Round of 16: Darcy Dwyer's decimating backhand takes him to Surf City World Junior Championships Quarters World Surf League",
+      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPdF9ZUzZpcE9SczNsQ21ld2NjTUdZeEdjTll4R2lfMjM1YXBZclFibml0Y1Jqb2lQMkNlRlFEUW9ReW9UYUZfRWhFZ0Z6VHl0VjlYQ1BST2VUeWVZR1NtcXNsUzBIQm5xUllTTjNmY19PbVdTc3hmNmNDUUQzbFRmdGttLUJrRDQ1MGlVVFhkeFpoWEdUWC1OVlQtbDNOaDRMRnRQMW5JZGxvWXFuNFpJalVkS1ZVQUJUOFpRalAtZUxtOXVlV2ZfVlJvN1hFRUhhbmtvcVdUVHA2MUhnOHV5aWVR?oc=5",
+      "date": "2026-11-27T17:31:09.000Z",
+      "tags": [
+        "surf"
       ]
     },
     {
@@ -160,15 +197,15 @@
       ]
     },
     {
-      "id": "ee39b1292bc6",
-      "source": "google_kite",
-      "source_name": "Google News: Kitesurfing",
-      "title": "Red Bull King of the Air 2025 Italy Qualifier: Event info - Red Bull",
-      "snippet": "Red Bull King of the Air 2025 Italy Qualifier: Event info Red Bull",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPYzA4WVpXcUpoQ3BCWDY5TUN1bmZkOEVHUjhlSWc3SEUzcmlPQmdBU1VwejJwM2YzYnREWGNfNnBKMEdkaEhYLTVOWEtlb0ZVNXJLOFdsel9BQ3d5aWo5VkZxcmFsY3RhWEhvN0F2eFFXbkFMbjZLSzRXMkg0bFQ3dEhtU3R3YWpvRkE?oc=5",
-      "date": "2026-11-27T11:51:14.000Z",
+      "id": "6b84ad4b3824",
+      "source": "google_wing",
+      "source_name": "Google News: Wing Foil",
+      "title": "Mubadala and SailGP make waves in Abu Dhabi classrooms as thousands of students discover wing foiling - SailGP",
+      "snippet": "Mubadala and SailGP make waves in Abu Dhabi classrooms as thousands of students discover wing foiling SailGP",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNZkZXOVZHNzFQVmNPNU4zMDdvVWp3RzdzeWxxVjl3OWNUTkNnV0ExQXVVdFFMMlpWa1JaLUFrMWdFM0E5N0hucDJlV2lkeGFDSHJvREhKR2dJSUdkYnJyOWtTUUI5aGJMU2JZc1RkYzVfSkQ2ZE5Yc1NCMWJlbUlxams4eVpRbUY1U2FPQldKd2VsUzNXbE1RYkZ1TQ?oc=5",
+      "date": "2026-11-27T11:11:15.000Z",
       "tags": [
-        "kite"
+        "wing"
       ]
     },
     {
@@ -273,18 +310,6 @@
       ]
     },
     {
-      "id": "e7ce7eb98657",
-      "source": "google_kite",
-      "source_name": "Google News: Kitesurfing",
-      "title": "Red Bull KOTA 2025 Demark Qualifier: Kitesurfers - Red Bull",
-      "snippet": "Red Bull KOTA 2025 Demark Qualifier: Kitesurfers Red Bull",
-      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOV3A1NUpRY3U2eWlfMEFud3BzbEZ1dy1tTi0xckZ0eU1SVVVvZ0M3aTZmc3ppMTNjOVI3eHp6MVNrbEVlZFRxNFRZMTltMW4zcVhIQTBycTNVdEItMmZhWVRCVEVwWTAzMl9IVXhWRGJ0T3NvU2RTbE5HN2NFeDF3dUZYRjNiQTNaU2d6aFFuQ1dTRDNCVWU1bHJvMmVudDBxRF8zcFI3ZEc5SXViQ0JtNnJTMS1QYm4yTGVGMGhaS0szTTFfRjlFLXR6cVlJMzlM?oc=5",
-      "date": "2026-11-26T08:49:59.000Z",
-      "tags": [
-        "kite"
-      ]
-    },
-    {
       "id": "5fd8b5508274",
       "source": "google_kite",
       "source_name": "Google News: Kitesurfing",
@@ -356,31 +381,6 @@
       "date": "2026-11-25T21:57:52.000Z",
       "tags": [
         "surf"
-      ]
-    },
-    {
-      "id": "daeeff4f3aba",
-      "source": "google_kite",
-      "source_name": "Google News: Kitesurfing",
-      "title": "Red Bull King of the Air 2025 Spain Qualifier: Event info - Red Bull",
-      "snippet": "Red Bull King of the Air 2025 Spain Qualifier: Event info Red Bull",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPNUdTWTRUQS0ydzJJZ1VOVDM3Q0d0TllBSEF1QS1vYWlLaDBVVTRqYTJFV2V2aTVjUWhna1MzNVlPU2Ffa1dkQ0NvTVFaYlVGOTM0VlRXTS1Hb0Jza0RJRHNpclpKYlNkbjZNc012UXM4WmtpbnBKS0RhdkNUZGtoUzY1aG0zdENlcnc?oc=5",
-      "date": "2026-11-25T16:43:25.000Z",
-      "tags": [
-        "kite"
-      ]
-    },
-    {
-      "id": "3eeb31697ab6",
-      "source": "windsurf_uk",
-      "source_name": "Windsurf Magazine",
-      "title": "DUOTONE WARP_FOIL & FALCON_FOIL D/LAB",
-      "snippet": "DUOTONE WARP_FOIL & FALCON_FOIL D/LAB DUOTONE WARP_FOIL & FALCON_FOIL D/LAB With the 2026 foil racing season coming to an end, Duotone have some exciting new p…",
-      "url": "https://www.windsurf.co.uk/duotone-warp_foil-falcon_foil-d-lab/",
-      "date": "2026-11-25T11:39:53.000Z",
-      "image": "https://www.windsurf.co.uk/wp-content/uploads/2026/11/DTW27-Duotone-Warp_Foil-Jordy-Tenerife-2026-690-800x600.jpg",
-      "tags": [
-        "wind"
       ]
     }
   ]
