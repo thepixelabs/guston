@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T07:23:45.115Z",
+  "generated_at": "2026-11-29T20:29:06.749Z",
   "source_status": {
     "iksurfmag": "ok",
     "windsurf_uk": "ok",
@@ -8,6 +8,57 @@
     "google_surf": "ok"
   },
   "items": [
+    {
+      "id": "8bd4fd546ce0",
+      "source": "iksurfmag",
+      "source_name": "IKSURFMAG",
+      "title": "Sofa Session Series | 04 – Jeremy Burlando",
+      "snippet": "Kiteboarder Jeremy Burlando pulls up a seat on the WOO Sofa Session Series with Jett Bradshaw, at the beach in Cape Town. And it’s a special one: Jeremy is off…",
+      "url": "https://www.iksurfmag.com/kitesurfing-news/2026/11/sofa-session-series-04-jeremy-burlando/",
+      "date": "2026-11-29T15:00:00.000Z",
+      "image": "https://www.iksurfmag.com/wp-content/uploads/2026/11/maxresdefault-115.jpg",
+      "tags": [
+        "kite"
+      ]
+    },
+    {
+      "id": "4988f118f319",
+      "source": "iksurfmag",
+      "source_name": "IKSURFMAG",
+      "title": "ION Spectre & Riot Light Hard Shell Kite Harnesses Explained",
+      "snippet": "Which hard-shell kitesurfing harness fits you: the ION Riot Light or the ION Spectre? We take an in-depth look at ION’s newest hard-shell harnesses, covering f…",
+      "url": "https://www.iksurfmag.com/kitesurfing-news/2026/11/ion-spectre-riot-light-hard-shell-kite-harnesses-explained/",
+      "date": "2026-11-29T12:00:00.000Z",
+      "image": "https://www.iksurfmag.com/wp-content/uploads/2026/11/maxresdefault-110.jpg",
+      "tags": [
+        "kite"
+      ]
+    },
+    {
+      "id": "e0067687be49",
+      "source": "google_surf",
+      "source_name": "Google News: Surfing",
+      "title": "Australian SUP Titles: Ryan Claims Double Crown - Northern Rivers Times",
+      "snippet": "Australian SUP Titles: Ryan Claims Double Crown Northern Rivers Times",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQcS1YcHI4bzRSNU9sVWxlYi13ZTBhdE91TUFVZlB1VXh6dXltVDdNWkNGeEhldU9iaEkzN2Y0eDBiX2VtemJnaVlISDBvMGpjM2F3d08wV1FjMU1ZRXI0S0VuelptRjduTnV3R3JZbVRnVGVEc0g1NVdrTkZkdWJPck5iVVQ3UWExb1k1NUF1dGdtQ21JYy14OVhQZWJ1bEU1NVVXQmYxWGtOYTc3Tmg3R25NcU9pQQ?oc=5",
+      "date": "2026-11-29T09:07:49.000Z",
+      "tags": [
+        "surf"
+      ]
+    },
+    {
+      "id": "ff62584835fd",
+      "source": "iksurfmag",
+      "source_name": "IKSURFMAG",
+      "title": "Sofa Session Series | 02 – Lorenzo Casati",
+      "snippet": "20-year-old pro kiteboarder Lorenzo Casati pulls up a seat on the WOO Sofa Session Series with Jett Bradshaw, at the beach in Cape Town. How Lorenzo uses data…",
+      "url": "https://www.iksurfmag.com/kitesurfing-news/2026/11/sofa-session-series-02-lorenzo-casati/",
+      "date": "2026-11-29T09:00:00.000Z",
+      "image": "https://www.iksurfmag.com/wp-content/uploads/2026/11/maxresdefault-109.jpg",
+      "tags": [
+        "kite"
+      ]
+    },
     {
       "id": "c1ec6d3a5e43",
       "source": "windsurf_uk",
@@ -209,19 +260,6 @@
       ]
     },
     {
-      "id": "03f02094868f",
-      "source": "iksurfmag",
-      "source_name": "IKSURFMAG",
-      "title": "Sofa Session Series | 01 – Jamie Overbeek",
-      "snippet": "20-year-old pro kiteboarder Jamie Overbeek pulls up a seat on the WOO Sofa Session Series with Jett Bradshaw, at the beach in Cape Town. It starts with a round…",
-      "url": "https://www.iksurfmag.com/kitesurfing-news/2026/11/sofa-session-series-01-jamie-overbeek/",
-      "date": "2026-11-27T09:00:00.000Z",
-      "image": "https://www.iksurfmag.com/wp-content/uploads/2026/11/maxresdefault-101.jpg",
-      "tags": [
-        "kite"
-      ]
-    },
-    {
       "id": "73b90e2506dc",
       "source": "windsurf_uk",
       "source_name": "Windsurf Magazine",
@@ -232,18 +270,6 @@
       "image": "https://www.windsurf.co.uk/wp-content/uploads/2026/11/LISA-_WERMEISTER_00901-1-800x600.jpg",
       "tags": [
         "wind"
-      ]
-    },
-    {
-      "id": "72edd9752617",
-      "source": "google_kite",
-      "source_name": "Google News: Kitesurfing",
-      "title": "Hunt for missing kitesurfer, 62, resumes - The Daily Telegraph",
-      "snippet": "Hunt for missing kitesurfer, 62, resumes The Daily Telegraph",
-      "url": "https://news.google.com/rss/articles/CBMimwJBVV95cUxNbmRoWkVkdFJpOFlENjliY2wzdVhwZWUxS0VoWW1qNTRMeHNQSmRrRkZhWWFDVjdmelBiUGl0RW5Yd0ZIXzMzNVprMFVFV3RYWkpnQnN0b3QwVU9LcFJqaHlCOUQtWnNlMUNESFNOa19PcUpsVnVWWjUwYVp3SmYtNnJMdS1ZSi1RTm1XX0xXMHRYQ1lYVjZ0MHpGWXRSeVZlSFNmdWF3SnhVLUVoZlNsOXFWVGxINWpGaVpqeTFXVVQtRHAwYTdCRmtpTzRNdk1HNFppOXU0NDVZTUpqRjlEVWxGZG5NanJSX0FNOFhOZ0g3RGFNNFBWNXpKb1dGY1JDR0ZETzN1ZHBHQ2xNN3RrVWg4WERyQmNod3M0?oc=5",
-      "date": "2026-11-27T00:32:47.000Z",
-      "tags": [
-        "kite"
       ]
     },
     {
@@ -259,27 +285,13 @@
       ]
     },
     {
-      "id": "eb694a6e4d94",
-      "source": "iksurfmag",
-      "source_name": "IKSURFMAG",
-      "title": "That airtime looks unreal‍",
-      "snippet": "Thirty two meters of PURE stoke! The post That airtime looks unreal‍ first appeared on IKSURFMAG.",
-      "url": "https://www.iksurfmag.com/kitesurfing-news/2026/11/that-airtime-looks-unreal-2/",
-      "date": "2026-11-26T18:00:00.000Z",
-      "image": "https://www.iksurfmag.com/wp-content/uploads/2026/11/maxresdefault-100.jpg",
-      "tags": [
-        "kite"
-      ]
-    },
-    {
-      "id": "3040b06a7298",
-      "source": "iksurfmag",
-      "source_name": "IKSURFMAG",
-      "title": "Francesca going full send, as per usual! ‍ #bigair #mykonos #greece #kiteboarding",
-      "snippet": "Full send Francesca! The post Francesca going full send, as per usual! ‍ #bigair #mykonos #greece #kiteboarding first appeared on IKSURFMAG.",
-      "url": "https://www.iksurfmag.com/kitesurfing-news/2026/11/francesca-going-full-send-as-per-usual-bigair-mykonos-greece-kiteboarding/",
-      "date": "2026-11-26T15:00:00.000Z",
-      "image": "https://www.iksurfmag.com/wp-content/uploads/2026/11/maxresdefault-99.jpg",
+      "id": "192286664839",
+      "source": "google_kite",
+      "source_name": "Google News: Kitesurfing",
+      "title": "Fears grow for kitesurfer missing for 2 days - Geelong Advertiser",
+      "snippet": "Fears grow for kitesurfer missing for 2 days Geelong Advertiser",
+      "url": "https://news.google.com/rss/articles/CBMinwJBVV95cUxOV0dfdmRYbENuTV81b1k5Rm5VZHhfT3ZmeFo2RlVIamhIaFBxZGZLbS1YcEZjX1BqM2ptWkFHWnNPbTNPYlBhSWhVb1JoY185amdrSmM5SVhoRFQ3emlCckpNNWg2V19GeVF3azFzT1R1QksyR2UteTBHZl9FQTR5NmFMMmJIdHlNd0lHS2s5Mk9DeVF1YWEtdXE2SmJiZmctN2ozZ2ZNTUt2c01hR1RHZXJUQmlLWmg0Sm9nLUx1LUFReUt2YlRSN0VqUFlCZzliNUItdTVzLVdoRzcwalJ4Wm5YRXBGcTRfRXdLUEMtaTJoVU9peTlVZk44MC1tTFNKLXFMTEJ0eWh3Q2EzdEZWUDlKaXBBLWg1RDlXV05vdw?oc=5",
+      "date": "2026-11-26T17:51:11.000Z",
       "tags": [
         "kite"
       ]
@@ -298,37 +310,25 @@
       ]
     },
     {
-      "id": "c65aae30640a",
-      "source": "google_surf",
-      "source_name": "Google News: Surfing",
-      "title": "Dogs take over the waves at the UK surfing championship - Yahoo",
-      "snippet": "Dogs take over the waves at the UK surfing championship Yahoo",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOUWNnNXFwWVpQdHZOMUpTRXNqRVZwbXVhX3dGbmdEM3Vld1dzeWk4ZlhqLWxTekFzeGNvOUlROXdPYTBwdHVIajE3R3RqOEFqaW40QjJDSXl0NUVtTnFkWnRtbjZfdWxqNlNVS0JkbXV5azc0eUk0S1lNTTBnVjJ4YkEyc1htUQ?oc=5",
-      "date": "2026-11-26T09:00:00.000Z",
-      "tags": [
-        "surf"
-      ]
-    },
-    {
       "id": "5fd8b5508274",
       "source": "google_kite",
       "source_name": "Google News: Kitesurfing",
       "title": "Red Bull King of the Air 2026: Kiteboarding event info - Red Bull",
       "snippet": "Red Bull King of the Air 2026: Kiteboarding event info Red Bull",
       "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9Hd0x3ek1GZ0c4Q3d3ZFhtelJlbVJVS0QzZm5VRU5vYmRLN21DSENKdDJFNVFjYk5lM21XRFRVRi05NDBEWW5qc0U4R2JDS0pWRG5SYk40YURpTkxyc2tMQWxxNWxMZ08xMHRibmZR?oc=5",
-      "date": "2026-11-26T08:30:00.000Z",
+      "date": "2026-11-26T10:00:00.000Z",
       "tags": [
         "kite"
       ]
     },
     {
-      "id": "c05b687e48c6",
+      "id": "ec1d4127ac06",
       "source": "google_kite",
       "source_name": "Google News: Kitesurfing",
-      "title": "Red Bull King of the Air 2026 Final: Kiteboarding event info - Red Bull",
-      "snippet": "Red Bull King of the Air 2026 Final: Kiteboarding event info Red Bull",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxObzZWQWZrRkRsUEJod1psalRVdmJ3N0F1NHJVakdYTHhNNUpsQkd3djFqenVBQWxDaktMSnFMT3RoRGx0ZmdISHBlTHNTbFJ2ZVVLZmRyZ3VhYXFUellsanlzcE1zUnNMWGFTRVJveEZnbkY3NkZYcVFxcGRGMGR3NHBNc19MTHc4eUVpeTk2RnVLZUlUMU9qYmFMakJWamlJZmlVUlIxd0JDb0VfMXc?oc=5",
-      "date": "2026-11-26T08:00:00.000Z",
+      "title": "Red Bull King of the Air 2026: Kiteboarding event info - Red Bull",
+      "snippet": "Red Bull King of the Air 2026: Kiteboarding event info Red Bull",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNNmJ5aWRYMHlVUHhhT3hTa3RNMk84clNkWm10YjdOZXN5MGJXcWNCdWE4OHlaNVJFNzNoVkhOTVhVY0NSejRnekhyZ3VFZ2hzRk9zX1BaS1RlNDNkYzVmQTVfUUZFZmdNUkJCQURxNEtLRUVpU0kxRXFULVgtM01LNUhUcjVSRlJHM0VrMEJqVzNHYUxjQWRtNE1SUkdHUGU3?oc=5",
+      "date": "2026-11-26T08:13:37.000Z",
       "tags": [
         "kite"
       ]
@@ -360,18 +360,6 @@
       ]
     },
     {
-      "id": "5d6d9c765009",
-      "source": "google_kite",
-      "source_name": "Google News: Kitesurfing",
-      "title": "Fears grow for kitesurfer missing for 2 days - The Weekly Times",
-      "snippet": "Fears grow for kitesurfer missing for 2 days The Weekly Times",
-      "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxOQ2tVMlYxWDlEWmR3WWlxYTlNVC1WZV80WWJSMmZEbmZpNnU0SjJuRlZzb2Z1WjFXMndVSFgtd0plRWNadmY0YWlIQUVONXBNYmtvM0pkSDlickNIZlpfejlxX1NsUnlSb1RqVVFOUTJSbk1YRDV4X3I4aHBGWW1Ld0tQaFRwNG9yYTZNcVcwMjFacENXeGNFeHlSY0piV0lYck9OU3cwWnNCUU5hcXpMeVEtUlB1V0tJQ1E0V0I0SVFrVXQ0dUVwSWVXb0J3M1VtTnJ0U2VMOVFhRlExMExPTVhqWU5Ram5RSHlEcEN1WEUxbG1iNzFrVl9ldi1JWjYzOEJ1UFhrTHFndGdZd0NUWXJDYjVVUQ?oc=5",
-      "date": "2026-11-26T05:59:52.000Z",
-      "tags": [
-        "kite"
-      ]
-    },
-    {
       "id": "15042d5b54a6",
       "source": "google_surf",
       "source_name": "Google News: Surfing",
@@ -381,6 +369,19 @@
       "date": "2026-11-25T21:57:52.000Z",
       "tags": [
         "surf"
+      ]
+    },
+    {
+      "id": "3eeb31697ab6",
+      "source": "windsurf_uk",
+      "source_name": "Windsurf Magazine",
+      "title": "DUOTONE WARP_FOIL & FALCON_FOIL D/LAB",
+      "snippet": "DUOTONE WARP_FOIL & FALCON_FOIL D/LAB DUOTONE WARP_FOIL & FALCON_FOIL D/LAB With the 2026 foil racing season coming to an end, Duotone have some exciting new p…",
+      "url": "https://www.windsurf.co.uk/duotone-warp_foil-falcon_foil-d-lab/",
+      "date": "2026-11-25T11:39:53.000Z",
+      "image": "https://www.windsurf.co.uk/wp-content/uploads/2026/11/DTW27-Duotone-Warp_Foil-Jordy-Tenerife-2026-690-800x600.jpg",
+      "tags": [
+        "wind"
       ]
     }
   ]
