@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-11-29T14:59:40.169Z",
+  "generated_at": "2026-11-30T18:17:14.393Z",
   "source_status": {
-    "gka": "ok",
+    "gka": "failed",
     "wsl": "ok",
     "pwa": "ok",
     "gwa": "ok"
@@ -453,7 +453,7 @@
       "location": null,
       "country": "CL",
       "url": "https://www.pwaworldtour.com/events/detail/2026-chile-world-cup-1/",
-      "status": "live"
+      "status": "past"
     },
     {
       "id": "wsl-stop-no-12-banzai-pipeline-hawaii-usa",
