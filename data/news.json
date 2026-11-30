@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T20:29:06.749Z",
+  "generated_at": "2026-11-30T08:17:02.609Z",
   "source_status": {
     "iksurfmag": "ok",
     "windsurf_uk": "ok",
@@ -8,6 +8,44 @@
     "google_surf": "ok"
   },
   "items": [
+    {
+      "id": "90c8d78be401",
+      "source": "windsurf_uk",
+      "source_name": "Windsurf Magazine",
+      "title": "MORGAN NOIREAUX: THE PERFECT 10",
+      "snippet": "MORGAN NOIREAUX: THE PERFECT 10 MORGAN NOIREAUX: THE PERFECT 10 Morgan Noireaux saved the best for last in Chile, delivering a spectacular perfect 10 in the fi…",
+      "url": "https://www.windsurf.co.uk/morgan-noireaux-the-perfect-10/",
+      "date": "2026-11-30T07:18:18.000Z",
+      "image": "https://www.windsurf.co.uk/wp-content/uploads/2026/11/Z8D3303FishBowlDiaries-800x600.jpg",
+      "tags": [
+        "wind"
+      ]
+    },
+    {
+      "id": "22bd54c536d5",
+      "source": "google_surf",
+      "source_name": "Google News: Surfing",
+      "title": "Pipe '81: The Single Fin's Last Stand - Swellnet",
+      "snippet": "Pipe '81: The Single Fin's Last Stand Swellnet",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPd1F5eHFkNi1ha25YU3piSUFjSkF5WG02TS1FeG80RmJDT3FUSURNQ0VkRjF5dzEydkpLRjFCeWNnOVV4dnUtY0V0T05Qa09jbFdZclpMVFZtaDdIcF9wazg0X05vdlFMTW8wTnVtTndreDFrMWEzbEhTZGxZTl8xNzFoRTVWdGlXWWRIbXdDQk5DYlA3Y2lSZg?oc=5",
+      "date": "2026-11-30T02:47:16.000Z",
+      "tags": [
+        "surf"
+      ]
+    },
+    {
+      "id": "9b04e4f92787",
+      "source": "iksurfmag",
+      "source_name": "IKSURFMAG",
+      "title": "A wetsuit that’s as versatile as you are",
+      "snippet": "The Seek Core Wetsuit 💪 a wetsuit that’s as versatile as you are – no matter what your discipline or level. It has all the features you need at a price that w…",
+      "url": "https://www.iksurfmag.com/kitesurfing-news/2026/11/a-wetsuit-thats-as-versatile-as-you-are-2/",
+      "date": "2026-11-29T18:00:00.000Z",
+      "image": "https://www.iksurfmag.com/wp-content/uploads/2026/11/maxresdefault-112.jpg",
+      "tags": [
+        "kite"
+      ]
+    },
     {
       "id": "8bd4fd546ce0",
       "source": "iksurfmag",
@@ -32,18 +70,6 @@
       "image": "https://www.iksurfmag.com/wp-content/uploads/2026/11/maxresdefault-110.jpg",
       "tags": [
         "kite"
-      ]
-    },
-    {
-      "id": "e0067687be49",
-      "source": "google_surf",
-      "source_name": "Google News: Surfing",
-      "title": "Australian SUP Titles: Ryan Claims Double Crown - Northern Rivers Times",
-      "snippet": "Australian SUP Titles: Ryan Claims Double Crown Northern Rivers Times",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQcS1YcHI4bzRSNU9sVWxlYi13ZTBhdE91TUFVZlB1VXh6dXltVDdNWkNGeEhldU9iaEkzN2Y0eDBiX2VtemJnaVlISDBvMGpjM2F3d08wV1FjMU1ZRXI0S0VuelptRjduTnV3R3JZbVRnVGVEc0g1NVdrTkZkdWJPck5iVVQ3UWExb1k1NUF1dGdtQ21JYy14OVhQZWJ1bEU1NVVXQmYxWGtOYTc3Tmg3R25NcU9pQQ?oc=5",
-      "date": "2026-11-29T09:07:49.000Z",
-      "tags": [
-        "surf"
       ]
     },
     {
@@ -235,14 +261,13 @@
       ]
     },
     {
-      "id": "2b410454995a",
-      "source": "iksurfmag",
-      "source_name": "IKSURFMAG",
-      "title": "From Tarifa to Cape Town – Andalucía Takes Flight at King of the Air",
-      "snippet": "With the Red Bull King of the Air waiting period firmly on, the kiteboarding world is focused on South Africa right now. The world’s best big air riders, along…",
-      "url": "https://www.iksurfmag.com/kitesurfing-news/2026/11/from-tarifa-to-cape-town-andalucia-takes-flight-at-king-of-the-air/",
-      "date": "2026-11-27T12:00:00.000Z",
-      "image": "https://www.iksurfmag.com/wp-content/uploads/2026/11/04-andalucia-04-andalucia.jpg",
+      "id": "ee39b1292bc6",
+      "source": "google_kite",
+      "source_name": "Google News: Kitesurfing",
+      "title": "Red Bull King of the Air 2025 Italy Qualifier: Event info - Red Bull",
+      "snippet": "Red Bull King of the Air 2025 Italy Qualifier: Event info Red Bull",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPYzA4WVpXcUpoQ3BCWDY5TUN1bmZkOEVHUjhlSWc3SEUzcmlPQmdBU1VwejJwM2YzYnREWGNfNnBKMEdkaEhYLTVOWEtlb0ZVNXJLOFdsel9BQ3d5aWo5VkZxcmFsY3RhWEhvN0F2eFFXbkFMbjZLSzRXMkg0bFQ3dEhtU3R3YWpvRkE?oc=5",
+      "date": "2026-11-27T11:51:14.000Z",
       "tags": [
         "kite"
       ]
@@ -285,18 +310,6 @@
       ]
     },
     {
-      "id": "192286664839",
-      "source": "google_kite",
-      "source_name": "Google News: Kitesurfing",
-      "title": "Fears grow for kitesurfer missing for 2 days - Geelong Advertiser",
-      "snippet": "Fears grow for kitesurfer missing for 2 days Geelong Advertiser",
-      "url": "https://news.google.com/rss/articles/CBMinwJBVV95cUxOV0dfdmRYbENuTV81b1k5Rm5VZHhfT3ZmeFo2RlVIamhIaFBxZGZLbS1YcEZjX1BqM2ptWkFHWnNPbTNPYlBhSWhVb1JoY185amdrSmM5SVhoRFQ3emlCckpNNWg2V19GeVF3azFzT1R1QksyR2UteTBHZl9FQTR5NmFMMmJIdHlNd0lHS2s5Mk9DeVF1YWEtdXE2SmJiZmctN2ozZ2ZNTUt2c01hR1RHZXJUQmlLWmg0Sm9nLUx1LUFReUt2YlRSN0VqUFlCZzliNUItdTVzLVdoRzcwalJ4Wm5YRXBGcTRfRXdLUEMtaTJoVU9peTlVZk44MC1tTFNKLXFMTEJ0eWh3Q2EzdEZWUDlKaXBBLWg1RDlXV05vdw?oc=5",
-      "date": "2026-11-26T17:51:11.000Z",
-      "tags": [
-        "kite"
-      ]
-    },
-    {
       "id": "2da9c3ff587c",
       "source": "windsurf_uk",
       "source_name": "Windsurf Magazine",
@@ -310,13 +323,13 @@
       ]
     },
     {
-      "id": "5fd8b5508274",
+      "id": "e7ce7eb98657",
       "source": "google_kite",
       "source_name": "Google News: Kitesurfing",
-      "title": "Red Bull King of the Air 2026: Kiteboarding event info - Red Bull",
-      "snippet": "Red Bull King of the Air 2026: Kiteboarding event info Red Bull",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9Hd0x3ek1GZ0c4Q3d3ZFhtelJlbVJVS0QzZm5VRU5vYmRLN21DSENKdDJFNVFjYk5lM21XRFRVRi05NDBEWW5qc0U4R2JDS0pWRG5SYk40YURpTkxyc2tMQWxxNWxMZ08xMHRibmZR?oc=5",
-      "date": "2026-11-26T10:00:00.000Z",
+      "title": "Red Bull KOTA 2025 Demark Qualifier: Kitesurfers - Red Bull",
+      "snippet": "Red Bull KOTA 2025 Demark Qualifier: Kitesurfers Red Bull",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOV3A1NUpRY3U2eWlfMEFud3BzbEZ1dy1tTi0xckZ0eU1SVVVvZ0M3aTZmc3ppMTNjOVI3eHp6MVNrbEVlZFRxNFRZMTltMW4zcVhIQTBycTNVdEItMmZhWVRCVEVwWTAzMl9IVXhWRGJ0T3NvU2RTbE5HN2NFeDF3dUZYRjNiQTNaU2d6aFFuQ1dTRDNCVWU1bHJvMmVudDBxRF8zcFI3ZEc5SXViQ0JtNnJTMS1QYm4yTGVGMGhaS0szTTFfRjlFLXR6cVlJMzlM?oc=5",
+      "date": "2026-11-26T08:49:59.000Z",
       "tags": [
         "kite"
       ]
@@ -369,19 +382,6 @@
       "date": "2026-11-25T21:57:52.000Z",
       "tags": [
         "surf"
-      ]
-    },
-    {
-      "id": "3eeb31697ab6",
-      "source": "windsurf_uk",
-      "source_name": "Windsurf Magazine",
-      "title": "DUOTONE WARP_FOIL & FALCON_FOIL D/LAB",
-      "snippet": "DUOTONE WARP_FOIL & FALCON_FOIL D/LAB DUOTONE WARP_FOIL & FALCON_FOIL D/LAB With the 2026 foil racing season coming to an end, Duotone have some exciting new p…",
-      "url": "https://www.windsurf.co.uk/duotone-warp_foil-falcon_foil-d-lab/",
-      "date": "2026-11-25T11:39:53.000Z",
-      "image": "https://www.windsurf.co.uk/wp-content/uploads/2026/11/DTW27-Duotone-Warp_Foil-Jordy-Tenerife-2026-690-800x600.jpg",
-      "tags": [
-        "wind"
       ]
     }
   ]
