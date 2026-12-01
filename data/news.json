@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T08:17:02.609Z",
+  "generated_at": "2026-12-01T01:58:36.026Z",
   "source_status": {
     "iksurfmag": "ok",
     "windsurf_uk": "ok",
@@ -8,6 +8,94 @@
     "google_surf": "ok"
   },
   "items": [
+    {
+      "id": "9cb00b13f2c2",
+      "source": "google_kite",
+      "source_name": "Google News: Kitesurfing",
+      "title": "Kitesurfer's Impressive Aerial Trick Session Takes Painful Turn After One Landing Goes Horribly Wrong - Yahoo",
+      "snippet": "Kitesurfer's Impressive Aerial Trick Session Takes Painful Turn After One Landing Goes Horribly Wrong Yahoo",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQdEZ3SVNEcHozRmlCMGpwUTVhblc3Z2ZHaDRfWU40dGpSUzd3N2hTT3RWYW5kd1pjVlZCaFppcWs0LTI4UUU1ME0xVWU0RlpLWGlUWU5xYU9adjgxQ1pNeFVmMVN5M0VfNWpqcFNoTy1fVC1BTWo5Wk5EUkVPSTdOZjZDLXJwU254ZDlub1BDZW93M0YyVnFNcHpkNGlOZw?oc=5",
+      "date": "2026-11-30T19:00:43.000Z",
+      "tags": [
+        "kite"
+      ]
+    },
+    {
+      "id": "f6562e460efb",
+      "source": "iksurfmag",
+      "source_name": "IKSURFMAG",
+      "title": "Former World Champs in Mexican waters! #mexico #gkakiteworldtour #kiteboarding #gkafreestyle",
+      "snippet": "Mexican waters making moves! The post Former World Champs in Mexican waters! #mexico #gkakiteworldtour #kiteboarding #gkafreestyle first appeared on IKSURFMAG.",
+      "url": "https://www.iksurfmag.com/kitesurfing-news/2026/11/former-world-champs-in-mexican-waters-mexico-gkakiteworldtour-kiteboarding-gkafreestyle/",
+      "date": "2026-11-30T18:00:00.000Z",
+      "image": "https://www.iksurfmag.com/wp-content/uploads/2026/11/maxresdefault-118.jpg",
+      "tags": [
+        "kite"
+      ]
+    },
+    {
+      "id": "81d1664ac8b8",
+      "source": "iksurfmag",
+      "source_name": "IKSURFMAG",
+      "title": "Exploring the Welsh coastline with the #freeride crew. Check out the full video! #courtintheact",
+      "snippet": "Freeride heaven in Wales. The post Exploring the Welsh coastline with the #freeride crew. Check out the full video! #courtintheact first appeared on IKSURFMAG.",
+      "url": "https://www.iksurfmag.com/kitesurfing-news/2026/11/exploring-the-welsh-coastline-with-the-freeride-crew-check-out-the-full-video-courtintheact/",
+      "date": "2026-11-30T15:00:00.000Z",
+      "image": "https://www.iksurfmag.com/wp-content/uploads/2026/11/maxresdefault-117.jpg",
+      "tags": [
+        "kite"
+      ]
+    },
+    {
+      "id": "1fa504d5081f",
+      "source": "iksurfmag",
+      "source_name": "IKSURFMAG",
+      "title": "Sofa Session Series | 05 – Francesca Maini",
+      "snippet": "Kiteboarder Francesca pulls up a seat on the WOO Sofa Session Series with Jett Bradshaw, at the beach in Cape Town. How tracking kite angle and yank helps her…",
+      "url": "https://www.iksurfmag.com/kitesurfing-news/2026/11/sofa-session-series-05-francesca-maini/",
+      "date": "2026-11-30T12:00:00.000Z",
+      "image": "https://www.iksurfmag.com/wp-content/uploads/2026/11/maxresdefault-116.jpg",
+      "tags": [
+        "kite"
+      ]
+    },
+    {
+      "id": "0d8bceab79b3",
+      "source": "google_surf",
+      "source_name": "Google News: Surfing",
+      "title": "Home breaks hold the key as South West surfers chase Australian junior surfing glory - South Western Times",
+      "snippet": "Home breaks hold the key as South West surfers chase Australian junior surfing glory South Western Times",
+      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQTEpkUERYWHVHcHFSMTk5XzZuQ3dPOVg4YzBZWUdSZDI3aE1zUHhpVU9jX0ZsRklqdGxIdkE1T3JFTHpEN0hUaXZxQnpBbVliUks1aWlRaldMbnZVMGloU0JwRmdhLTdLeFd0eHJLNkJsSnlqR2pqLVNLY2J6S2JCWTNodmZIOGlsQ1hndTRCekxzTkxSSjkxbElSNUJpZEJLTTVJWXhzb3BmLTI3elhETi1RQ3dBMTRsdGJIUHh6RTZOLVhpR3otNlB6UnFmbldTRk94NVVSZzNPOGVpU0Y5aQ?oc=5",
+      "date": "2026-11-30T09:59:00.000Z",
+      "tags": [
+        "surf"
+      ]
+    },
+    {
+      "id": "f43df0f67647",
+      "source": "google_kite",
+      "source_name": "Google News: Kitesurfing",
+      "title": "King of the Air waits on Cape Town winds after competition gets green light - novanews.co.za",
+      "snippet": "King of the Air waits on Cape Town winds after competition gets green light novanews.co.za",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQbXcxZ2FoRzFDczl0SE9hSGl5WnBtUXFxNG1KcGxtc2FSMEIxam4xNkctbkJ0UzA3SURKSFdHOUhjSXdDaEQtZHNNZTJpUjdpTEJuUUVpRnRsWklnNlRjWkpNUHQwbzhVZG16NnJiS1Y3SGhiam1OS2FnSmxCVXJRbndhd25kdXI3Y2htSDdXZXpNNGctTUJLaGRrdFc5eW9sTE5RemJuQ04ya1pHQUxnaw?oc=5",
+      "date": "2026-11-30T09:54:45.000Z",
+      "tags": [
+        "kite"
+      ]
+    },
+    {
+      "id": "ec47c44c54ce",
+      "source": "iksurfmag",
+      "source_name": "IKSURFMAG",
+      "title": "Just cruising through the week",
+      "snippet": "Edgar Ulrich and Camille Losserand both wear the Amp Wetsuit. It comes in a wide variety – so you can find the one that fits you and your needs best. #kitesurf…",
+      "url": "https://www.iksurfmag.com/kitesurfing-news/2026/11/just-cruising-through-the-week/",
+      "date": "2026-11-30T09:00:00.000Z",
+      "image": "https://www.iksurfmag.com/wp-content/uploads/2026/11/maxresdefault-113.jpg",
+      "tags": [
+        "kite"
+      ]
+    },
     {
       "id": "90c8d78be401",
       "source": "windsurf_uk",
@@ -137,32 +225,6 @@
       ]
     },
     {
-      "id": "e23dbdee0500",
-      "source": "iksurfmag",
-      "source_name": "IKSURFMAG",
-      "title": "Sofa Session Series | 03 – Jason Van Der Spuy",
-      "snippet": "Pro kiteboarder Jason Van Der Spuy pulls up a seat on the WOO Sofa Session Series with Jett Bradshaw, at the beach in Cape Town. We unbox the new WOO technolog…",
-      "url": "https://www.iksurfmag.com/kitesurfing-news/2026/11/sofa-session-series-03-jason-van-der-spuy/",
-      "date": "2026-11-28T12:00:00.000Z",
-      "image": "https://www.iksurfmag.com/wp-content/uploads/2026/11/maxresdefault-114.jpg",
-      "tags": [
-        "kite"
-      ]
-    },
-    {
-      "id": "22195dc219a2",
-      "source": "iksurfmag",
-      "source_name": "IKSURFMAG",
-      "title": "Just cruising into the weekend…",
-      "snippet": "Camille Losserand and Edgar Ulrich cruise side by side through the crystal blue waters of Norway. Cami wears the latest Amaze Amp Front Zip and Edgar wears the…",
-      "url": "https://www.iksurfmag.com/kitesurfing-news/2026/11/just-cruising-into-the-weekend/",
-      "date": "2026-11-28T09:00:00.000Z",
-      "image": "https://www.iksurfmag.com/wp-content/uploads/2026/11/maxresdefault-105.jpg",
-      "tags": [
-        "kite"
-      ]
-    },
-    {
       "id": "156123aa8b0c",
       "source": "google_kite",
       "source_name": "Google News: Kitesurfing",
@@ -211,31 +273,6 @@
       ]
     },
     {
-      "id": "7e970f210b59",
-      "source": "google_surf",
-      "source_name": "Google News: Surfing",
-      "title": "Round of 16: Alana Lopez's surging form takes her to World Junior Championships Quarterfinals at La Bocana - World Surf League",
-      "snippet": "Round of 16: Alana Lopez's surging form takes her to World Junior Championships Quarterfinals at La Bocana World Surf League",
-      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOQzExTThMZVVReHhRSU1KQmJidzFmLVpwQ1ZlZFBjblN6UlVuZkhPazlSNi14aG1xSlFvR3lGNHVSaUtHdWZoUVV1SXZBaXRnS1EtbnNDMGFnaWVBNGYwbFJDR1NFa0IwYjdUN3Q1WC1XWm94Wjdsam9JbXBYNHpLUUIwWmc4M2lCczVHYXhKMTVZQU8xdWh0YkhjQlo0ME5EMXZTOGNfM2RhSmwwQk1xTHk1VnBSbjJrSTN2c3RTNUpxdVowM0dFT2YwRHpuYTZLb0ZYSGNfbHNmYnBZWERj?oc=5",
-      "date": "2026-11-27T19:22:00.000Z",
-      "tags": [
-        "surf"
-      ]
-    },
-    {
-      "id": "d5f14b91bb9b",
-      "source": "iksurfmag",
-      "source_name": "IKSURFMAG",
-      "title": "Castles on the sand! #courtintheact #kitesurfing #freeridekingdoms #castle #wales #epic",
-      "snippet": "Solo sessions in front of your castle! The post Castles on the sand! #courtintheact #kitesurfing #freeridekingdoms #castle #wales #epic first appeared on IKSUR…",
-      "url": "https://www.iksurfmag.com/kitesurfing-news/2026/11/castles-on-the-sand-courtintheact-kitesurfing-freeridekingdoms-castle-wales-epic/",
-      "date": "2026-11-27T18:00:00.000Z",
-      "image": "https://www.iksurfmag.com/wp-content/uploads/2026/11/maxresdefault-104.jpg",
-      "tags": [
-        "kite"
-      ]
-    },
-    {
       "id": "e504473e8656",
       "source": "google_surf",
       "source_name": "Google News: Surfing",
@@ -245,43 +282,6 @@
       "date": "2026-11-27T17:31:09.000Z",
       "tags": [
         "surf"
-      ]
-    },
-    {
-      "id": "163903df5c9a",
-      "source": "iksurfmag",
-      "source_name": "IKSURFMAG",
-      "title": "How to Choose the Right Kitesurfing Harness",
-      "snippet": "How do you choose the right kitesurfing harness? The ION team explains how to find the perfect fit using 3D Fit technology, why back height matters as much as…",
-      "url": "https://www.iksurfmag.com/kitesurfing-news/2026/11/how-to-choose-the-right-kitesurfing-harness/",
-      "date": "2026-11-27T15:00:00.000Z",
-      "image": "https://www.iksurfmag.com/wp-content/uploads/2026/11/maxresdefault-103.jpg",
-      "tags": [
-        "kite"
-      ]
-    },
-    {
-      "id": "ee39b1292bc6",
-      "source": "google_kite",
-      "source_name": "Google News: Kitesurfing",
-      "title": "Red Bull King of the Air 2025 Italy Qualifier: Event info - Red Bull",
-      "snippet": "Red Bull King of the Air 2025 Italy Qualifier: Event info Red Bull",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPYzA4WVpXcUpoQ3BCWDY5TUN1bmZkOEVHUjhlSWc3SEUzcmlPQmdBU1VwejJwM2YzYnREWGNfNnBKMEdkaEhYLTVOWEtlb0ZVNXJLOFdsel9BQ3d5aWo5VkZxcmFsY3RhWEhvN0F2eFFXbkFMbjZLSzRXMkg0bFQ3dEhtU3R3YWpvRkE?oc=5",
-      "date": "2026-11-27T11:51:14.000Z",
-      "tags": [
-        "kite"
-      ]
-    },
-    {
-      "id": "6b84ad4b3824",
-      "source": "google_wing",
-      "source_name": "Google News: Wing Foil",
-      "title": "Mubadala and SailGP make waves in Abu Dhabi classrooms as thousands of students discover wing foiling - SailGP",
-      "snippet": "Mubadala and SailGP make waves in Abu Dhabi classrooms as thousands of students discover wing foiling SailGP",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNZkZXOVZHNzFQVmNPNU4zMDdvVWp3RzdzeWxxVjl3OWNUTkNnV0ExQXVVdFFMMlpWa1JaLUFrMWdFM0E5N0hucDJlV2lkeGFDSHJvREhKR2dJSUdkYnJyOWtTUUI5aGJMU2JZc1RkYzVfSkQ2ZE5Yc1NCMWJlbUlxams4eVpRbUY1U2FPQldKd2VsUzNXbE1RYkZ1TQ?oc=5",
-      "date": "2026-11-27T11:11:15.000Z",
-      "tags": [
-        "wing"
       ]
     },
     {
@@ -295,6 +295,30 @@
       "image": "https://www.windsurf.co.uk/wp-content/uploads/2026/11/LISA-_WERMEISTER_00901-1-800x600.jpg",
       "tags": [
         "wind"
+      ]
+    },
+    {
+      "id": "508eb1bde12e",
+      "source": "google_surf",
+      "source_name": "Google News: Surfing",
+      "title": "17 year-old makes history as first Irish surfer to represent Europe in a world champion surfing competition - Irish Independent",
+      "snippet": "17 year-old makes history as first Irish surfer to represent Europe in a world champion surfing competition Irish Independent",
+      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNMXc4TndPaC1CangwUzlxdUEtWHNOaHl0MWpIRFIzdk1vTERnb3VOclVTNzFiSzV0dUxCa1Nsa2tILVExWG5CcGo2d3lfVV9rbnZBdmxma0NseHAwcVVyMnc2ZGVySHNVWkxJTWRNVFUwYTZhTUZGOHdpNlZjVUV0M3RjdzlCQ1R2UEVUdkFVTkFDZnBpeG44N0t1ZHBUcDF4b0VlVnh6SlZOTWZjVWNNb2NOUEhxbC1GbnN3emNXZEh5cXpzNXBHcjlMdy01alBDUkwwVEFmOWpldkhFeENZOHYzcnp5aXM2V01oNm1vZw?oc=5",
+      "date": "2026-11-27T05:30:00.000Z",
+      "tags": [
+        "surf"
+      ]
+    },
+    {
+      "id": "53bf04754a2a",
+      "source": "google_surf",
+      "source_name": "Google News: Surfing",
+      "title": "‘Lahinch was the perfect playground’ – Clare teenager makes Irish history in world surfing competition - Irish Independent",
+      "snippet": "‘Lahinch was the perfect playground’ – Clare teenager makes Irish history in world surfing competition Irish Independent",
+      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPZEpBT1Jla3puMlI4aTJYZ1EtNXEyU2JwTzFyYklOZzRWcURmbnU3ZkFBbUdoMXdSQkZua0w2ckUwNEZFZE5QUzVnbjBPMWo4MzVVQWRHd1phRHI0Z2tOUTZkVFk0UHdSaWk3TDRTVkRGNW1LNXNsaDJza2RMNjduNFFhNHR3Smw5OGVQSEZQaWxXbG1BX2s3N1oyeEt2VVUtQmcwUldZU1p4ZXBub1k1NWNoNUdEbHVCcVFxRldWOHdMcUF5ck8tN29Dc2FFLUZoUFZYYnlOVElpV3I3NTdXZ2xvYm5NS1AzMTJB?oc=5",
+      "date": "2026-11-27T05:30:00.000Z",
+      "tags": [
+        "surf"
       ]
     },
     {
@@ -323,25 +347,25 @@
       ]
     },
     {
-      "id": "e7ce7eb98657",
+      "id": "c05b687e48c6",
       "source": "google_kite",
       "source_name": "Google News: Kitesurfing",
-      "title": "Red Bull KOTA 2025 Demark Qualifier: Kitesurfers - Red Bull",
-      "snippet": "Red Bull KOTA 2025 Demark Qualifier: Kitesurfers Red Bull",
-      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOV3A1NUpRY3U2eWlfMEFud3BzbEZ1dy1tTi0xckZ0eU1SVVVvZ0M3aTZmc3ppMTNjOVI3eHp6MVNrbEVlZFRxNFRZMTltMW4zcVhIQTBycTNVdEItMmZhWVRCVEVwWTAzMl9IVXhWRGJ0T3NvU2RTbE5HN2NFeDF3dUZYRjNiQTNaU2d6aFFuQ1dTRDNCVWU1bHJvMmVudDBxRF8zcFI3ZEc5SXViQ0JtNnJTMS1QYm4yTGVGMGhaS0szTTFfRjlFLXR6cVlJMzlM?oc=5",
-      "date": "2026-11-26T08:49:59.000Z",
+      "title": "Red Bull King of the Air 2026 Final: Kiteboarding event info - Red Bull",
+      "snippet": "Red Bull King of the Air 2026 Final: Kiteboarding event info Red Bull",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxObzZWQWZrRkRsUEJod1psalRVdmJ3N0F1NHJVakdYTHhNNUpsQkd3djFqenVBQWxDaktMSnFMT3RoRGx0ZmdISHBlTHNTbFJ2ZVVLZmRyZ3VhYXFUellsanlzcE1zUnNMWGFTRVJveEZnbkY3NkZYcVFxcGRGMGR3NHBNc19MTHc4eUVpeTk2RnVLZUlUMU9qYmFMakJWamlJZmlVUlIxd0JDb0VfMXc?oc=5",
+      "date": "2026-11-26T08:00:00.000Z",
       "tags": [
         "kite"
       ]
     },
     {
-      "id": "ec1d4127ac06",
+      "id": "fe2cacf97eef",
       "source": "google_kite",
       "source_name": "Google News: Kitesurfing",
-      "title": "Red Bull King of the Air 2026: Kiteboarding event info - Red Bull",
-      "snippet": "Red Bull King of the Air 2026: Kiteboarding event info Red Bull",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNNmJ5aWRYMHlVUHhhT3hTa3RNMk84clNkWm10YjdOZXN5MGJXcWNCdWE4OHlaNVJFNzNoVkhOTVhVY0NSejRnekhyZ3VFZ2hzRk9zX1BaS1RlNDNkYzVmQTVfUUZFZmdNUkJCQURxNEtLRUVpU0kxRXFULVgtM01LNUhUcjVSRlJHM0VrMEJqVzNHYUxjQWRtNE1SUkdHUGU3?oc=5",
-      "date": "2026-11-26T08:13:37.000Z",
+      "title": "Red Bull King of the Air 2026 Final: Kiteboarding event info - Red Bull",
+      "snippet": "Red Bull King of the Air 2026 Final: Kiteboarding event info Red Bull",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNOFZCMlNEdGZRTWlHeUpuOEJXSlJxbUdvNkthVXRkbjFrVlYxNTU4NEV0M3V4TXpYRzE1c2NSSlc0Wmcyd2xrMEN5NnQ0VGxBaXp1c0NtdlBxMXlMMUE4aXRORmlNYmcwTk95WUVaS1pSc3pKNG00V3pZRGhfYlFIRnRsRHhWeldOUWVFRXVUNURFSUt0MC1xNg?oc=5",
+      "date": "2026-11-26T08:00:00.000Z",
       "tags": [
         "kite"
       ]
@@ -357,31 +381,6 @@
       "image": "https://www.windsurf.co.uk/wp-content/uploads/2026/11/thumbnail-copy-800x600.png",
       "tags": [
         "wind"
-      ]
-    },
-    {
-      "id": "c201bf3160ec",
-      "source": "windsurf_uk",
-      "source_name": "Windsurf Magazine",
-      "title": "CLUB VASS AUTUMN UPDATE",
-      "snippet": "CLUB VASS AUTUMN UPDATE CLUB VASS AUTUMN UPDATE The team from Club Vass look back at an epic finish to the season with a magical September blessed with perfect…",
-      "url": "https://www.windsurf.co.uk/club-vass-autumn-update/",
-      "date": "2026-11-26T06:29:03.000Z",
-      "image": "https://www.windsurf.co.uk/wp-content/uploads/2026/11/newsletter-18-800x600.jpg",
-      "tags": [
-        "wind"
-      ]
-    },
-    {
-      "id": "15042d5b54a6",
-      "source": "google_surf",
-      "source_name": "Google News: Surfing",
-      "title": "Sierra Kerr on CT Qualification and Overcoming a Disease That Could Have Ended Her Career - The Inertia",
-      "snippet": "Sierra Kerr on CT Qualification and Overcoming a Disease That Could Have Ended Her Career The Inertia",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNeHVzc09kcFZOMlR2N181X0FlemVGeGdOVWpQZy15NW42T0dFNDhZMjNMc2dIUjVwdTVaQUhmdE5lV0dzWHBCWkstSndrWEVfb1RXRjEwdTRZZGJ1QWdSN0gyN0RRMjlCR2lJckVwYUVoQ3J6QjdvbFpHZ2lralhFUHlLdTFTaGcyNVFCV0R4eTBtaHluT1FwVEowaEFITHJQZnZIWm9MQjhFQ1NyXy1QTWl0dHVBYjdaTnJoNUM2UEp5WEhY?oc=5",
-      "date": "2026-11-25T21:57:52.000Z",
-      "tags": [
-        "surf"
       ]
     }
   ]
