@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-11-30T18:17:14.393Z",
+  "generated_at": "2026-12-02T01:06:47.258Z",
   "source_status": {
-    "gka": "failed",
+    "gka": "ok",
     "wsl": "ok",
     "pwa": "ok",
     "gwa": "ok"
@@ -345,7 +345,7 @@
       "location": "Zandvoort",
       "country": "NL",
       "url": "https://www.redbull.com/int-en/events",
-      "status": "live"
+      "status": "past"
     },
     {
       "id": "pwa-2026-alacati-turkey-youth-slalom",
