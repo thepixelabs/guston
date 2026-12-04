@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T07:13:58.392Z",
+  "generated_at": "2026-12-04T07:54:33.786Z",
   "source_status": {
     "iksurfmag": "ok",
     "windsurf_uk": "ok",
@@ -8,6 +8,168 @@
     "google_surf": "ok"
   },
   "items": [
+    {
+      "id": "3e8456649b7e",
+      "source": "windsurf_uk",
+      "source_name": "Windsurf Magazine",
+      "title": "CORNISH CARNAGE… PART 1",
+      "snippet": "CORNISH CARNAGE… PART 1 CORNISH CARNAGE… PART 1 There are road trips, and then there are missions that make you question your sanity. This weeks sojourn to Cor…",
+      "url": "https://www.windsurf.co.uk/cornish-carnage-part-1/",
+      "date": "2026-12-04T05:49:27.000Z",
+      "image": "https://www.windsurf.co.uk/wp-content/uploads/2026/12/D3A8637-800x600.jpg",
+      "tags": [
+        "wind"
+      ]
+    },
+    {
+      "id": "984e791894a0",
+      "source": "google_surf",
+      "source_name": "Google News: Surfing",
+      "title": "Surfing Australia launches 2027 Junior Series - Surfing Australia",
+      "snippet": "Surfing Australia launches 2027 Junior Series Surfing Australia",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQTk1HaDVkNUlpRWwteHNXWFU2OFdONGFBZmxBWWdMbi0xdk9hZW9aeGpMbi1JcWZZNFdLTXpFVXAxRlJETDRaaS12SG1qdjJfVHU1LXlHZGZEb05JNlFOQlNjVmhfbUUtMjh5X2Z2OE0zQVBxOWVTNDhxY0NyMkpQbg?oc=5",
+      "date": "2026-12-04T05:35:42.000Z",
+      "tags": [
+        "surf"
+      ]
+    },
+    {
+      "id": "ef8322356340",
+      "source": "google_surf",
+      "source_name": "Google News: Surfing",
+      "title": "Surfers await big waves as Eddie Aikau competition window approaches - Hawaii News Now",
+      "snippet": "Surfers await big waves as Eddie Aikau competition window approaches Hawaii News Now",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPbUtTOEdhWXlraVBoalBGb1VXMWhQSEVLRE1HNWp6OTQzOGotY2JGYTRvejBvQktNaDBnWFM2WXFVZndwQXR0WERMcWVJaTFTbUVWeV9WSnZZMHVnX29zQUIyNjFWUkt4WF9HUFRrbHpxTC14SFBxUFJoeWcwVXJpa1hFQ1lXVnk5QmxyVmtpV3BGTmk1TGxyMUpGd3VJbzk2RzE3SVNYZ3kxanfSAb8BQVVfeXFMTmFKcU81dG1aV0ZnVnRGNWdxaDBUeXpxSVRuZ0tfZXNDZEZPUnVyNnVKT25CdnJEckZCWEI1YTV3WGhHZEtWZ3M1RVZtT3FlVmQ0MTVEZXFBYWpScUpkWmJaYTZWMHFpMUo3NzZLMkNQUUlFSjM0d1VZSXR6dzh6bE5felB1TFgyNU9YLURJNDAwSnBFSzZ3bTVVdFZ2X2VoR2VMUVhWREo4Y18xYXBKM1pOQjl4Y1U4ekF0TkJnRWs?oc=5",
+      "date": "2026-12-04T04:47:00.000Z",
+      "tags": [
+        "surf"
+      ]
+    },
+    {
+      "id": "4ae951a42caa",
+      "source": "google_surf",
+      "source_name": "Google News: Surfing",
+      "title": "THE WORD FROM WORLDS 2026: Day 1 Update - Surf Life Saving",
+      "snippet": "THE WORD FROM WORLDS 2026: Day 1 Update Surf Life Saving",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9WLWUzZFFuRUtaQlBZZGtVNzFHMDFocG15WEFfT3ZNUnM5bzlWRnJsYkZra3JoQUFabFJsc0ltUlYyOXlveDJ2ZEN2SmdxdlhnVVV5a0tPaGFBUGdTLXJGUWFjMU81VkI2anc?oc=5",
+      "date": "2026-12-04T01:27:29.000Z",
+      "tags": [
+        "surf"
+      ]
+    },
+    {
+      "id": "bf0699f1a84a",
+      "source": "google_kite",
+      "source_name": "Google News: Kitesurfing",
+      "title": "Red Bull King of the Air 2024 France Qualifier: FAQs - Red Bull",
+      "snippet": "Red Bull King of the Air 2024 France Qualifier: FAQs Red Bull",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPYzAzTmM5MTJiY2t6eGVQMHlXTUFWclJpb1prckxoWWlyZkpxVF9jNnEzdVJQYXFNOHh5T1lpcUpYd2MzRU1pN0VPVXR5TTlrY0FjZi15X3lDRGxWbG1DcTVZYzNUSDNwcG5TdUl0aFJyYUZfWUs2VEEzMkN6bVRnaUE5QnNBLU5RQWM4M1hTeWRmaDAwT3UybWNqcDNHZUp6OWhtTTFMMktRSFZ4YU1fZ3R5Y3BuUQ?oc=5",
+      "date": "2026-12-03T21:50:14.000Z",
+      "tags": [
+        "kite"
+      ]
+    },
+    {
+      "id": "716b7a08b5dd",
+      "source": "google_surf",
+      "source_name": "Google News: Surfing",
+      "title": "Australian Surfing Legend Terry Richardson to Join Hall of Fame - Sportzhub",
+      "snippet": "Australian Surfing Legend Terry Richardson to Join Hall of Fame Sportzhub",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOUUw2ZmdjZE1JMng3ZnJNT09DYUNzZmMxMzdSbloyd0pKcDZtMTV0b0ZxWXg0V2p0VDhSOGIxckZxUEZfUTlXWHBBZjRwVmJTeV9rTHdIMUk1ZF9fNjY0UEc1SWdTOGpOTWVTWllCUVJnVmFnSnZrQW9VeE1VbjdMRlpCWU9RZ1psQlZHVElicmZTdGZhMGFIX1hOb1Vtc25OeHFYYg?oc=5",
+      "date": "2026-12-03T20:54:42.000Z",
+      "tags": [
+        "surf"
+      ]
+    },
+    {
+      "id": "e6b4d8e82167",
+      "source": "iksurfmag",
+      "source_name": "IKSURFMAG",
+      "title": "less water, much fun…i Love Brazil",
+      "snippet": "Kites high and chilled vibes. The post less water, much fun…i Love Brazil first appeared on IKSURFMAG.",
+      "url": "https://www.iksurfmag.com/kitesurfing-news/2026/12/less-water-much-fun-i-love-brazil/",
+      "date": "2026-12-03T18:00:00.000Z",
+      "image": "https://www.iksurfmag.com/wp-content/uploads/2026/12/maxresdefault-10.jpg",
+      "tags": [
+        "kite"
+      ]
+    },
+    {
+      "id": "9e7dfc21ce33",
+      "source": "windsurf_uk",
+      "source_name": "Windsurf Magazine",
+      "title": "THE WILD ATLANTIC WAY: FIVE OCEANS",
+      "snippet": "THE WILD ATLANTIC WAY: FIVE OCEANS THE WILD ATLANTIC WAY: FIVE OCEANS The crew from 5 Oceans went exploring in Ireland after the Mayo Mayhem event and scored s…",
+      "url": "https://www.windsurf.co.uk/the-wild-atlantic-way-five-oceans/",
+      "date": "2026-12-03T15:37:24.000Z",
+      "image": "https://www.windsurf.co.uk/wp-content/uploads/2026/12/the-wild-atlantic-way-five-ocean-800x600.jpg",
+      "tags": [
+        "wind"
+      ]
+    },
+    {
+      "id": "86ca6ac3b6dc",
+      "source": "iksurfmag",
+      "source_name": "IKSURFMAG",
+      "title": "“The Rebel SLS gives you insane lift and hantime while still feeling incredibly controlled.”",
+      "snippet": "In control whilst doing things you’ve never tried before. Endless possibilities with the Rebel SLS. The post “The Rebel SLS gives you insane lift and hantime w…",
+      "url": "https://www.iksurfmag.com/kitesurfing-news/2026/12/the-rebel-sls-gives-you-insane-lift-and-hantime-while-still-feeling-incredibly-controlled/",
+      "date": "2026-12-03T15:00:00.000Z",
+      "image": "https://www.iksurfmag.com/wp-content/uploads/2026/12/maxresdefault-9.jpg",
+      "tags": [
+        "kite"
+      ]
+    },
+    {
+      "id": "a4073a15bced",
+      "source": "iksurfmag",
+      "source_name": "IKSURFMAG",
+      "title": "Cause. Why not? #shorts #shortvideo #kitesurfing #kitesurf",
+      "snippet": "Slowing it down for a second… The post Cause. Why not? #shorts #shortvideo #kitesurfing #kitesurf first appeared on IKSURFMAG.",
+      "url": "https://www.iksurfmag.com/kitesurfing-news/2026/12/cause-why-not-shorts-shortvideo-kitesurfing-kitesurf/",
+      "date": "2026-12-03T12:00:00.000Z",
+      "image": "https://www.iksurfmag.com/wp-content/uploads/2026/12/maxresdefault-8.jpg",
+      "tags": [
+        "kite"
+      ]
+    },
+    {
+      "id": "f684e369ab7f",
+      "source": "google_surf",
+      "source_name": "Google News: Surfing",
+      "title": "Student Athlete of the Week: Maizy Gordon - Los Angeles Sentinel",
+      "snippet": "Student Athlete of the Week: Maizy Gordon Los Angeles Sentinel",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBEWURudG8wMkdQOXJ1S3ZrWjUzUHp1NkYtYWs5SDliYndHSlBEX3lFWnB4OHM5Um9FS1hmM05hbFFBeVRQMHVyVDBjNWJRUGZkSjB3M2RUUnZabWp5aHhiS2UyV1Q0WDdxNzVfR0lfMkhzRGo5QVNN?oc=5",
+      "date": "2026-12-03T10:14:55.000Z",
+      "tags": [
+        "surf"
+      ]
+    },
+    {
+      "id": "b7719c94a266",
+      "source": "google_surf",
+      "source_name": "Google News: Surfing",
+      "title": "TERRY ‘RICHO’ RICHARDSON TO BE INDUCTED INTO THE HALL OF FAME AT THE 2026 AUSTRALIAN SURFING AWARDS! - Surfing Australia",
+      "snippet": "TERRY ‘RICHO’ RICHARDSON TO BE INDUCTED INTO THE HALL OF FAME AT THE 2026 AUSTRALIAN SURFING AWARDS! Surfing Australia",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQR2JBelcyb2JjLW1zamU2QjBQaXdYaE5yeU9vOWRXQWs1MjJYX0FHa2M3LUZkcEZfeUpUdWlkLU9OOXZ1U3ZsejVHMnRaZWcwX3dqb3lhN0ZGU0xaVG1YZEdJcFZwcnYtT0FxbjVYUzhsSDZuQklacnp0ZEJQMUxHV0RkTUJJbmhBbGt4WkRNb2x5ZF9sanh1VVlCazVvWkVRN3I1R2tlOWpWd1FUQnZkaVhWbG00S1k0a0djTWhkYXA0WmprSEE?oc=5",
+      "date": "2026-12-03T07:53:08.000Z",
+      "tags": [
+        "surf"
+      ]
+    },
+    {
+      "id": "c412845cc5c9",
+      "source": "windsurf_uk",
+      "source_name": "Windsurf Magazine",
+      "title": "MARINE HUNTER: DREAMS, DRAMA AND A WORLD TITLE!",
+      "snippet": "MARINE HUNTER: DREAMS, DRAMA AND A WORLD TITLE! MARINE HUNTER: DREAMS, DRAMA & A WORLD TITLE! Marine Hunter’s journey to becoming the 2026 Women’s Wave World C…",
+      "url": "https://www.windsurf.co.uk/marine-hunter-dreams-drama-and-a-world-title/",
+      "date": "2026-12-03T06:03:12.000Z",
+      "image": "https://www.windsurf.co.uk/wp-content/uploads/2026/12/Z725469FishBowlDiaries-800x600.jpg",
+      "tags": [
+        "wind"
+      ]
+    },
     {
       "id": "ffa6e151712a",
       "source": "google_wing",
@@ -18,6 +180,30 @@
       "date": "2026-12-03T05:01:40.000Z",
       "tags": [
         "wing"
+      ]
+    },
+    {
+      "id": "0adbc06496a4",
+      "source": "google_kite",
+      "source_name": "Google News: Kitesurfing",
+      "title": "High Ambitions - Maui Nō Ka ʻOi",
+      "snippet": "High Ambitions Maui Nō Ka ʻOi",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNQmR3YU1keFdfbl9tdDBHbk1mbExNRjlkZW96NWNrMGVUak9iVHFMUS1jbHdYTDBGZUJ0TDloX3BlR3JfbU1mc3VsMUh1YWx4Z0JRblloLTJINllGTG0weWREcUZxSTZLRUk3VGVtd2lXZWNqbVVSSGp2S3VxaE9ZeTAxek1VRFRFZnhxN3pnOVZQdVpWbUdfNHhIZWZIUFE?oc=5",
+      "date": "2026-12-03T03:42:27.000Z",
+      "tags": [
+        "kite"
+      ]
+    },
+    {
+      "id": "68857c7610df",
+      "source": "google_surf",
+      "source_name": "Google News: Surfing",
+      "title": "Surfing history swells into Bulli’s new museum - The Bugle app",
+      "snippet": "Surfing history swells into Bulli’s new museum The Bugle app",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQNDJOTVVhQ3M3S1A4ZFRKNDV3c25wUFBjODVKMWQ5dV8zX0I0XzltSllKaENlc3luYkY5RFQ0SmJPQnRPWlpwc1k4clM0UWZlaTFGYzZxb1dDYzhvNHd0MG5ld2U4RkJudm9XQWhnRmNSRjBoWExrakhsa3JHU0FrY3QwSmFhdVdRSU5YblRPaXhVbU1IVjJjdXF2SUs?oc=5",
+      "date": "2026-12-02T23:38:20.000Z",
+      "tags": [
+        "surf"
       ]
     },
     {
@@ -41,18 +227,6 @@
       "url": "https://www.iksurfmag.com/kitesurfing-news/2026/12/ion-athlete-files-ready-for-king-of-the-air/",
       "date": "2026-12-02T21:00:00.000Z",
       "image": "https://www.iksurfmag.com/wp-content/uploads/2026/12/03-ion-athlete-files.jpg",
-      "tags": [
-        "kite"
-      ]
-    },
-    {
-      "id": "717251c5facb",
-      "source": "google_kite",
-      "source_name": "Google News: Kitesurfing",
-      "title": "Formula Kite stays in the hunt for Brisbane 2032 - Live Sail Die",
-      "snippet": "Formula Kite stays in the hunt for Brisbane 2032 Live Sail Die",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQNlFkMmItYlJDMGI0XzJMNnFpV1hhandiUjhSTUplcFFFU3g5TzRiSnl0MlFqRHQ4UERJTjFiR1BRS0doT3VUcUJiVzQ0clExWm40Wl9VeWJ1VXJVcV80N0tKRENkdmxkMzY3VHN3eGVIQUNZLTFQX3NHLXRHWFFQczN0M3JqSFFnNjBUM19adnBvUUhPS1hmU3BDaDNEV1k5?oc=5",
-      "date": "2026-12-02T20:24:29.000Z",
       "tags": [
         "kite"
       ]
@@ -96,18 +270,6 @@
       ]
     },
     {
-      "id": "e3d1a53693ec",
-      "source": "google_kite",
-      "source_name": "Google News: Kitesurfing",
-      "title": "Formula Kite see World Sailing’s Olympic setback as an Opportunity - Sailweb",
-      "snippet": "Formula Kite see World Sailing’s Olympic setback as an Opportunity Sailweb",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQRWlqS21LWml5eGg1U2tPRXBwX0NaWGQtQnRFWVVOeGM3bXFCcERTQVJBT091bFREV2lsYjB6Z3hkRnBxbVZPbkhXUk15cllmV1RBdUpYWDVPYVlEWkhTWWxqVnItbnduSkJxT1Y2UUFLT3o1SHozT2FnOVhXc1JEd3VNM2FfUHNidDh3MXllNVpBOWFBVGlfaFZfdWJ3MHp6ZzdETHl3?oc=5",
-      "date": "2026-12-02T13:13:09.000Z",
-      "tags": [
-        "kite"
-      ]
-    },
-    {
       "id": "bf3707057d18",
       "source": "iksurfmag",
       "source_name": "IKSURFMAG",
@@ -145,18 +307,6 @@
       ]
     },
     {
-      "id": "f237067e713e",
-      "source": "google_surf",
-      "source_name": "Google News: Surfing",
-      "title": "County surfers help Scotland secure best-ever finish at European competition - East Lothian Courier",
-      "snippet": "County surfers help Scotland secure best-ever finish at European competition East Lothian Courier",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNbGxrSWNYRG00Tm0yWTBpcDh2ajg2R2dFVzYtR0pLWS1McXhBTFEtRXVxTjlQYjg4ZjFhTWZsTjh5eW5tSzNKSEk4VEdsdXZ3ZDBUczk0eDN5UE9rcncwR2E5RTVRTnFvN0lpM0dKalZXZzRidWM2MDlrdktRY1VuWUN6cGpSRVRqMHc2LU9EM3R1Q3k0SnA4Z0xvQzVSdjFSOGp4bXFsQQ?oc=5",
-      "date": "2026-12-02T10:32:29.000Z",
-      "tags": [
-        "surf"
-      ]
-    },
-    {
       "id": "9e95c2885e09",
       "source": "iksurfmag",
       "source_name": "IKSURFMAG",
@@ -167,6 +317,18 @@
       "image": "https://www.iksurfmag.com/wp-content/uploads/2026/12/maxresdefault-4.jpg",
       "tags": [
         "kite"
+      ]
+    },
+    {
+      "id": "638d4a4d9983",
+      "source": "google_surf",
+      "source_name": "Google News: Surfing",
+      "title": "Surfers await big waves as Eddie Aikau competition window approaches - Hawaii News Now",
+      "snippet": "Surfers await big waves as Eddie Aikau competition window approaches Hawaii News Now",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOaEdvT1RkNmlOVDBMMFBldFIzUWtIeThYNThJNmg0M3hnS2VFVlRRZElMNGhtZ29ZSlNzWGdtdDdhOU95a2pTQWVoZG1SNjNWamRlWXRJZ3dudXJDSzBmazVpcDdncnZodjliWTcwRnhKWUtnMGFYeVRnM2VOTV9SamNzbjlmUHVYU3c0VUNxUnVkblVrWVZGX2hic19QdFI1b1Rab3FBdjhLSGFieVJKVjF2UQ?oc=5",
+      "date": "2026-12-02T07:46:00.000Z",
+      "tags": [
+        "surf"
       ]
     },
     {
@@ -194,191 +356,27 @@
       ]
     },
     {
-      "id": "11a516810d12",
-      "source": "google_surf",
-      "source_name": "Google News: Surfing",
-      "title": "As Senegal hosts the Youth Olympics in Dakar, local surfers hope to promote the sport and showcase the country's waves and coastline. - Facebook",
-      "snippet": "As Senegal hosts the Youth Olympics in Dakar, local surfers hope to promote the sport and showcase the country's waves and coastline. Facebook",
-      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQM1Q3eXdQZ3RQbDJuRTd5TVJRTElHbFdZVG02b1RQUzYtYVZINUpBT1JfWVZQQVB4b2dpcGFPMlQ3OEZwM0N0X0hzWHZmcTdsaVZWTFZpZS1sNXlTM3NOUkYwUWRuUUVvc0dpNk5nRWtqZUlidWdRRlU4VjdCZDB4WjZLRjVvLXU2VG56aDVLUFZKOUtwQmg5eXdNM2VoemVfbVA1NnFEc1lseFNWVXJxM2xrdnItUThnc2d4amp2bWZSX0xWajRSUzBNSzhJVW9aUkFIVThIYw?oc=5",
-      "date": "2026-12-01T19:30:47.000Z",
-      "tags": [
-        "surf"
-      ]
-    },
-    {
-      "id": "560634a8da8e",
-      "source": "iksurfmag",
-      "source_name": "IKSURFMAG",
-      "title": "Kite MountainBoard Handle Pass",
-      "snippet": "Freestyle but land boarding edition. The post Kite MountainBoard Handle Pass first appeared on IKSURFMAG.",
-      "url": "https://www.iksurfmag.com/kitesurfing-news/2026/12/kite-mountainboard-handle-pass/",
-      "date": "2026-12-01T18:00:00.000Z",
-      "image": "https://www.iksurfmag.com/wp-content/uploads/2026/12/maxresdefault-3.jpg",
-      "tags": [
-        "kite"
-      ]
-    },
-    {
-      "id": "97aea067caca",
-      "source": "google_kite",
-      "source_name": "Google News: Kitesurfing",
-      "title": "Phu Quy warns tourists against kitesurfing in bad weather - DTiNews",
-      "snippet": "Phu Quy warns tourists against kitesurfing in bad weather DTiNews",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPVm9RdE5neUZ5M3l1TENld05laVNJVnBZWWdaZzVBMEctR0pTaUp4NGtNNXZRd0xrUzJwYTluN29FbTlDbnhDX1FGLVE4OHF4LU1OdWN0VDcydVVvY1pvTURURldUSkFIakUxVEJma2w2QXYzVE8tR0lNQ2VJOXpUdzlhY1VsR2s5R21jTEFuaXBVbXZnY3F2X3IzSVdjYzc4d0xyYW9vNkNycHhZUmtEX1ZEUWJ2OThwem1v?oc=5",
-      "date": "2026-12-01T15:07:00.000Z",
-      "tags": [
-        "kite"
-      ]
-    },
-    {
-      "id": "97192b9ba26b",
-      "source": "iksurfmag",
-      "source_name": "IKSURFMAG",
-      "title": "CHASING WINTER STORMS TO WALES!",
-      "snippet": "The Welsh coastline exploring the winter’s freeride potential. The post CHASING WINTER STORMS TO WALES! first appeared on IKSURFMAG.",
-      "url": "https://www.iksurfmag.com/kitesurfing-news/2026/12/chasing-winter-storms-to-wales/",
-      "date": "2026-12-01T15:00:00.000Z",
-      "image": "https://www.iksurfmag.com/wp-content/uploads/2026/12/maxresdefault-2.jpg",
-      "tags": [
-        "kite"
-      ]
-    },
-    {
-      "id": "6a4c7fbc7f0b",
+      "id": "9c03cc0dc7fd",
       "source": "google_wing",
       "source_name": "Google News: Wing Foil",
-      "title": "X-15 Wingfoil Class bid for Olympic selection - Sailweb",
-      "snippet": "X-15 Wingfoil Class bid for Olympic selection Sailweb",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNX3VpX2JuaTNHZFVYNjV5VFFOOVJVSk9Pd2hqSFdjUDZZREdFamJMc2ZBMVc3bU9DVU5ubXc4a3hlbWJYdHNCc3Nsbzd0YmRMNjZ1c3o5ejNtWVQ4VENTdEwtSzdIQ2xaNWxuY2g2eDdEQkFtNzZvNFo4NmU5cHJvSDZ6UHp0dE1xU0xZ?oc=5",
-      "date": "2026-12-01T12:25:18.000Z",
+      "title": "Germany's Jette Koep has taken to the X-15 wingfoil with great success, winning two races on day one - Yachts and Yachting Online",
+      "snippet": "Germany's Jette Koep has taken to the X-15 wingfoil with great success, winning two races on day one Yachts and Yachting Online",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBTZm1lRk1sVWh6NF85SjBoOEw5LTY4ZU9sZlB3bTlQUWZmamdGaUVIX0dOVGdhVjlpWjZfTnVnQ09EelotbHJFTGVDanRnQ2NFV2IzLVlMc0Jsdw?oc=5",
+      "date": "2026-12-01T21:44:36.000Z",
       "tags": [
         "wing"
       ]
     },
     {
-      "id": "51d318b5d956",
-      "source": "iksurfmag",
-      "source_name": "IKSURFMAG",
-      "title": "Sofa Session Series | 06 – Leonardo Casati",
-      "snippet": "Italian pro kiteboarder Leonardo Casati pulls up a seat on the WOO Sofa Session Series with Jett Bradshaw, at the beach in Cape Town. How Leonardo uses the new…",
-      "url": "https://www.iksurfmag.com/kitesurfing-news/2026/12/sofa-session-series-06-leonardo-casati/",
-      "date": "2026-12-01T12:00:00.000Z",
-      "image": "https://www.iksurfmag.com/wp-content/uploads/2026/12/maxresdefault-1.jpg",
+      "id": "0ff4ced667f2",
+      "source": "google_wing",
+      "source_name": "Google News: Wing Foil",
+      "title": "Poland's Kamil Manowiecki - Men's World Champion - X-15 Wingfoil Worlds 2026 - Yachts and Yachting Online",
+      "snippet": "Poland's Kamil Manowiecki - Men's World Champion - X-15 Wingfoil Worlds 2026 Yachts and Yachting Online",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB2WEVVa3A3Mi00YVpFUWlsbDBfQzFwdzc2NVRib0tpSHpvN0JZRC1IVDR6Z1BnekhTNzRDUXkyYlBLVVk5Yl8zM3FVY0JPdmhVcHNURGRacTA0Zw?oc=5",
+      "date": "2026-12-01T21:30:17.000Z",
       "tags": [
-        "kite"
-      ]
-    },
-    {
-      "id": "71fc3ea4e2c6",
-      "source": "iksurfmag",
-      "source_name": "IKSURFMAG",
-      "title": "What’s something you’d love to see more women doing?",
-      "snippet": "Watching women rip will always put a smile on our faces! The post What’s something you’d love to see more women doing? first appeared on IKSURFMAG.",
-      "url": "https://www.iksurfmag.com/kitesurfing-news/2026/12/whats-something-youd-love-to-see-more-women-doing/",
-      "date": "2026-12-01T09:00:00.000Z",
-      "image": "https://www.iksurfmag.com/wp-content/uploads/2026/12/maxresdefault.jpg",
-      "tags": [
-        "kite"
-      ]
-    },
-    {
-      "id": "9ebe52e27394",
-      "source": "windsurf_uk",
-      "source_name": "Windsurf Magazine",
-      "title": "ANDY CHAMBERS: GORGE GUIDE",
-      "snippet": "ANDY CHAMBERS: GORGE GUIDE ANDY CHAMBERS: GORGE GUIDE The Columbia River Gorge is definitely one of those iconic windsurfing bucket list spots and Andy Chamber…",
-      "url": "https://www.windsurf.co.uk/andy-chambers-gorge-guide/",
-      "date": "2026-12-01T08:44:06.000Z",
-      "image": "https://www.windsurf.co.uk/wp-content/uploads/2026/12/andy-chambers-gorge-guide-800x600.jpg",
-      "tags": [
-        "wind"
-      ]
-    },
-    {
-      "id": "f6562e460efb",
-      "source": "iksurfmag",
-      "source_name": "IKSURFMAG",
-      "title": "Former World Champs in Mexican waters! #mexico #gkakiteworldtour #kiteboarding #gkafreestyle",
-      "snippet": "Mexican waters making moves! The post Former World Champs in Mexican waters! #mexico #gkakiteworldtour #kiteboarding #gkafreestyle first appeared on IKSURFMAG.",
-      "url": "https://www.iksurfmag.com/kitesurfing-news/2026/11/former-world-champs-in-mexican-waters-mexico-gkakiteworldtour-kiteboarding-gkafreestyle/",
-      "date": "2026-11-30T18:00:00.000Z",
-      "image": "https://www.iksurfmag.com/wp-content/uploads/2026/11/maxresdefault-118.jpg",
-      "tags": [
-        "kite"
-      ]
-    },
-    {
-      "id": "c262e4529fba",
-      "source": "google_kite",
-      "source_name": "Google News: Kitesurfing",
-      "title": "NSRI launches Spirit of Graham Howes rescue boat in honour of late kiteboarder - IOL",
-      "snippet": "NSRI launches Spirit of Graham Howes rescue boat in honour of late kiteboarder IOL",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOSjNSay1GQnpjY0x5cGprTWZya1l1RXZnOFY5NHA4b0lIRTRmSXVsMzhoOTVtOUprb2VJWEhYemNWdzY5Vy04MC1PUFJSUlpId2V1MHowZEJWbHliUy1JU0pHNVk1cUJjWUE3a1BaYkVKRVk0NWlyakd4anJSNkNZYlBJOFlJclF4MjE5eG1EQXBCRllTVlJqUHFBcTVrZHp4Z1BWRE1JdHB2b3Qtem0tdUtYUQ?oc=5",
-      "date": "2026-11-30T12:07:52.000Z",
-      "tags": [
-        "kite"
-      ]
-    },
-    {
-      "id": "f43df0f67647",
-      "source": "google_kite",
-      "source_name": "Google News: Kitesurfing",
-      "title": "King of the Air waits on Cape Town winds after competition gets green light - novanews.co.za",
-      "snippet": "King of the Air waits on Cape Town winds after competition gets green light novanews.co.za",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQbXcxZ2FoRzFDczl0SE9hSGl5WnBtUXFxNG1KcGxtc2FSMEIxam4xNkctbkJ0UzA3SURKSFdHOUhjSXdDaEQtZHNNZTJpUjdpTEJuUUVpRnRsWklnNlRjWkpNUHQwbzhVZG16NnJiS1Y3SGhiam1OS2FnSmxCVXJRbndhd25kdXI3Y2htSDdXZXpNNGctTUJLaGRrdFc5eW9sTE5RemJuQ04ya1pHQUxnaw?oc=5",
-      "date": "2026-11-30T09:54:45.000Z",
-      "tags": [
-        "kite"
-      ]
-    },
-    {
-      "id": "90c8d78be401",
-      "source": "windsurf_uk",
-      "source_name": "Windsurf Magazine",
-      "title": "MORGAN NOIREAUX: THE PERFECT 10",
-      "snippet": "MORGAN NOIREAUX: THE PERFECT 10 MORGAN NOIREAUX: THE PERFECT 10 Morgan Noireaux saved the best for last in Chile, delivering a spectacular perfect 10 in the fi…",
-      "url": "https://www.windsurf.co.uk/morgan-noireaux-the-perfect-10/",
-      "date": "2026-11-30T07:18:18.000Z",
-      "image": "https://www.windsurf.co.uk/wp-content/uploads/2026/11/Z8D3303FishBowlDiaries-800x600.jpg",
-      "tags": [
-        "wind"
-      ]
-    },
-    {
-      "id": "22bd54c536d5",
-      "source": "google_surf",
-      "source_name": "Google News: Surfing",
-      "title": "Pipe '81: The Single Fin's Last Stand - Swellnet",
-      "snippet": "Pipe '81: The Single Fin's Last Stand Swellnet",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPd1F5eHFkNi1ha25YU3piSUFjSkF5WG02TS1FeG80RmJDT3FUSURNQ0VkRjF5dzEydkpLRjFCeWNnOVV4dnUtY0V0T05Qa09jbFdZclpMVFZtaDdIcF9wazg0X05vdlFMTW8wTnVtTndreDFrMWEzbEhTZGxZTl8xNzFoRTVWdGlXWWRIbXdDQk5DYlA3Y2lSZg?oc=5",
-      "date": "2026-11-30T02:47:16.000Z",
-      "tags": [
-        "surf"
-      ]
-    },
-    {
-      "id": "c1ec6d3a5e43",
-      "source": "windsurf_uk",
-      "source_name": "Windsurf Magazine",
-      "title": "PLAYLISTS OF THE PRO’S: MACIEK RUTKOWSKI",
-      "snippet": "PLAYLISTS OF THE PRO'S: MACIEK RUTKOWSKI PLAYLISTS OF THE PRO’S: MACIEK RUTKOWSKI You’re sitting on the beach, anxiously waiting for your next heat. The sun’s…",
-      "url": "https://www.windsurf.co.uk/playlists-of-the-pros-maciek-rutkowski/",
-      "date": "2026-11-29T06:00:00.000Z",
-      "image": "https://www.windsurf.co.uk/wp-content/uploads/2026/07/FV26_sl_POL23_01599-copy-800x600.jpg",
-      "tags": [
-        "wind"
-      ]
-    },
-    {
-      "id": "f3782c34c261",
-      "source": "google_kite",
-      "source_name": "Google News: Kitesurfing",
-      "title": "Sad update in search for missing WA kite surfer - PerthNow",
-      "snippet": "Sad update in search for missing WA kite surfer PerthNow",
-      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOX016Mm00WUhROURROUo3Y25pcVZkVDJPa3R3RE9FMlpfYUFSZTVWUWs5MnZVM2NwajNSMnFyNnlLZ0FXYjdmTTdnM0dUZ1FqZ05ubF94UEhmVVFqbWtZWXEtYkVZVUc5ZEFOM3VyaHJXbUg5TVY4QmR0dzMwb09FTkRMV0t0U1NLai1jcDVMN2gteHJVaWFJY21nREZPYklLU2pPbTlOVUNETlhjTEU3TUJncmZfWEo0cWNaUTBIQXJvdVVtbG1heTM5Ulg2eHZtZTdUSFpNNjhBczlRMl84Ug?oc=5",
-      "date": "2026-11-28T02:08:00.000Z",
-      "tags": [
-        "kite"
+        "wing"
       ]
     }
   ]
