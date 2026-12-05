@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T07:43:07.274Z",
+  "generated_at": "2026-12-05T20:27:26.996Z",
   "source_status": {
     "iksurfmag": "ok",
     "windsurf_uk": "ok",
@@ -8,6 +8,95 @@
     "google_surf": "ok"
   },
   "items": [
+    {
+      "id": "e0d8e00dacc7",
+      "source": "google_kite",
+      "source_name": "Google News: Kitesurfing",
+      "title": "Day 1 Delivers for Red Bull King of the Air - Red Bull",
+      "snippet": "Day 1 Delivers for Red Bull King of the Air Red Bull",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5SaGRobVNocXc5WGk5dENNb3dILXZYS3NzLXNnU21RQ2xmUXdDbzU0VHQzRVpXc0FxQzR5LWd0VnpHNjFHcDhKcFNpQkRtOGtzVXJLT05aVkFQc2NrR1NLbWZoSlhHeVdPazN2QlhGSmxrZw?oc=5",
+      "date": "2026-12-05T19:41:20.000Z",
+      "tags": [
+        "kite"
+      ]
+    },
+    {
+      "id": "1bfcb2b8a84f",
+      "source": "iksurfmag",
+      "source_name": "IKSURFMAG",
+      "title": "Kite Girl Vs Beach buggy",
+      "snippet": "Best way to start a kitesurfing session? The post Kite Girl Vs Beach buggy first appeared on IKSURFMAG.",
+      "url": "https://www.iksurfmag.com/kitesurfing-news/2026/12/kite-girl-vs-beach-buggy/",
+      "date": "2026-12-05T18:00:00.000Z",
+      "image": "https://www.iksurfmag.com/wp-content/uploads/2026/12/maxresdefault-20.jpg",
+      "tags": [
+        "kite"
+      ]
+    },
+    {
+      "id": "d86d3b71e4ac",
+      "source": "google_kite",
+      "source_name": "Google News: Kitesurfing",
+      "title": "Oman-based kitesurfers celebrate success at world’s longest rally - Oman Observer",
+      "snippet": "Oman-based kitesurfers celebrate success at world’s longest rally Oman Observer",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOUEJsNUtabjhkSVdlcHFSVTdaalNXNVRSNkNqZ1V5QTk2dlZkUmxoOGt4WFNIYmlFLTVoX21wcGpyVXc4aTg1eE1BclJhN3BjcW16UDZGTFRIR0FpT193aW1wRlJRWXJqbDEyaExVVEVHNG41eWNaVjNnZW96eUVOVU4yaC1fVFpkQVhiSUY2RUtrMEtCZGplY194a3Z2bVNXR0hjWG1fd2hjM21OTVJxMklCRV9UWGQyYVBKZHBLbmhKNzdmanlN0gFaQVVfeXFMUDVJSHhSVVBrdTg5WGxOU0FXWl9xcDBWVU5XejdLWVdfVFVPOEdURDUwZGQ2dW5ub1IyenJBUHpmc3pxaE8xbGxWZ19MUW5pUzJxNmdLN0YyUXlB?oc=5",
+      "date": "2026-12-05T17:26:15.000Z",
+      "tags": [
+        "kite"
+      ]
+    },
+    {
+      "id": "8cbdf3291aa5",
+      "source": "iksurfmag",
+      "source_name": "IKSURFMAG",
+      "title": "Enjoy your environment! #courtintheact #enviroment #watersports #kiteboarding",
+      "snippet": "When you stop chasing and start enjoying the moments around you… The post Enjoy your environment! #courtintheact #enviroment #watersports #kiteboarding first a…",
+      "url": "https://www.iksurfmag.com/kitesurfing-news/2026/12/enjoy-your-environment-courtintheact-enviroment-watersports-kiteboarding/",
+      "date": "2026-12-05T15:00:00.000Z",
+      "image": "https://www.iksurfmag.com/wp-content/uploads/2026/12/maxresdefault-19.jpg",
+      "tags": [
+        "kite"
+      ]
+    },
+    {
+      "id": "5a159943a327",
+      "source": "windsurf_uk",
+      "source_name": "Windsurf Magazine",
+      "title": "VICTOR FERNANDEZ: PRO SET UP",
+      "snippet": "VICTOR FERNANDEZ: PRO SET UP VICTOR FERNANDEZ: PRO SET UP Ben Proffitt catches up with Victor Fernandez to take a closer look at his Duotone quiver and the sai…",
+      "url": "https://www.windsurf.co.uk/victor-fernandez-pro-set-up/",
+      "date": "2026-12-05T13:03:59.000Z",
+      "image": "https://www.windsurf.co.uk/wp-content/uploads/2026/12/victor-fernandez-pro-set-up-800x600.jpg",
+      "tags": [
+        "wind"
+      ]
+    },
+    {
+      "id": "c9b137d76713",
+      "source": "iksurfmag",
+      "source_name": "IKSURFMAG",
+      "title": "Which darkslide is better?!",
+      "snippet": "Sand vs Water, pick your fave! The post Which darkslide is better?! first appeared on IKSURFMAG.",
+      "url": "https://www.iksurfmag.com/kitesurfing-news/2026/12/which-darkslide-is-better/",
+      "date": "2026-12-05T12:00:00.000Z",
+      "image": "https://www.iksurfmag.com/wp-content/uploads/2026/12/maxresdefault-17.jpg",
+      "tags": [
+        "kite"
+      ]
+    },
+    {
+      "id": "4ef05461e4f9",
+      "source": "iksurfmag",
+      "source_name": "IKSURFMAG",
+      "title": "A dreamy Kitesurf session in Cape Town",
+      "snippet": "Cape Town is delivering! 🌞🌊 If you’re into kitesurfing, chances are you’ve seen some epic videos from Cape Town! It’s one of the world’s most iconic kitesurf…",
+      "url": "https://www.iksurfmag.com/kitesurfing-news/2026/12/a-dreamy-kitesurf-session-in-cape-town/",
+      "date": "2026-12-05T09:00:00.000Z",
+      "image": "https://www.iksurfmag.com/wp-content/uploads/2026/12/maxresdefault-16.jpg",
+      "tags": [
+        "kite"
+      ]
+    },
     {
       "id": "b31acaf4bc06",
       "source": "google_surf",
@@ -28,18 +117,6 @@
       "snippet": "One mindset, two sports : Ian Pegoraro excels in jiu-jitsu and big wave surfing The Maui News",
       "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPQ0RXaFNVRVE4WDNXZjdOYWhTblVJOG9udG9wVWtqVWtRblY0YWhTWkw0MVVIZnFqRVpiV2g2VnNkYmhzV1cxR3l5OXgzQ2prSzVUNjFnMVZUREVjdk9DV2g3YXpMN2NpU0E2bDZmVEZjTEh3dXZZYndBaDI4OHdRV04xel96bHpVVlRPakFNX0cwRG1NWHRBODBMcy0zci1iQXpEMGh3?oc=5",
       "date": "2026-12-05T02:43:06.000Z",
-      "tags": [
-        "surf"
-      ]
-    },
-    {
-      "id": "c8285aa2ca82",
-      "source": "google_surf",
-      "source_name": "Google News: Surfing",
-      "title": "THE WORD FROM WORLDS 2026: Day 2 Update - Surf Life Saving",
-      "snippet": "THE WORD FROM WORLDS 2026: Day 2 Update Surf Life Saving",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBMWW1NQXZ5X0dkWjg2dFRNTW5KbHJRSHlDZlFIel9GODJ6TlVjY3VKaXFNUVdyNG9zaE96Vm9WLTFBdTR6blBZaTlpQUVDTnFQUGRCODVjczFTX01vSkY0UA?oc=5",
-      "date": "2026-12-05T01:05:48.000Z",
       "tags": [
         "surf"
       ]
@@ -76,6 +153,30 @@
       "snippet": "Quiksilver Brings Back ‘Young Guns’ Ski and Snowboard Competition as ‘King of the Groms’ The Inertia",
       "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNY0hiajFXUlZFVWFhTGhkYmVFUHBSNExhV1JFa2diTVdsWFI0dG9hTUo0MmV1X2V4QzhJR3l6MWtwTUVyalZtQk9oWklUd2RpWWhWVVRpOUduRE5hU0NiNGZYVWNrdEdnTXNUeVdxZ3EzaXBKc2wtcTVtakNjNGJIM1JoMzAzRHIxMURyRU5ENzQ0UXV4TlBfV3QwX09hYVRRd1M4MkVyS3FxOEljQV9QUXd2VmVuS0FlX2RZZ09R?oc=5",
       "date": "2026-12-04T22:01:54.000Z",
+      "tags": [
+        "surf"
+      ]
+    },
+    {
+      "id": "ed93e11a4579",
+      "source": "google_surf",
+      "source_name": "Google News: Surfing",
+      "title": "The Imua Triple Crown: A Surf Contest for Moms Who Rip - The Inertia",
+      "snippet": "The Imua Triple Crown: A Surf Contest for Moms Who Rip The Inertia",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOZEdfMndMS3EwNExMV250ZHppbDdpV1dtNFVRY1hSYU5Wb1AyUUpudjgtZ0xBajdpc0FkTTEtUzY4NVdtTDRRVkxYZnJBaFhLalF2RG1fNy1Na2MxODFrNVlaZU9fbjRIVnVHT25wck1SbUFMWjlJSEV0c2R6eVFvV1JCaTBxUDhldXhsWFEtbnQwQV9H?oc=5",
+      "date": "2026-12-04T21:15:07.000Z",
+      "tags": [
+        "surf"
+      ]
+    },
+    {
+      "id": "5c4ebe0654ec",
+      "source": "google_surf",
+      "source_name": "Google News: Surfing",
+      "title": "Top Big Wave Surfers Gather for The Rip Curl Eddie Aikau Big Wave Invitational Opening Ceremony - HAWAIʻI Magazine",
+      "snippet": "Top Big Wave Surfers Gather for The Rip Curl Eddie Aikau Big Wave Invitational Opening Ceremony HAWAIʻI Magazine",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQS2g1dXJOMUVvRzBzeW9HbTBRa0ZOWXA2NVNxX3AzdFhheGk1V3VmWDZrNmRqbmd3bmVKNmozTWczT3Blc3FsY3BpcVZqLVhOQXRuZUczanY0NzdKNnFia01jWmVDcXFCN01NeFBsSWthcmlsMW5iWWpwRU5ETFpsMTk2U3ViMHVzTFE?oc=5",
+      "date": "2026-12-04T20:12:27.000Z",
       "tags": [
         "surf"
       ]
@@ -206,18 +307,6 @@
       ]
     },
     {
-      "id": "716b7a08b5dd",
-      "source": "google_surf",
-      "source_name": "Google News: Surfing",
-      "title": "Australian Surfing Legend Terry Richardson to Join Hall of Fame - Sportzhub",
-      "snippet": "Australian Surfing Legend Terry Richardson to Join Hall of Fame Sportzhub",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOUUw2ZmdjZE1JMng3ZnJNT09DYUNzZmMxMzdSbloyd0pKcDZtMTV0b0ZxWXg0V2p0VDhSOGIxckZxUEZfUTlXWHBBZjRwVmJTeV9rTHdIMUk1ZF9fNjY0UEc1SWdTOGpOTWVTWllCUVJnVmFnSnZrQW9VeE1VbjdMRlpCWU9RZ1psQlZHVElicmZTdGZhMGFIX1hOb1Vtc25OeHFYYg?oc=5",
-      "date": "2026-12-03T20:54:42.000Z",
-      "tags": [
-        "surf"
-      ]
-    },
-    {
       "id": "e6b4d8e82167",
       "source": "iksurfmag",
       "source_name": "IKSURFMAG",
@@ -228,18 +317,6 @@
       "image": "https://www.iksurfmag.com/wp-content/uploads/2026/12/maxresdefault-10.jpg",
       "tags": [
         "kite"
-      ]
-    },
-    {
-      "id": "c0c2c8362e3a",
-      "source": "google_surf",
-      "source_name": "Google News: Surfing",
-      "title": "Surfers await big waves as Eddie Aikau competition window approaches - Hawaii News Now",
-      "snippet": "Surfers await big waves as Eddie Aikau competition window approaches Hawaii News Now",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNblVzS0ozTzN4R0NQaXp1SnBBdjFDQ2liYTlEU01YU19KaU5FNTJEZ253bFp6Ml9MdDhWejJyRWotQXlJYm0yTDJKOU5CU1dDaUUzUnBnZHowaGlXRTU5bG1Xei1zZVVQbGgxMVFRZWNNVnVNMXRHU0hGY3hyMDhzYzJacTJjaUlXZ1FRdkJJVkpwRW1XZDktZTMxeGdzYW1LQTFTbjc0M3c3bmZvQTZsaUszSQ?oc=5",
-      "date": "2026-12-03T16:03:13.000Z",
-      "tags": [
-        "surf"
       ]
     },
     {
@@ -269,16 +346,15 @@
       ]
     },
     {
-      "id": "a4073a15bced",
-      "source": "iksurfmag",
-      "source_name": "IKSURFMAG",
-      "title": "Cause. Why not? #shorts #shortvideo #kitesurfing #kitesurf",
-      "snippet": "Slowing it down for a second… The post Cause. Why not? #shorts #shortvideo #kitesurfing #kitesurf first appeared on IKSURFMAG.",
-      "url": "https://www.iksurfmag.com/kitesurfing-news/2026/12/cause-why-not-shorts-shortvideo-kitesurfing-kitesurf/",
-      "date": "2026-12-03T12:00:00.000Z",
-      "image": "https://www.iksurfmag.com/wp-content/uploads/2026/12/maxresdefault-8.jpg",
+      "id": "f684e369ab7f",
+      "source": "google_surf",
+      "source_name": "Google News: Surfing",
+      "title": "Student Athlete of the Week: Maizy Gordon - Los Angeles Sentinel",
+      "snippet": "Student Athlete of the Week: Maizy Gordon Los Angeles Sentinel",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBEWURudG8wMkdQOXJ1S3ZrWjUzUHp1NkYtYWs5SDliYndHSlBEX3lFWnB4OHM5Um9FS1hmM05hbFFBeVRQMHVyVDBjNWJRUGZkSjB3M2RUUnZabWp5aHhiS2UyV1Q0WDdxNzVfR0lfMkhzRGo5QVNN?oc=5",
+      "date": "2026-12-03T10:14:55.000Z",
       "tags": [
-        "kite"
+        "surf"
       ]
     },
     {
@@ -302,81 +378,6 @@
       "snippet": "High Ambitions Maui Nō Ka ʻOi",
       "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNQmR3YU1keFdfbl9tdDBHbk1mbExNRjlkZW96NWNrMGVUak9iVHFMUS1jbHdYTDBGZUJ0TDloX3BlR3JfbU1mc3VsMUh1YWx4Z0JRblloLTJINllGTG0weWREcUZxSTZLRUk3VGVtd2lXZWNqbVVSSGp2S3VxaE9ZeTAxek1VRFRFZnhxN3pnOVZQdVpWbUdfNHhIZWZIUFE?oc=5",
       "date": "2026-12-03T03:42:27.000Z",
-      "tags": [
-        "kite"
-      ]
-    },
-    {
-      "id": "3ea3a6a3f44f",
-      "source": "google_surf",
-      "source_name": "Google News: Surfing",
-      "title": "Florida native makes surfing history at World Junior Championship in El Salvador - WFTV",
-      "snippet": "Florida native makes surfing history at World Junior Championship in El Salvador WFTV",
-      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPREp1WDRPcnRmbHNRU3BGWDlwRVRteS1xU3F0R2VsMzU4SGxQN3BtT0hTem1oT08tdzJGMkp3OGlfMVNXOWRmbzNVeDkwWkVucXZZblJnRGk2SXZ5eUs0U1BNNTdHdGhyeHpLOHlPZUppdnoxYm9YQTdfVUM0dHZMN0NEOEFueXhZeUV4R2ladVgwMWJwYjdzUGgtMlU1YXNUUUhPV3lTYW1Ua1V3QWdJaWR5RzI5dUtxbmZjYnZzNERPVkJldzZ3WGZQR2V0N2_SAeMBQVVfeXFMTVNhVEFVOTFMTU5oMHpQRzZMdS1BZEY4OUZYdHhxdHlNM1FrVDYzY084dUFoZlFPMVY4OWR4RzVac080UTRaSEIzd1JXRzBCNmhzdTlQRTJwWnVvdnVHSE1HREc2UXd6UUxwVTlhOWZUNk1rTDFTUlh6bldQcmpITFpqNTR2Z1Y3dlNOb0g3N1NLUjJsS1VDUkNYUG1VUk42V0s0djI3UUJ5dTgxNm5JQk1mMExmWk1UV3RWc2FiYmwwREpIWWN1TXdXZ2l3Y0UwZ1JGQm5UT1Q4aVhqRE81N09HT0k?oc=5",
-      "date": "2026-12-02T22:55:38.000Z",
-      "tags": [
-        "surf"
-      ]
-    },
-    {
-      "id": "9f3482b78013",
-      "source": "iksurfmag",
-      "source_name": "IKSURFMAG",
-      "title": "ION Athlete Files: Ready for King of the Air",
-      "snippet": "Four Riders. Four Choices. As we are waiting for the lights to turn green at this year’s King of the Air, we asked our athletes for their harness choice. Four…",
-      "url": "https://www.iksurfmag.com/kitesurfing-news/2026/12/ion-athlete-files-ready-for-king-of-the-air/",
-      "date": "2026-12-02T21:00:00.000Z",
-      "image": "https://www.iksurfmag.com/wp-content/uploads/2026/12/03-ion-athlete-files.jpg",
-      "tags": [
-        "kite"
-      ]
-    },
-    {
-      "id": "717251c5facb",
-      "source": "google_kite",
-      "source_name": "Google News: Kitesurfing",
-      "title": "Formula Kite stays in the hunt for Brisbane 2032 - Live Sail Die",
-      "snippet": "Formula Kite stays in the hunt for Brisbane 2032 Live Sail Die",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQNlFkMmItYlJDMGI0XzJMNnFpV1hhandiUjhSTUplcFFFU3g5TzRiSnl0MlFqRHQ4UERJTjFiR1BRS0doT3VUcUJiVzQ0clExWm40Wl9VeWJ1VXJVcV80N0tKRENkdmxkMzY3VHN3eGVIQUNZLTFQX3NHLXRHWFFQczN0M3JqSFFnNjBUM19adnBvUUhPS1hmU3BDaDNEV1k5?oc=5",
-      "date": "2026-12-02T20:24:29.000Z",
-      "tags": [
-        "kite"
-      ]
-    },
-    {
-      "id": "c19e420e92d7",
-      "source": "google_surf",
-      "source_name": "Google News: Surfing",
-      "title": "2026 Panhandle Surf Competition aims to grow local surfing community - WJHG",
-      "snippet": "2026 Panhandle Surf Competition aims to grow local surfing community WJHG",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOM0Zsc2xSWlozX2txYUZOaXFVMGM2c0JpMG9TNDFLU29aMnBhWlVJRWdydF94WDNCNjBvcnhiNl9VM2paX045QjFRR2FnYmxXOHJRbHhCMzgzS3hCZURNQ2hRcEdteU81UVoyaGgyZDcxbllUTEpqVVBYNWNLNmVqRWxFaG9IdlNxS193TlpQNzBLWEVRTUZtR0pGQVU4cknSAbMBQVVfeXFMTmthZHpyUF9hUWZ6YmxpOHBSLVFRRnd4c2gwSG5MM0xXWW1mUm1GeUh1a3pUbkprblloRE9HYXdHbEVUV0pFUGlXbHR0MjJtNUxhdlVSejk0Z3psZTNHQ2YzRDAwaU9xOUhKbmVZcmFra0thMXNsRnZLWFotM2dnZGdqYVpXLTZlalI2TkR5S1lxdFFvUjNCV3p0TUd4bXExV19ldmp2TDFiRUtzUkVvdHRFUHc?oc=5",
-      "date": "2026-12-02T19:40:00.000Z",
-      "tags": [
-        "surf"
-      ]
-    },
-    {
-      "id": "07c9ea30a905",
-      "source": "iksurfmag",
-      "source_name": "IKSURFMAG",
-      "title": "The latest Women’s Wetsuits for F/W 27",
-      "snippet": "The New Range Fall/Winter Collection for 2027 is here! And that means new updates and arrivals 🤩 🤩 We’ll walk you through some of the newest updates to the w…",
-      "url": "https://www.iksurfmag.com/kitesurfing-news/2026/12/the-latest-womens-wetsuits-for-f-w-27/",
-      "date": "2026-12-02T18:00:00.000Z",
-      "image": "https://www.iksurfmag.com/wp-content/uploads/2026/12/maxresdefault-7.jpg",
-      "tags": [
-        "kite"
-      ]
-    },
-    {
-      "id": "7f6a4510f2f2",
-      "source": "iksurfmag",
-      "source_name": "IKSURFMAG",
-      "title": "Sofa Session Series | 07 – Hugo Wigglesworth",
-      "snippet": "Kiteboarder Hugo Wigglesworth pulls up a seat on the WOO Sofa Session Series with Jett Bradshaw, at the beach in Cape Town. Why kite angle and yank matter when…",
-      "url": "https://www.iksurfmag.com/kitesurfing-news/2026/12/sofa-session-series-07-hugo-wigglesworth/",
-      "date": "2026-12-02T15:00:00.000Z",
-      "image": "https://www.iksurfmag.com/wp-content/uploads/2026/12/maxresdefault-6.jpg",
       "tags": [
         "kite"
       ]
