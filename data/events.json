@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T14:17:28.007Z",
+  "generated_at": "2026-12-05T15:10:27.119Z",
   "source_status": {
     "gka": "ok",
     "wsl": "ok",
@@ -289,7 +289,7 @@
     },
     {
       "id": "pwa-2026-wissant-wave-classic",
-      "name": "2026 Wissant Wave Classic",
+      "name": "2026 Wissant Wave Classic ****",
       "tour": "PWA",
       "sport": "wind",
       "start_date": "2026-09-12",
