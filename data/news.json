@@ -1,13 +1,98 @@
 {
-  "generated_at": "2026-12-04T20:47:50.394Z",
+  "generated_at": "2026-12-05T07:43:07.274Z",
   "source_status": {
     "iksurfmag": "ok",
-    "windsurf_uk": "failed",
+    "windsurf_uk": "ok",
     "google_wing": "ok",
     "google_kite": "ok",
     "google_surf": "ok"
   },
   "items": [
+    {
+      "id": "b31acaf4bc06",
+      "source": "google_surf",
+      "source_name": "Google News: Surfing",
+      "title": "Rising Sun Flag Surfboard Spotted Again at World's Most Prestigious Surfing Competition - 국민일보",
+      "snippet": "Rising Sun Flag Surfboard Spotted Again at World's Most Prestigious Surfing Competition 국민일보",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE52UlVMZDJBRmNHcEQtQ1pyUU50Z3VoYUNPS3BDTzFLMXVmazdXTzhwMmZueExCMFFYczJMdkxsRjZTZ21EMktpdDBTRUhXUzRDZUFKQ2FZY0J4c0JS?oc=5",
+      "date": "2026-12-05T03:09:00.000Z",
+      "tags": [
+        "surf"
+      ]
+    },
+    {
+      "id": "ec5e71c35850",
+      "source": "google_surf",
+      "source_name": "Google News: Surfing",
+      "title": "One mindset, two sports : Ian Pegoraro excels in jiu-jitsu and big wave surfing - The Maui News",
+      "snippet": "One mindset, two sports : Ian Pegoraro excels in jiu-jitsu and big wave surfing The Maui News",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPQ0RXaFNVRVE4WDNXZjdOYWhTblVJOG9udG9wVWtqVWtRblY0YWhTWkw0MVVIZnFqRVpiV2g2VnNkYmhzV1cxR3l5OXgzQ2prSzVUNjFnMVZUREVjdk9DV2g3YXpMN2NpU0E2bDZmVEZjTEh3dXZZYndBaDI4OHdRV04xel96bHpVVlRPakFNX0cwRG1NWHRBODBMcy0zci1iQXpEMGh3?oc=5",
+      "date": "2026-12-05T02:43:06.000Z",
+      "tags": [
+        "surf"
+      ]
+    },
+    {
+      "id": "c8285aa2ca82",
+      "source": "google_surf",
+      "source_name": "Google News: Surfing",
+      "title": "THE WORD FROM WORLDS 2026: Day 2 Update - Surf Life Saving",
+      "snippet": "THE WORD FROM WORLDS 2026: Day 2 Update Surf Life Saving",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBMWW1NQXZ5X0dkWjg2dFRNTW5KbHJRSHlDZlFIel9GODJ6TlVjY3VKaXFNUVdyNG9zaE96Vm9WLTFBdTR6blBZaTlpQUVDTnFQUGRCODVjczFTX01vSkY0UA?oc=5",
+      "date": "2026-12-05T01:05:48.000Z",
+      "tags": [
+        "surf"
+      ]
+    },
+    {
+      "id": "d70c0f400ff2",
+      "source": "google_kite",
+      "source_name": "Google News: Kitesurfing",
+      "title": "Formula Kite one step closer to Brisbane 2032 - Mysailing",
+      "snippet": "Formula Kite one step closer to Brisbane 2032 Mysailing",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPb3R5UXItdXExcUVSUFhWa3RELXpEdzBSR3ZJMDRydXdPcUhDQ2R2UnVzeUpyZzNrYzBWM2V5SjBWWm91cWlxd0V1WTdzOTg1NU5QeDFLLV90QmsxYVhaampBT1J4YnJZcWtCUE0xQXJRYTZtdXhFWHVOVDRBN3E0cA?oc=5",
+      "date": "2026-12-04T23:14:41.000Z",
+      "tags": [
+        "kite"
+      ]
+    },
+    {
+      "id": "b9b416dc1f95",
+      "source": "google_surf",
+      "source_name": "Google News: Surfing",
+      "title": "citywave World Championships 2027 at Wai Kai - Aloha State Daily",
+      "snippet": "citywave World Championships 2027 at Wai Kai Aloha State Daily",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOX3ZDNXQwR3M5VUV6SDFVRHdfSHF6UjUzWktqQmhsbWFhd1ZxTGxid0o4dDRnSGlOZ0JkcVZSVWNTY3lPTXJvd0Q4cjBsUk83NzJ5SzFWUTk5SlhKUm5JV0hQY1RtdnJJZnhmVXZfSFJjVjdLMk93b0tnUDlabVNrWk04eXRyZw?oc=5",
+      "date": "2026-12-04T23:00:00.000Z",
+      "tags": [
+        "surf"
+      ]
+    },
+    {
+      "id": "8f1acb4fe304",
+      "source": "google_surf",
+      "source_name": "Google News: Surfing",
+      "title": "Quiksilver Brings Back ‘Young Guns’ Ski and Snowboard Competition as ‘King of the Groms’ - The Inertia",
+      "snippet": "Quiksilver Brings Back ‘Young Guns’ Ski and Snowboard Competition as ‘King of the Groms’ The Inertia",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNY0hiajFXUlZFVWFhTGhkYmVFUHBSNExhV1JFa2diTVdsWFI0dG9hTUo0MmV1X2V4QzhJR3l6MWtwTUVyalZtQk9oWklUd2RpWWhWVVRpOUduRE5hU0NiNGZYVWNrdEdnTXNUeVdxZ3EzaXBKc2wtcTVtakNjNGJIM1JoMzAzRHIxMURyRU5ENzQ0UXV4TlBfV3QwX09hYVRRd1M4MkVyS3FxOEljQV9QUXd2VmVuS0FlX2RZZ09R?oc=5",
+      "date": "2026-12-04T22:01:54.000Z",
+      "tags": [
+        "surf"
+      ]
+    },
+    {
+      "id": "c75ec0e28165",
+      "source": "iksurfmag",
+      "source_name": "IKSURFMAG",
+      "title": "If you don’t crash, you’re not trying hard enough",
+      "snippet": "Failure equals success The post If you don’t crash, you’re not trying hard enough first appeared on IKSURFMAG.",
+      "url": "https://www.iksurfmag.com/kitesurfing-news/2026/12/if-you-dont-crash-youre-not-trying-hard-enough/",
+      "date": "2026-12-04T18:00:00.000Z",
+      "image": "https://www.iksurfmag.com/wp-content/uploads/2026/12/maxresdefault-15.jpg",
+      "tags": [
+        "kite"
+      ]
+    },
     {
       "id": "e622c8ce6088",
       "source": "google_surf",
@@ -72,27 +157,16 @@
       ]
     },
     {
-      "id": "3fc785822408",
-      "source": "google_surf",
-      "source_name": "Google News: Surfing",
-      "title": "Teenager prepares to take on Europe's best rising surfing stars this weekend - InYourArea",
-      "snippet": "Teenager prepares to take on Europe's best rising surfing stars this weekend InYourArea",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNOGFTejdjay1Rck1lY2tIVWtmV19RYnVvUklfc0hUdjRFdVZSMXkzN1pHNTV1RFJVdmp2NUplcHlXckFCei10REc2QlhENDRGRkxsV1R4MGkxMHJiRjRzU01CT1FKWmVkbXpkUF9GUDBPdi01aURCWGMtQy1TSGg5VXFvOVJydUFaMVhXc0RZV0hkR0xOZ2ZtbTZCQ2NqMmQ0TXVxQXItb2lmcmxLZWc?oc=5",
-      "date": "2026-12-04T08:24:16.000Z",
+      "id": "3e8456649b7e",
+      "source": "windsurf_uk",
+      "source_name": "Windsurf Magazine",
+      "title": "CORNISH CARNAGE… PART 1",
+      "snippet": "CORNISH CARNAGE… PART 1 CORNISH CARNAGE… PART 1 There are road trips, and then there are missions that make you question your sanity. This weeks sojourn to Cor…",
+      "url": "https://www.windsurf.co.uk/cornish-carnage-part-1/",
+      "date": "2026-12-04T05:49:27.000Z",
+      "image": "https://www.windsurf.co.uk/wp-content/uploads/2026/12/D3A8637-800x600.jpg",
       "tags": [
-        "surf"
-      ]
-    },
-    {
-      "id": "e14c4a4db9bd",
-      "source": "google_surf",
-      "source_name": "Google News: Surfing",
-      "title": "Eddie Aikau Invitational Opens at Waimea Bay - Wisevoter",
-      "snippet": "Eddie Aikau Invitational Opens at Waimea Bay Wisevoter",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNVXZ6dnZTQW1oMHY3c0tNWFdTSmdKTHMtc0pVNHlIUXlvNFBiQUNteDhWLUEwQWdrVUJnUjFua01FOThTeVpDZUV6NFVtcWFwb1hWZHoxQzdfVTlJeDh2TDZoVm0wQVlLcVAtdjJsUXVuR2Y4VGdIVTUyS095RV9UQkVEYnZOZk9IM3NSNkNZaVhvbWpFNlFKUFQ1aw?oc=5",
-      "date": "2026-12-04T05:50:20.000Z",
-      "tags": [
-        "surf"
+        "wind"
       ]
     },
     {
@@ -120,42 +194,6 @@
       ]
     },
     {
-      "id": "fad5773fff66",
-      "source": "google_surf",
-      "source_name": "Google News: Surfing",
-      "title": "Durban lifesaver Janeira Reddy set for second world championships - The Mercury.co.za",
-      "snippet": "Durban lifesaver Janeira Reddy set for second world championships The Mercury.co.za",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQNV9CbWFHUzNTdGdJd1E5WXNHMmktM1pLcXctcm5LUVIzZXI0SGdNbHdZazZwMUpvel9aY0NDa25VcHFHSHEybXJJTE9IOHhCMVlRMGdIYzNNakl6cWxhbWQwTXZtd0QtUThBcnNHcjhwV0laUjBndklpT1IwLVRMdHJDalhYZlVZUVQ1YTNvMXYtUEx3UWUyUmZVMWtTVDlFcm1qV21Na2hjQ0VqYVRWV1NTb1FUZw?oc=5",
-      "date": "2026-12-04T03:04:59.000Z",
-      "tags": [
-        "surf"
-      ]
-    },
-    {
-      "id": "66be9c16c169",
-      "source": "google_surf",
-      "source_name": "Google News: Surfing",
-      "title": "Brevard County Surfing Champion - WKMG",
-      "snippet": "Brevard County Surfing Champion WKMG",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPajVCSGl6VzhVRWR5ejRyTzVmRWk1amVrVnpKU01CNEhiS2J3VGl0SnFKWUJtOU9VZWZEdk0tSXd3Smg3S2ExeUV2RnhURVYyZVpsM1gtX0Exb1d1bzRDN1V2M01FNjN5MEFnYVdVRnczTHJhYTBFN05UcTI0MlNhTTVFdE81aTBjWHVR?oc=5",
-      "date": "2026-12-04T02:01:26.000Z",
-      "tags": [
-        "surf"
-      ]
-    },
-    {
-      "id": "4ae951a42caa",
-      "source": "google_surf",
-      "source_name": "Google News: Surfing",
-      "title": "THE WORD FROM WORLDS 2026: Day 1 Update - Surf Life Saving",
-      "snippet": "THE WORD FROM WORLDS 2026: Day 1 Update Surf Life Saving",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9WLWUzZFFuRUtaQlBZZGtVNzFHMDFocG15WEFfT3ZNUnM5bzlWRnJsYkZra3JoQUFabFJsc0ltUlYyOXlveDJ2ZEN2SmdxdlhnVVV5a0tPaGFBUGdTLXJGUWFjMU81VkI2anc?oc=5",
-      "date": "2026-12-04T01:27:29.000Z",
-      "tags": [
-        "surf"
-      ]
-    },
-    {
       "id": "bf0699f1a84a",
       "source": "google_kite",
       "source_name": "Google News: Kitesurfing",
@@ -175,30 +213,6 @@
       "snippet": "Australian Surfing Legend Terry Richardson to Join Hall of Fame Sportzhub",
       "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOUUw2ZmdjZE1JMng3ZnJNT09DYUNzZmMxMzdSbloyd0pKcDZtMTV0b0ZxWXg0V2p0VDhSOGIxckZxUEZfUTlXWHBBZjRwVmJTeV9rTHdIMUk1ZF9fNjY0UEc1SWdTOGpOTWVTWllCUVJnVmFnSnZrQW9VeE1VbjdMRlpCWU9RZ1psQlZHVElicmZTdGZhMGFIX1hOb1Vtc25OeHFYYg?oc=5",
       "date": "2026-12-03T20:54:42.000Z",
-      "tags": [
-        "surf"
-      ]
-    },
-    {
-      "id": "377803f1d610",
-      "source": "google_surf",
-      "source_name": "Google News: Surfing",
-      "title": "Brent Shield wins two golds for SA on Day 4 of Lifesaving World Championships - IOL",
-      "snippet": "Brent Shield wins two golds for SA on Day 4 of Lifesaving World Championships IOL",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQMnpJelduN1ZZN25LN1VMSXBRemFDaDlnU09OU04wczJNODk0aW1uT3Z5NzJlWjh4a2xOLUZreUlJa0Y2ZzFQcVphX0RudVdkYnNDbHJDVU5MMWNnaFdXaGtfajhRTEdLa1VDVU01dUNWbXdvLXFyNVV1YlVaaWEzR25EbDZXMHBkMXZFdFFTV3JKWGt0YXE0R0VZdmRNaTFJSUEwc0VndElHUnh2TWNaaml5VQ?oc=5",
-      "date": "2026-12-03T19:42:00.000Z",
-      "tags": [
-        "surf"
-      ]
-    },
-    {
-      "id": "8470eaf40849",
-      "source": "google_surf",
-      "source_name": "Google News: Surfing",
-      "title": "Alana Lopez Wins 2026 World Junior Surfing Title - Wisevoter",
-      "snippet": "Alana Lopez Wins 2026 World Junior Surfing Title Wisevoter",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNeUw0b1lQbS1RMEtMakR5RHRRUnRhYU5xOTZtdVFEU3gzcFNsQThiTnprVnNOM1pfNGVORmlkUnVxSjhWakdvOExMOFRoT2tXTkx6WTlXTGowLWo2VlktUURQdk5OUlViQ053RjY1dURRTy1ULWhQYmNxYmJiZG01aXIxWk9Cc3MyS2dGclpvVHFLMGoyUG1Jeg?oc=5",
-      "date": "2026-12-03T19:20:25.000Z",
       "tags": [
         "surf"
       ]
@@ -229,6 +243,19 @@
       ]
     },
     {
+      "id": "9e7dfc21ce33",
+      "source": "windsurf_uk",
+      "source_name": "Windsurf Magazine",
+      "title": "THE WILD ATLANTIC WAY: FIVE OCEANS",
+      "snippet": "THE WILD ATLANTIC WAY: FIVE OCEANS THE WILD ATLANTIC WAY: FIVE OCEANS The crew from 5 Oceans went exploring in Ireland after the Mayo Mayhem event and scored s…",
+      "url": "https://www.windsurf.co.uk/the-wild-atlantic-way-five-oceans/",
+      "date": "2026-12-03T15:37:24.000Z",
+      "image": "https://www.windsurf.co.uk/wp-content/uploads/2026/12/the-wild-atlantic-way-five-ocean-800x600.jpg",
+      "tags": [
+        "wind"
+      ]
+    },
+    {
       "id": "86ca6ac3b6dc",
       "source": "iksurfmag",
       "source_name": "IKSURFMAG",
@@ -239,18 +266,6 @@
       "image": "https://www.iksurfmag.com/wp-content/uploads/2026/12/maxresdefault-9.jpg",
       "tags": [
         "kite"
-      ]
-    },
-    {
-      "id": "d9266b909726",
-      "source": "google_surf",
-      "source_name": "Google News: Surfing",
-      "title": "European surfing championships take over Playa de las Américas - Canarian Weekly",
-      "snippet": "European surfing championships take over Playa de las Américas Canarian Weekly",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOWHVCZDNwaEFIcjJZSks3RnIzVkVaS0FNUVRhSHdZcmRZNW9QT0FQSXNWdVBLWjdaak5PdDAzc1h0MlNMdzJvaGdXTGd2a29pNVd2REpqU0RZZDlHVWFFQ0tEaS01NDM2a1JraWNSeWpqc3pLQ09Od0NIektIbW1CbzVmeGlFYk1wcnlQMUNWUnJTLWRRemlmOW9tX0xXSVVN?oc=5",
-      "date": "2026-12-03T14:29:36.000Z",
-      "tags": [
-        "surf"
       ]
     },
     {
@@ -267,15 +282,16 @@
       ]
     },
     {
-      "id": "242ad5fad5a6",
-      "source": "google_surf",
-      "source_name": "Google News: Surfing",
-      "title": "Little Andaman to host international surfing competitions in April 2027 - Newsband",
-      "snippet": "Little Andaman to host international surfing competitions in April 2027 Newsband",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOcWJpZjlKT3BJOFoyS2ZWY0NsZ3Q3RFhuM2ZTRzhvTTY1Qy1sRTVJTE94eG1sSmdCYUd4blA2MkF2Q0NuT2ZFa3NiUDlIXzJNYjd4YkM2b2pEZkhNWTdLNlc1bndMOVFITmZSd3hYMFZ2aWFHeVdIZC01amtJNnptc0NHcFh5SldoQWZ3a3F4SDhBakNwTy1QWkJLblNvVVI2TTRtd2JRYkp1TGNQWFlJ?oc=5",
-      "date": "2026-12-03T11:13:52.000Z",
+      "id": "c412845cc5c9",
+      "source": "windsurf_uk",
+      "source_name": "Windsurf Magazine",
+      "title": "MARINE HUNTER: DREAMS, DRAMA AND A WORLD TITLE!",
+      "snippet": "MARINE HUNTER: DREAMS, DRAMA AND A WORLD TITLE! MARINE HUNTER: DREAMS, DRAMA & A WORLD TITLE! Marine Hunter’s journey to becoming the 2026 Women’s Wave World C…",
+      "url": "https://www.windsurf.co.uk/marine-hunter-dreams-drama-and-a-world-title/",
+      "date": "2026-12-03T06:03:12.000Z",
+      "image": "https://www.windsurf.co.uk/wp-content/uploads/2026/12/Z725469FishBowlDiaries-800x600.jpg",
       "tags": [
-        "surf"
+        "wind"
       ]
     },
     {
@@ -291,18 +307,6 @@
       ]
     },
     {
-      "id": "68857c7610df",
-      "source": "google_surf",
-      "source_name": "Google News: Surfing",
-      "title": "Surfing history swells into Bulli’s new museum - The Bugle app",
-      "snippet": "Surfing history swells into Bulli’s new museum The Bugle app",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQNDJOTVVhQ3M3S1A4ZFRKNDV3c25wUFBjODVKMWQ5dV8zX0I0XzltSllKaENlc3luYkY5RFQ0SmJPQnRPWlpwc1k4clM0UWZlaTFGYzZxb1dDYzhvNHd0MG5ld2U4RkJudm9XQWhnRmNSRjBoWExrakhsa3JHU0FrY3QwSmFhdVdRSU5YblRPaXhVbU1IVjJjdXF2SUs?oc=5",
-      "date": "2026-12-02T23:38:20.000Z",
-      "tags": [
-        "surf"
-      ]
-    },
-    {
       "id": "3ea3a6a3f44f",
       "source": "google_surf",
       "source_name": "Google News: Surfing",
@@ -310,18 +314,6 @@
       "snippet": "Florida native makes surfing history at World Junior Championship in El Salvador WFTV",
       "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPREp1WDRPcnRmbHNRU3BGWDlwRVRteS1xU3F0R2VsMzU4SGxQN3BtT0hTem1oT08tdzJGMkp3OGlfMVNXOWRmbzNVeDkwWkVucXZZblJnRGk2SXZ5eUs0U1BNNTdHdGhyeHpLOHlPZUppdnoxYm9YQTdfVUM0dHZMN0NEOEFueXhZeUV4R2ladVgwMWJwYjdzUGgtMlU1YXNUUUhPV3lTYW1Ua1V3QWdJaWR5RzI5dUtxbmZjYnZzNERPVkJldzZ3WGZQR2V0N2_SAeMBQVVfeXFMTVNhVEFVOTFMTU5oMHpQRzZMdS1BZEY4OUZYdHhxdHlNM1FrVDYzY084dUFoZlFPMVY4OWR4RzVac080UTRaSEIzd1JXRzBCNmhzdTlQRTJwWnVvdnVHSE1HREc2UXd6UUxwVTlhOWZUNk1rTDFTUlh6bldQcmpITFpqNTR2Z1Y3dlNOb0g3N1NLUjJsS1VDUkNYUG1VUk42V0s0djI3UUJ5dTgxNm5JQk1mMExmWk1UV3RWc2FiYmwwREpIWWN1TXdXZ2l3Y0UwZ1JGQm5UT1Q4aVhqRE81N09HT0k?oc=5",
       "date": "2026-12-02T22:55:38.000Z",
-      "tags": [
-        "surf"
-      ]
-    },
-    {
-      "id": "3d1b2ced3451",
-      "source": "google_surf",
-      "source_name": "Google News: Surfing",
-      "title": "Shield sets the pace with double gold at lifesaving champs - HeraldLIVE",
-      "snippet": "Shield sets the pace with double gold at lifesaving champs HeraldLIVE",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQaU1QTHVvZW9xVVNiVmQyeDk4RFpqaGZLNGdLTTJCLTBpMlJ2RHVnVmlqdzN2QXZ0NHpxTXpTSk54eDFSeXFvelo3enc2UmZLX1IzTWtOSG9CMkQ3RkFWYnJBNUZubVoxMWhuQjdDMFJGWHl6ZWhtTGlUYnhCQ1E5eW9VRWFBZXY3cUQyZHpqcTFEWkVQRTY1QS1QRVpESmJ4aFFzQThvQUZ1bzd5akhWMA?oc=5",
-      "date": "2026-12-02T21:37:39.000Z",
       "tags": [
         "surf"
       ]
@@ -335,6 +327,18 @@
       "url": "https://www.iksurfmag.com/kitesurfing-news/2026/12/ion-athlete-files-ready-for-king-of-the-air/",
       "date": "2026-12-02T21:00:00.000Z",
       "image": "https://www.iksurfmag.com/wp-content/uploads/2026/12/03-ion-athlete-files.jpg",
+      "tags": [
+        "kite"
+      ]
+    },
+    {
+      "id": "717251c5facb",
+      "source": "google_kite",
+      "source_name": "Google News: Kitesurfing",
+      "title": "Formula Kite stays in the hunt for Brisbane 2032 - Live Sail Die",
+      "snippet": "Formula Kite stays in the hunt for Brisbane 2032 Live Sail Die",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQNlFkMmItYlJDMGI0XzJMNnFpV1hhandiUjhSTUplcFFFU3g5TzRiSnl0MlFqRHQ4UERJTjFiR1BRS0doT3VUcUJiVzQ0clExWm40Wl9VeWJ1VXJVcV80N0tKRENkdmxkMzY3VHN3eGVIQUNZLTFQX3NHLXRHWFFQczN0M3JqSFFnNjBUM19adnBvUUhPS1hmU3BDaDNEV1k5?oc=5",
+      "date": "2026-12-02T20:24:29.000Z",
       "tags": [
         "kite"
       ]
@@ -365,15 +369,16 @@
       ]
     },
     {
-      "id": "134a7fde3dfa",
-      "source": "google_surf",
-      "source_name": "Google News: Surfing",
-      "title": "SA claim three golds on Day 3 of the Lifesaving World Championships - IOL",
-      "snippet": "SA claim three golds on Day 3 of the Lifesaving World Championships IOL",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPNmhMVko4OHQ2S2VhUVZjQ2Y2MV9SX19xek85dmNxN09nQkRoMzctYWI5QzlZTDFhZU9SV0NjanczekxDLXJ5b0FBUnNzNXp2M2pBbTI0RTdyYllUMW1Cenp0c0RFclppSlRQSDhROWY4Vl9oejA3cE9EQ3JqX2c5eFhyVUJxWGxjZWpKblN6a1pwcmZXUkYtQ1BXMDVRWGtNdzZOWXF3?oc=5",
-      "date": "2026-12-02T17:20:00.000Z",
+      "id": "7f6a4510f2f2",
+      "source": "iksurfmag",
+      "source_name": "IKSURFMAG",
+      "title": "Sofa Session Series | 07 – Hugo Wigglesworth",
+      "snippet": "Kiteboarder Hugo Wigglesworth pulls up a seat on the WOO Sofa Session Series with Jett Bradshaw, at the beach in Cape Town. Why kite angle and yank matter when…",
+      "url": "https://www.iksurfmag.com/kitesurfing-news/2026/12/sofa-session-series-07-hugo-wigglesworth/",
+      "date": "2026-12-02T15:00:00.000Z",
+      "image": "https://www.iksurfmag.com/wp-content/uploads/2026/12/maxresdefault-6.jpg",
       "tags": [
-        "surf"
+        "kite"
       ]
     }
   ]
