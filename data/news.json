@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T20:27:26.996Z",
+  "generated_at": "2026-12-06T07:28:32.425Z",
   "source_status": {
     "iksurfmag": "ok",
     "windsurf_uk": "ok",
@@ -8,6 +8,55 @@
     "google_surf": "ok"
   },
   "items": [
+    {
+      "id": "9be8077b9fae",
+      "source": "windsurf_uk",
+      "source_name": "Windsurf Magazine",
+      "title": "CORNISH CARNAGE… PART 2",
+      "snippet": "CORNISH CARNAGE… PART 2 CORNISH CARNAGE… PART 2 After Monday’s full-on battering at Gwithian, Tuesday promised a slightly more civilised affair. A change of sp…",
+      "url": "https://www.windsurf.co.uk/cornish-carnage-part-2/",
+      "date": "2026-12-06T07:00:36.000Z",
+      "image": "https://www.windsurf.co.uk/wp-content/uploads/2026/12/DJI_20261201120902_0637_D-800x600.jpg",
+      "tags": [
+        "wind"
+      ]
+    },
+    {
+      "id": "45256e3e6a14",
+      "source": "google_surf",
+      "source_name": "Google News: Surfing",
+      "title": "Jensen and Tilly Triumph in Dramatic Bells Beach Longboard Classic Finals - Sportzhub",
+      "snippet": "Jensen and Tilly Triumph in Dramatic Bells Beach Longboard Classic Finals Sportzhub",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPS2ZxRVk1UTZkSThPRzFEbl9CVEIyVkxKX2QwX1YtaFZzYnpBOVZRZGJHRDJ3TUNNT3lDeTN1UzFYYkd4UThjdzE4aXRpMVBwbEdQTU93WEI2RXVMR3hGWHI0bXJhYWN1RUd4eTJEdm5NcXc0MXhNejhLZlZ1NDhRVll5ZTJXVFpGSjNSS3U0aUJSeHl3UnNjRWtfd1ExWGNQbWs0YXFCXzJpUi1iYkswYkJR?oc=5",
+      "date": "2026-12-06T06:21:41.000Z",
+      "tags": [
+        "surf"
+      ]
+    },
+    {
+      "id": "80d734f0dd92",
+      "source": "google_surf",
+      "source_name": "Google News: Surfing",
+      "title": "Human Remains Found After Shark Attack on Surfer in Australia - Tempo.co English",
+      "snippet": "Human Remains Found After Shark Attack on Surfer in Australia Tempo.co English",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNVFQ2SDhra2FBbE1ZMS1VTzFkY0tnWFIzbGNGNmFBblVPaHBqUEVzaFVybFBseTRVelRka0RTLVhiOFNGTFZYNWJ2SVU2eGJISGo0UXJkbmJsRVY2RDZWVHpTdVNYNXE1bS10M0l0Y0dfVXVnMDNYeEduWG9mSjQxQl9KbUJBZVpoc1BYSEU0Wm9IdTB0eHhXQ3h3?oc=5",
+      "date": "2026-12-06T04:38:09.000Z",
+      "tags": [
+        "surf"
+      ]
+    },
+    {
+      "id": "8b4f6beec411",
+      "source": "google_surf",
+      "source_name": "Google News: Surfing",
+      "title": "THE WORD FROM WORLDS 2026: Day 3 Update - Surf Life Saving",
+      "snippet": "THE WORD FROM WORLDS 2026: Day 3 Update Surf Life Saving",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9ubUZZZFU0aWhKelE0UWprNFBrT0IzTWRBb3VnZlNDbC1IQTIxYW45SkFEb3k4NzJVZ1RwUXRoUnBQaVBSMjhhZldLc1ZsQ3lpRDI3Tm9uc0xySVVONlMwcg?oc=5",
+      "date": "2026-12-05T23:35:19.000Z",
+      "tags": [
+        "surf"
+      ]
+    },
     {
       "id": "e0d8e00dacc7",
       "source": "google_kite",
@@ -40,7 +89,7 @@
       "title": "Oman-based kitesurfers celebrate success at world’s longest rally - Oman Observer",
       "snippet": "Oman-based kitesurfers celebrate success at world’s longest rally Oman Observer",
       "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOUEJsNUtabjhkSVdlcHFSVTdaalNXNVRSNkNqZ1V5QTk2dlZkUmxoOGt4WFNIYmlFLTVoX21wcGpyVXc4aTg1eE1BclJhN3BjcW16UDZGTFRIR0FpT193aW1wRlJRWXJqbDEyaExVVEVHNG41eWNaVjNnZW96eUVOVU4yaC1fVFpkQVhiSUY2RUtrMEtCZGplY194a3Z2bVNXR0hjWG1fd2hjM21OTVJxMklCRV9UWGQyYVBKZHBLbmhKNzdmanlN0gFaQVVfeXFMUDVJSHhSVVBrdTg5WGxOU0FXWl9xcDBWVU5XejdLWVdfVFVPOEdURDUwZGQ2dW5ub1IyenJBUHpmc3pxaE8xbGxWZ19MUW5pUzJxNmdLN0YyUXlB?oc=5",
-      "date": "2026-12-05T17:26:15.000Z",
+      "date": "2026-12-05T17:27:56.000Z",
       "tags": [
         "kite"
       ]
@@ -98,18 +147,6 @@
       ]
     },
     {
-      "id": "b31acaf4bc06",
-      "source": "google_surf",
-      "source_name": "Google News: Surfing",
-      "title": "Rising Sun Flag Surfboard Spotted Again at World's Most Prestigious Surfing Competition - 국민일보",
-      "snippet": "Rising Sun Flag Surfboard Spotted Again at World's Most Prestigious Surfing Competition 국민일보",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE52UlVMZDJBRmNHcEQtQ1pyUU50Z3VoYUNPS3BDTzFLMXVmazdXTzhwMmZueExCMFFYczJMdkxsRjZTZ21EMktpdDBTRUhXUzRDZUFKQ2FZY0J4c0JS?oc=5",
-      "date": "2026-12-05T03:09:00.000Z",
-      "tags": [
-        "surf"
-      ]
-    },
-    {
       "id": "ec5e71c35850",
       "source": "google_surf",
       "source_name": "Google News: Surfing",
@@ -131,30 +168,6 @@
       "date": "2026-12-04T23:14:41.000Z",
       "tags": [
         "kite"
-      ]
-    },
-    {
-      "id": "b9b416dc1f95",
-      "source": "google_surf",
-      "source_name": "Google News: Surfing",
-      "title": "citywave World Championships 2027 at Wai Kai - Aloha State Daily",
-      "snippet": "citywave World Championships 2027 at Wai Kai Aloha State Daily",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOX3ZDNXQwR3M5VUV6SDFVRHdfSHF6UjUzWktqQmhsbWFhd1ZxTGxid0o4dDRnSGlOZ0JkcVZSVWNTY3lPTXJvd0Q4cjBsUk83NzJ5SzFWUTk5SlhKUm5JV0hQY1RtdnJJZnhmVXZfSFJjVjdLMk93b0tnUDlabVNrWk04eXRyZw?oc=5",
-      "date": "2026-12-04T23:00:00.000Z",
-      "tags": [
-        "surf"
-      ]
-    },
-    {
-      "id": "8f1acb4fe304",
-      "source": "google_surf",
-      "source_name": "Google News: Surfing",
-      "title": "Quiksilver Brings Back ‘Young Guns’ Ski and Snowboard Competition as ‘King of the Groms’ - The Inertia",
-      "snippet": "Quiksilver Brings Back ‘Young Guns’ Ski and Snowboard Competition as ‘King of the Groms’ The Inertia",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNY0hiajFXUlZFVWFhTGhkYmVFUHBSNExhV1JFa2diTVdsWFI0dG9hTUo0MmV1X2V4QzhJR3l6MWtwTUVyalZtQk9oWklUd2RpWWhWVVRpOUduRE5hU0NiNGZYVWNrdEdnTXNUeVdxZ3EzaXBKc2wtcTVtakNjNGJIM1JoMzAzRHIxMURyRU5ENzQ0UXV4TlBfV3QwX09hYVRRd1M4MkVyS3FxOEljQV9QUXd2VmVuS0FlX2RZZ09R?oc=5",
-      "date": "2026-12-04T22:01:54.000Z",
-      "tags": [
-        "surf"
       ]
     },
     {
@@ -192,18 +205,6 @@
       "image": "https://www.iksurfmag.com/wp-content/uploads/2026/12/maxresdefault-15.jpg",
       "tags": [
         "kite"
-      ]
-    },
-    {
-      "id": "e622c8ce6088",
-      "source": "google_surf",
-      "source_name": "Google News: Surfing",
-      "title": "Noah Beschen Explains to Jamie O’Brien Why He Doesn’t Compete - The Inertia",
-      "snippet": "Noah Beschen Explains to Jamie O’Brien Why He Doesn’t Compete The Inertia",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNZWN6N3Q0azExWDZjRXZtTnZlci1LcUNHV1FtenRMcTExWDV6TVhzSEhjS3ZMYm9ZenMtMlBuNjV6eEVLU2ZmTjNlMkxRaXJYVHVGSVRaTGtob1ZNRXc3Q2tDX0xPaWpUQXFjUW15UzVVWERBMEJhNFlkelh5V2Y1QlYzTVZTRHpMZlE5RWViZk9DQlk?oc=5",
-      "date": "2026-12-04T17:31:37.000Z",
-      "tags": [
-        "surf"
       ]
     },
     {
@@ -258,6 +259,42 @@
       ]
     },
     {
+      "id": "97287d6c6e8c",
+      "source": "google_surf",
+      "source_name": "Google News: Surfing",
+      "title": "Surfing Australia launches 2027 Junior Series - Surfing Victoria",
+      "snippet": "Surfing Australia launches 2027 Junior Series Surfing Victoria",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5IbFNBRXYtWkNYR1Jlak85Zzg3c056Vlc5WkZSWFFrand1SnZTOUZZSHdhSnEtT21vMFdUWHMxcWdDQzNCeXM4d01YUGJ4a3JLZEprd01GRi1taGd0YVZjNDdDdS1RSnFsMVZQeEUySWRpLV9zZEtv?oc=5",
+      "date": "2026-12-04T08:00:00.000Z",
+      "tags": [
+        "surf"
+      ]
+    },
+    {
+      "id": "1435740afcd2",
+      "source": "google_surf",
+      "source_name": "Google News: Surfing",
+      "title": "Perfection Early at Margaret River for Day Four at the Australian Junior Surfing Titles - Surfing Victoria",
+      "snippet": "Perfection Early at Margaret River for Day Four at the Australian Junior Surfing Titles Surfing Victoria",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPcW5SbmZDZEZIVXczcjY2RU1IUXhjblhsRlhWc05Vdy1YOExtQXU4YS1uc3REN0dHcmtSOXJTY3ZBNC1paXBoME1ZM3kyQ0RzSGZpazFFUFp4Z0h1YV9wUDJfYlVhVHItTnc0LVl4UXpWRDc1RVlFTFlPWjNKd3JSZFZqTjlaaXBGMzV1NWZReXhLTjFZZUNNMlc3V3NfMnR2bTJJRFNFV3JhaXVRLWY3Zw?oc=5",
+      "date": "2026-12-04T08:00:00.000Z",
+      "tags": [
+        "surf"
+      ]
+    },
+    {
+      "id": "2538e30f4a79",
+      "source": "google_surf",
+      "source_name": "Google News: Surfing",
+      "title": "Solid Surf Greets Competitors on Day 2 of Competition at the Bioglan Bells Beach Longboard Classic Presented by Bonsoy - Surfing Victoria",
+      "snippet": "Solid Surf Greets Competitors on Day 2 of Competition at the Bioglan Bells Beach Longboard Classic Presented by Bonsoy Surfing Victoria",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPSVNlTmlHWktEYVkwYlhPSlVYeHZnNjhPUllRMUpqY0pNMGQxLUhEcUpYSDNlN3dfVlNpa0xIWGVodWtLZWNjLVM4Rm9JbjIyOWFNLTJrbFNDNk15dlZIdFVldzdXdXd3U1FtcGlxNklLNzBqS2hPd1JsYW5jN2hVbkJhZnFOc3otQ0ZLbTVVb21BY3pUSV91ZGdmbENnT1RBV1NhSjNNeTFnRXY0UGhzLS1oTWoyaUNGYWtjNVVLTnY4T3hLcnZkRVd3WWwtdHVOa2FpSU1ub2Jwdw?oc=5",
+      "date": "2026-12-04T08:00:00.000Z",
+      "tags": [
+        "surf"
+      ]
+    },
+    {
       "id": "3e8456649b7e",
       "source": "windsurf_uk",
       "source_name": "Windsurf Magazine",
@@ -268,18 +305,6 @@
       "image": "https://www.windsurf.co.uk/wp-content/uploads/2026/12/D3A8637-800x600.jpg",
       "tags": [
         "wind"
-      ]
-    },
-    {
-      "id": "984e791894a0",
-      "source": "google_surf",
-      "source_name": "Google News: Surfing",
-      "title": "Surfing Australia launches 2027 Junior Series - Surfing Australia",
-      "snippet": "Surfing Australia launches 2027 Junior Series Surfing Australia",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQTk1HaDVkNUlpRWwteHNXWFU2OFdONGFBZmxBWWdMbi0xdk9hZW9aeGpMbi1JcWZZNFdLTXpFVXAxRlJETDRaaS12SG1qdjJfVHU1LXlHZGZEb05JNlFOQlNjVmhfbUUtMjh5X2Z2OE0zQVBxOWVTNDhxY0NyMkpQbg?oc=5",
-      "date": "2026-12-04T05:35:42.000Z",
-      "tags": [
-        "surf"
       ]
     },
     {
@@ -295,13 +320,25 @@
       ]
     },
     {
-      "id": "bf0699f1a84a",
+      "id": "6830830ae8a2",
       "source": "google_kite",
       "source_name": "Google News: Kitesurfing",
       "title": "Red Bull King of the Air 2024 France Qualifier: FAQs - Red Bull",
       "snippet": "Red Bull King of the Air 2024 France Qualifier: FAQs Red Bull",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPYzAzTmM5MTJiY2t6eGVQMHlXTUFWclJpb1prckxoWWlyZkpxVF9jNnEzdVJQYXFNOHh5T1lpcUpYd2MzRU1pN0VPVXR5TTlrY0FjZi15X3lDRGxWbG1DcTVZYzNUSDNwcG5TdUl0aFJyYUZfWUs2VEEzMkN6bVRnaUE5QnNBLU5RQWM4M1hTeWRmaDAwT3UybWNqcDNHZUp6OWhtTTFMMktRSFZ4YU1fZ3R5Y3BuUQ?oc=5",
-      "date": "2026-12-03T21:50:14.000Z",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNSlpCNldiOXBrN1Rackdpck1iRVhMZExTZlJ0Ry1CS1BrY0tBM19nRG9paWpwUUN1cldtamEydm9FX1ljSjdhRHp3d0pOVXF6YmdVRW1XS2hOaGZ4RkhEVGZsLTJaQ2RJRmVvMzFSYnZfMEUwRzdUN29ZelA2dHpTbXN5ellDMVBaSWdSa0FGN0FmVGNpSkgzMkFKNEFuWFNKRm1TYXZvNVNsY0ZEdUplQnZ0ODNMdw?oc=5",
+      "date": "2026-12-03T21:50:42.000Z",
+      "tags": [
+        "kite"
+      ]
+    },
+    {
+      "id": "c77f6a4e2756",
+      "source": "google_kite",
+      "source_name": "Google News: Kitesurfing",
+      "title": "Red Bull King of the Air 2024 Spain Qualifier: FAQs - Red Bull",
+      "snippet": "Red Bull King of the Air 2024 Spain Qualifier: FAQs Red Bull",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPV2lHMTJ1OTltVWFEbW1GbUpFdHZ5Qm14X3k4cGF3T0wyeDFobWJfTFdmZEFjcHp6UmN1Ynd3QWVFRWZIUFRxZloxOGJyVVZuUTExc1dJRzFJUUVVXzhSTmM3aWV4UU5uSlFfYnZVanp2aENBMUFhUVdiUmRXZkR4UVlENWZKRUVZeXlLekI5UUF6T1N1VWw0RjhjRXZxZ2puX3Fpb3REUmV3WWJEenlNQndyX0JKQWFFYjAtUw?oc=5",
+      "date": "2026-12-03T21:50:08.000Z",
       "tags": [
         "kite"
       ]
@@ -341,43 +378,6 @@
       "url": "https://www.iksurfmag.com/kitesurfing-news/2026/12/the-rebel-sls-gives-you-insane-lift-and-hantime-while-still-feeling-incredibly-controlled/",
       "date": "2026-12-03T15:00:00.000Z",
       "image": "https://www.iksurfmag.com/wp-content/uploads/2026/12/maxresdefault-9.jpg",
-      "tags": [
-        "kite"
-      ]
-    },
-    {
-      "id": "f684e369ab7f",
-      "source": "google_surf",
-      "source_name": "Google News: Surfing",
-      "title": "Student Athlete of the Week: Maizy Gordon - Los Angeles Sentinel",
-      "snippet": "Student Athlete of the Week: Maizy Gordon Los Angeles Sentinel",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBEWURudG8wMkdQOXJ1S3ZrWjUzUHp1NkYtYWs5SDliYndHSlBEX3lFWnB4OHM5Um9FS1hmM05hbFFBeVRQMHVyVDBjNWJRUGZkSjB3M2RUUnZabWp5aHhiS2UyV1Q0WDdxNzVfR0lfMkhzRGo5QVNN?oc=5",
-      "date": "2026-12-03T10:14:55.000Z",
-      "tags": [
-        "surf"
-      ]
-    },
-    {
-      "id": "c412845cc5c9",
-      "source": "windsurf_uk",
-      "source_name": "Windsurf Magazine",
-      "title": "MARINE HUNTER: DREAMS, DRAMA AND A WORLD TITLE!",
-      "snippet": "MARINE HUNTER: DREAMS, DRAMA AND A WORLD TITLE! MARINE HUNTER: DREAMS, DRAMA & A WORLD TITLE! Marine Hunter’s journey to becoming the 2026 Women’s Wave World C…",
-      "url": "https://www.windsurf.co.uk/marine-hunter-dreams-drama-and-a-world-title/",
-      "date": "2026-12-03T06:03:12.000Z",
-      "image": "https://www.windsurf.co.uk/wp-content/uploads/2026/12/Z725469FishBowlDiaries-800x600.jpg",
-      "tags": [
-        "wind"
-      ]
-    },
-    {
-      "id": "0adbc06496a4",
-      "source": "google_kite",
-      "source_name": "Google News: Kitesurfing",
-      "title": "High Ambitions - Maui Nō Ka ʻOi",
-      "snippet": "High Ambitions Maui Nō Ka ʻOi",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNQmR3YU1keFdfbl9tdDBHbk1mbExNRjlkZW96NWNrMGVUak9iVHFMUS1jbHdYTDBGZUJ0TDloX3BlR3JfbU1mc3VsMUh1YWx4Z0JRblloLTJINllGTG0weWREcUZxSTZLRUk3VGVtd2lXZWNqbVVSSGp2S3VxaE9ZeTAxek1VRFRFZnhxN3pnOVZQdVpWbUdfNHhIZWZIUFE?oc=5",
-      "date": "2026-12-03T03:42:27.000Z",
       "tags": [
         "kite"
       ]
