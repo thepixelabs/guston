@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T07:28:32.425Z",
+  "generated_at": "2026-12-06T20:28:43.964Z",
   "source_status": {
     "iksurfmag": "ok",
     "windsurf_uk": "ok",
@@ -8,6 +8,82 @@
     "google_surf": "ok"
   },
   "items": [
+    {
+      "id": "ea34a9db2780",
+      "source": "google_kite",
+      "source_name": "Google News: Kitesurfing",
+      "title": "Lorenzo Casati and Mikaili Sol win Red Bull King of the Air 2026 - Red Bull",
+      "snippet": "Lorenzo Casati and Mikaili Sol win Red Bull King of the Air 2026 Red Bull",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNUE5VU21nM2ViRUlVeTR5WG1IUzQ3eHI3QlZuSzZvVEs1X0NXakNKY3ZJT3AyazA2SW9LVUllUzdTSTgyTWxjaWRoanJwNWMxRHdFa1g3clZuU3RyQkF1ekpzWklsRWNyWGxURnRqcFRoQlp5VFg0X015UHh1XzFKUFd3?oc=5",
+      "date": "2026-12-06T18:56:07.000Z",
+      "tags": [
+        "kite"
+      ]
+    },
+    {
+      "id": "752cc8e2e39e",
+      "source": "iksurfmag",
+      "source_name": "IKSURFMAG",
+      "title": "Sand Surfing!?! ‍",
+      "snippet": "Hold tight! The post Sand Surfing!?! ‍ first appeared on IKSURFMAG.",
+      "url": "https://www.iksurfmag.com/kitesurfing-news/2026/12/sand-surfing/",
+      "date": "2026-12-06T18:00:00.000Z",
+      "image": "https://www.iksurfmag.com/wp-content/uploads/2026/12/maxresdefault-24.jpg",
+      "tags": [
+        "kite"
+      ]
+    },
+    {
+      "id": "bdc948b18d3f",
+      "source": "iksurfmag",
+      "source_name": "IKSURFMAG",
+      "title": "ION GEAR GUIDES: Front Zip vs Back Zip?",
+      "snippet": "Front Zip vs Back Zip Wetsuit: Which Is Better? Front zip or back zip wetsuit? It’s not about good or bad, it’s about what you need. ION explains the differenc…",
+      "url": "https://www.iksurfmag.com/kitesurfing-news/2026/12/ion-gear-guides-front-zip-vs-back-zip/",
+      "date": "2026-12-06T15:00:00.000Z",
+      "image": "https://www.iksurfmag.com/wp-content/uploads/2026/12/maxresdefault-23.jpg",
+      "tags": [
+        "kite"
+      ]
+    },
+    {
+      "id": "ee6678e59b89",
+      "source": "iksurfmag",
+      "source_name": "IKSURFMAG",
+      "title": "Sunset lights",
+      "snippet": "Casual sunset lights, this isn’t a dream! The post Sunset lights first appeared on IKSURFMAG.",
+      "url": "https://www.iksurfmag.com/kitesurfing-news/2026/12/sunset-lights/",
+      "date": "2026-12-06T12:00:00.000Z",
+      "image": "https://www.iksurfmag.com/wp-content/uploads/2026/12/maxresdefault-22.jpg",
+      "tags": [
+        "kite"
+      ]
+    },
+    {
+      "id": "11f952cca588",
+      "source": "google_wing",
+      "source_name": "Google News: Wing Foil",
+      "title": "Wingfoil Racing World Cup: Vaina Picot claims 2026 title, Maddalena Spanu runner-up - Pressmare",
+      "snippet": "Wingfoil Racing World Cup: Vaina Picot claims 2026 title, Maddalena Spanu runner-up Pressmare",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQUlBWaUhlbGw0YnZ6WEotUnRoTDdLNWp6RUhnaGZ0Y05SX2taZ1MtLXV2eFdEdlgtNmt1NG0zQ3BBSmgzSFEtOTNlMUNxMU1zeUktejl3c3NwdWlvSDZPcVdaVFVoMndERHN1TjByZ2ZIcmFyd3k3TkNfQlhTaFZMc0RELVliUW8wZHRsU1h3Y0M1Uk90eERGa2dUT0QtU1BJNHE0alNQNC1GUXhuM002V01MZk0zMUnSAbwBQVVfeXFMTXItOTlBTHZ3azhMcXp1eDRQa25qam5sMzd6dzRMMGU4NmlNSDhWcERUUkIzLTFQTmt3SGttajEzQ0Fwa1hoU2hVSkZWaEJORG10b0dNTFVhZlVPWkxFS1NzaTRDRDdTR0YzMEM3YzBTUFk2eFRERVN3cGo5TWxuR3lnSzNUTElGcVJvX1hnTzg2amlmTUVOZ3BxM3d2STRKb24wQ0RVaVBhTWVtQTBROE1UZTA4S0QzMXRTT2M?oc=5",
+      "date": "2026-12-06T11:07:00.000Z",
+      "tags": [
+        "wing"
+      ]
+    },
+    {
+      "id": "6354f5f26f4b",
+      "source": "iksurfmag",
+      "source_name": "IKSURFMAG",
+      "title": "Faceplant first #gkakiteworldtour #kiteboarding #gka #sylt #kitesurf",
+      "snippet": "Not everything always goes to plan! The post Faceplant first #gkakiteworldtour #kiteboarding #gka #sylt #kitesurf first appeared on IKSURFMAG.",
+      "url": "https://www.iksurfmag.com/kitesurfing-news/2026/12/faceplant-first-gkakiteworldtour-kiteboarding-gka-sylt-kitesurf/",
+      "date": "2026-12-06T09:00:00.000Z",
+      "image": "https://www.iksurfmag.com/wp-content/uploads/2026/12/maxresdefault-21.jpg",
+      "tags": [
+        "kite"
+      ]
+    },
     {
       "id": "9be8077b9fae",
       "source": "windsurf_uk",
@@ -46,15 +122,27 @@
       ]
     },
     {
-      "id": "8b4f6beec411",
+      "id": "2538e30f4a79",
       "source": "google_surf",
       "source_name": "Google News: Surfing",
-      "title": "THE WORD FROM WORLDS 2026: Day 3 Update - Surf Life Saving",
-      "snippet": "THE WORD FROM WORLDS 2026: Day 3 Update Surf Life Saving",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9ubUZZZFU0aWhKelE0UWprNFBrT0IzTWRBb3VnZlNDbC1IQTIxYW45SkFEb3k4NzJVZ1RwUXRoUnBQaVBSMjhhZldLc1ZsQ3lpRDI3Tm9uc0xySVVONlMwcg?oc=5",
-      "date": "2026-12-05T23:35:19.000Z",
+      "title": "Solid Surf Greets Competitors on Day 2 of Competition at the Bioglan Bells Beach Longboard Classic Presented by Bonsoy - Surfing Victoria",
+      "snippet": "Solid Surf Greets Competitors on Day 2 of Competition at the Bioglan Bells Beach Longboard Classic Presented by Bonsoy Surfing Victoria",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPSVNlTmlHWktEYVkwYlhPSlVYeHZnNjhPUllRMUpqY0pNMGQxLUhEcUpYSDNlN3dfVlNpa0xIWGVodWtLZWNjLVM4Rm9JbjIyOWFNLTJrbFNDNk15dlZIdFVldzdXdXd3U1FtcGlxNklLNzBqS2hPd1JsYW5jN2hVbkJhZnFOc3otQ0ZLbTVVb21BY3pUSV91ZGdmbENnT1RBV1NhSjNNeTFnRXY0UGhzLS1oTWoyaUNGYWtjNVVLTnY4T3hLcnZkRVd3WWwtdHVOa2FpSU1ub2Jwdw?oc=5",
+      "date": "2026-12-05T23:41:19.000Z",
       "tags": [
         "surf"
+      ]
+    },
+    {
+      "id": "ad1169e0a2fa",
+      "source": "google_wing",
+      "source_name": "Google News: Wing Foil",
+      "title": "Maddalena Spanu Finishes Runner-up in the Wingfoil Racing World Cup - Boating New Zealand",
+      "snippet": "Maddalena Spanu Finishes Runner-up in the Wingfoil Racing World Cup Boating New Zealand",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNLTB0X0gtX1FfcGJGbnBQM2FPazhqNnRrVHZSOHVRMThJNjZZZzEzRlhab01YOGFlUHdxUm1IM3l0T1diLVBFbHZ3WnJRRTRfYlNaWUZQcVNZbEJXTi1hSWR1VUJKYVFNRGhFbG94SmRCZXRRNXVua2VJcEhMeUk2VUh3WVh6eV9RTjNwb2FnMkJpSkJpVm1BOEllaF8wNXAyd1R0cmpFWQ?oc=5",
+      "date": "2026-12-05T23:00:00.000Z",
+      "tags": [
+        "wing"
       ]
     },
     {
@@ -147,13 +235,13 @@
       ]
     },
     {
-      "id": "ec5e71c35850",
+      "id": "b3d41a5655bb",
       "source": "google_surf",
       "source_name": "Google News: Surfing",
-      "title": "One mindset, two sports : Ian Pegoraro excels in jiu-jitsu and big wave surfing - The Maui News",
-      "snippet": "One mindset, two sports : Ian Pegoraro excels in jiu-jitsu and big wave surfing The Maui News",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPQ0RXaFNVRVE4WDNXZjdOYWhTblVJOG9udG9wVWtqVWtRblY0YWhTWkw0MVVIZnFqRVpiV2g2VnNkYmhzV1cxR3l5OXgzQ2prSzVUNjFnMVZUREVjdk9DV2g3YXpMN2NpU0E2bDZmVEZjTEh3dXZZYndBaDI4OHdRV04xel96bHpVVlRPakFNX0cwRG1NWHRBODBMcy0zci1iQXpEMGh3?oc=5",
-      "date": "2026-12-05T02:43:06.000Z",
+      "title": "Californian Duo Taylor Jensen and Rachael Tilly Win 2026 Bioglan Bells Beach Longboard Classic Presented by Bonsoy - Surf News Network",
+      "snippet": "Californian Duo Taylor Jensen and Rachael Tilly Win 2026 Bioglan Bells Beach Longboard Classic Presented by Bonsoy Surf News Network",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQYUF0WjF3U0hDTl9JWFhoMnU4UTY1UkE0a0FMVUh4NVBHTXBrQ0lPVjdIdDNXMHJQU2pOWTB5ckozbGxKU2JwWl91ZGVwNkpGaUJiSEpfX2RGZjJyOVF4X0M4VUlHejJLWnJ6Q2dlQkJZWm5hSmZpangtLWdudkJ0a1NhMDFIUTRMWW5Jdlh3SmtWdHhyS00xSU03OFdOVC13ZDlXaU1mVjE3V0tGb2diNkpHejY5Mjk0S0E?oc=5",
+      "date": "2026-12-05T08:00:00.000Z",
       "tags": [
         "surf"
       ]
@@ -168,6 +256,18 @@
       "date": "2026-12-04T23:14:41.000Z",
       "tags": [
         "kite"
+      ]
+    },
+    {
+      "id": "344ace79d1b8",
+      "source": "google_surf",
+      "source_name": "Google News: Surfing",
+      "title": "Claim your spot at the first-ever citywave World Championships - Aloha State Daily",
+      "snippet": "Claim your spot at the first-ever citywave World Championships Aloha State Daily",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNVzY0bzlSWENUdzF1VG54MklIYzlBQkNDQnZWQWFWZ092UW4tSWpFUXRaQTNuRmlENFNBdjIwY2JpSHU2Q1ctWGY0bUw2VGRBOHlhazVPcW8xUDlOQi1GOXJHTVJocERfUWQ0LVdMZTNQYlZabEFwOTRIZjl4VHprWExlQklLSG03NTh3OXhFSFdrWTRTSXpWX3pCZ19QdkhId1JPbEkwQVRvWTQ?oc=5",
+      "date": "2026-12-04T23:05:00.000Z",
+      "tags": [
+        "surf"
       ]
     },
     {
@@ -208,6 +308,18 @@
       ]
     },
     {
+      "id": "e622c8ce6088",
+      "source": "google_surf",
+      "source_name": "Google News: Surfing",
+      "title": "Noah Beschen Explains to Jamie O’Brien Why He Doesn’t Compete - The Inertia",
+      "snippet": "Noah Beschen Explains to Jamie O’Brien Why He Doesn’t Compete The Inertia",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNZWN6N3Q0azExWDZjRXZtTnZlci1LcUNHV1FtenRMcTExWDV6TVhzSEhjS3ZMYm9ZenMtMlBuNjV6eEVLU2ZmTjNlMkxRaXJYVHVGSVRaTGtob1ZNRXc3Q2tDX0xPaWpUQXFjUW15UzVVWERBMEJhNFlkelh5V2Y1QlYzTVZTRHpMZlE5RWViZk9DQlk?oc=5",
+      "date": "2026-12-04T17:31:37.000Z",
+      "tags": [
+        "surf"
+      ]
+    },
+    {
       "id": "4b28fd1b7e5d",
       "source": "iksurfmag",
       "source_name": "IKSURFMAG",
@@ -230,32 +342,6 @@
       "date": "2026-12-04T14:31:00.000Z",
       "tags": [
         "surf"
-      ]
-    },
-    {
-      "id": "57d2a33c6544",
-      "source": "iksurfmag",
-      "source_name": "IKSURFMAG",
-      "title": "-2°C and still having fun #shorts #kitesurf #kitesurfing #insta360",
-      "snippet": "In the right gear you can always have fun! The post -2°C and still having fun #shorts #kitesurf #kitesurfing #insta360 first appeared on IKSURFMAG.",
-      "url": "https://www.iksurfmag.com/kitesurfing-news/2026/12/2c-and-still-having-fun-shorts-kitesurf-kitesurfing-insta360/",
-      "date": "2026-12-04T12:00:00.000Z",
-      "image": "https://www.iksurfmag.com/wp-content/uploads/2026/12/maxresdefault-13.jpg",
-      "tags": [
-        "kite"
-      ]
-    },
-    {
-      "id": "b7f0ef3e5e83",
-      "source": "iksurfmag",
-      "source_name": "IKSURFMAG",
-      "title": "Podcast with Jamie Overbeek!",
-      "snippet": "Tune in if you haven’t already. The post Podcast with Jamie Overbeek! first appeared on IKSURFMAG.",
-      "url": "https://www.iksurfmag.com/kitesurfing-news/2026/12/podcast-with-jamie-overbeek/",
-      "date": "2026-12-04T09:00:00.000Z",
-      "image": "https://www.iksurfmag.com/wp-content/uploads/2026/12/maxresdefault-12.jpg",
-      "tags": [
-        "kite"
       ]
     },
     {
@@ -283,18 +369,6 @@
       ]
     },
     {
-      "id": "2538e30f4a79",
-      "source": "google_surf",
-      "source_name": "Google News: Surfing",
-      "title": "Solid Surf Greets Competitors on Day 2 of Competition at the Bioglan Bells Beach Longboard Classic Presented by Bonsoy - Surfing Victoria",
-      "snippet": "Solid Surf Greets Competitors on Day 2 of Competition at the Bioglan Bells Beach Longboard Classic Presented by Bonsoy Surfing Victoria",
-      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPSVNlTmlHWktEYVkwYlhPSlVYeHZnNjhPUllRMUpqY0pNMGQxLUhEcUpYSDNlN3dfVlNpa0xIWGVodWtLZWNjLVM4Rm9JbjIyOWFNLTJrbFNDNk15dlZIdFVldzdXdXd3U1FtcGlxNklLNzBqS2hPd1JsYW5jN2hVbkJhZnFOc3otQ0ZLbTVVb21BY3pUSV91ZGdmbENnT1RBV1NhSjNNeTFnRXY0UGhzLS1oTWoyaUNGYWtjNVVLTnY4T3hLcnZkRVd3WWwtdHVOa2FpSU1ub2Jwdw?oc=5",
-      "date": "2026-12-04T08:00:00.000Z",
-      "tags": [
-        "surf"
-      ]
-    },
-    {
       "id": "3e8456649b7e",
       "source": "windsurf_uk",
       "source_name": "Windsurf Magazine",
@@ -305,81 +379,6 @@
       "image": "https://www.windsurf.co.uk/wp-content/uploads/2026/12/D3A8637-800x600.jpg",
       "tags": [
         "wind"
-      ]
-    },
-    {
-      "id": "ef8322356340",
-      "source": "google_surf",
-      "source_name": "Google News: Surfing",
-      "title": "Surfers await big waves as Eddie Aikau competition window approaches - Hawaii News Now",
-      "snippet": "Surfers await big waves as Eddie Aikau competition window approaches Hawaii News Now",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPbUtTOEdhWXlraVBoalBGb1VXMWhQSEVLRE1HNWp6OTQzOGotY2JGYTRvejBvQktNaDBnWFM2WXFVZndwQXR0WERMcWVJaTFTbUVWeV9WSnZZMHVnX29zQUIyNjFWUkt4WF9HUFRrbHpxTC14SFBxUFJoeWcwVXJpa1hFQ1lXVnk5QmxyVmtpV3BGTmk1TGxyMUpGd3VJbzk2RzE3SVNYZ3kxanfSAb8BQVVfeXFMTmFKcU81dG1aV0ZnVnRGNWdxaDBUeXpxSVRuZ0tfZXNDZEZPUnVyNnVKT25CdnJEckZCWEI1YTV3WGhHZEtWZ3M1RVZtT3FlVmQ0MTVEZXFBYWpScUpkWmJaYTZWMHFpMUo3NzZLMkNQUUlFSjM0d1VZSXR6dzh6bE5felB1TFgyNU9YLURJNDAwSnBFSzZ3bTVVdFZ2X2VoR2VMUVhWREo4Y18xYXBKM1pOQjl4Y1U4ekF0TkJnRWs?oc=5",
-      "date": "2026-12-04T04:47:00.000Z",
-      "tags": [
-        "surf"
-      ]
-    },
-    {
-      "id": "6830830ae8a2",
-      "source": "google_kite",
-      "source_name": "Google News: Kitesurfing",
-      "title": "Red Bull King of the Air 2024 France Qualifier: FAQs - Red Bull",
-      "snippet": "Red Bull King of the Air 2024 France Qualifier: FAQs Red Bull",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNSlpCNldiOXBrN1Rackdpck1iRVhMZExTZlJ0Ry1CS1BrY0tBM19nRG9paWpwUUN1cldtamEydm9FX1ljSjdhRHp3d0pOVXF6YmdVRW1XS2hOaGZ4RkhEVGZsLTJaQ2RJRmVvMzFSYnZfMEUwRzdUN29ZelA2dHpTbXN5ellDMVBaSWdSa0FGN0FmVGNpSkgzMkFKNEFuWFNKRm1TYXZvNVNsY0ZEdUplQnZ0ODNMdw?oc=5",
-      "date": "2026-12-03T21:50:42.000Z",
-      "tags": [
-        "kite"
-      ]
-    },
-    {
-      "id": "c77f6a4e2756",
-      "source": "google_kite",
-      "source_name": "Google News: Kitesurfing",
-      "title": "Red Bull King of the Air 2024 Spain Qualifier: FAQs - Red Bull",
-      "snippet": "Red Bull King of the Air 2024 Spain Qualifier: FAQs Red Bull",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPV2lHMTJ1OTltVWFEbW1GbUpFdHZ5Qm14X3k4cGF3T0wyeDFobWJfTFdmZEFjcHp6UmN1Ynd3QWVFRWZIUFRxZloxOGJyVVZuUTExc1dJRzFJUUVVXzhSTmM3aWV4UU5uSlFfYnZVanp2aENBMUFhUVdiUmRXZkR4UVlENWZKRUVZeXlLekI5UUF6T1N1VWw0RjhjRXZxZ2puX3Fpb3REUmV3WWJEenlNQndyX0JKQWFFYjAtUw?oc=5",
-      "date": "2026-12-03T21:50:08.000Z",
-      "tags": [
-        "kite"
-      ]
-    },
-    {
-      "id": "e6b4d8e82167",
-      "source": "iksurfmag",
-      "source_name": "IKSURFMAG",
-      "title": "less water, much fun…i Love Brazil",
-      "snippet": "Kites high and chilled vibes. The post less water, much fun…i Love Brazil first appeared on IKSURFMAG.",
-      "url": "https://www.iksurfmag.com/kitesurfing-news/2026/12/less-water-much-fun-i-love-brazil/",
-      "date": "2026-12-03T18:00:00.000Z",
-      "image": "https://www.iksurfmag.com/wp-content/uploads/2026/12/maxresdefault-10.jpg",
-      "tags": [
-        "kite"
-      ]
-    },
-    {
-      "id": "9e7dfc21ce33",
-      "source": "windsurf_uk",
-      "source_name": "Windsurf Magazine",
-      "title": "THE WILD ATLANTIC WAY: FIVE OCEANS",
-      "snippet": "THE WILD ATLANTIC WAY: FIVE OCEANS THE WILD ATLANTIC WAY: FIVE OCEANS The crew from 5 Oceans went exploring in Ireland after the Mayo Mayhem event and scored s…",
-      "url": "https://www.windsurf.co.uk/the-wild-atlantic-way-five-oceans/",
-      "date": "2026-12-03T15:37:24.000Z",
-      "image": "https://www.windsurf.co.uk/wp-content/uploads/2026/12/the-wild-atlantic-way-five-ocean-800x600.jpg",
-      "tags": [
-        "wind"
-      ]
-    },
-    {
-      "id": "86ca6ac3b6dc",
-      "source": "iksurfmag",
-      "source_name": "IKSURFMAG",
-      "title": "“The Rebel SLS gives you insane lift and hantime while still feeling incredibly controlled.”",
-      "snippet": "In control whilst doing things you’ve never tried before. Endless possibilities with the Rebel SLS. The post “The Rebel SLS gives you insane lift and hantime w…",
-      "url": "https://www.iksurfmag.com/kitesurfing-news/2026/12/the-rebel-sls-gives-you-insane-lift-and-hantime-while-still-feeling-incredibly-controlled/",
-      "date": "2026-12-03T15:00:00.000Z",
-      "image": "https://www.iksurfmag.com/wp-content/uploads/2026/12/maxresdefault-9.jpg",
-      "tags": [
-        "kite"
       ]
     }
   ]
