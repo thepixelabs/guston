@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T20:28:43.964Z",
+  "generated_at": "2026-12-07T08:03:58.834Z",
   "source_status": {
     "iksurfmag": "ok",
     "windsurf_uk": "ok",
@@ -8,6 +8,54 @@
     "google_surf": "ok"
   },
   "items": [
+    {
+      "id": "00f9ff7c97d6",
+      "source": "google_surf",
+      "source_name": "Google News: Surfing",
+      "title": "Six Australian Junior Surfing Champions Crowned at Margaret River - Sportzhub",
+      "snippet": "Six Australian Junior Surfing Champions Crowned at Margaret River Sportzhub",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPbVd6T0tqNUlWNFhpWDRoXzBxbFU2MkJVWUtLOG5ZWjJDa1ZMWlZhU0lONXdYYWstak9WaHdRWElYT3lPQWdkT1RSQlRUWFdkRmRHZ3ZxbUxPNHlNVkFmenF3ekFHbFdvYWo5VEsyZEo1SjFsM2ROa1dkbnVqcEt0MTZlR3lkc0twcGx0Q0tjUkQzTUVMZ0ozdHk0azZHSm43RjRDWjFvbw?oc=5",
+      "date": "2026-12-07T06:45:02.000Z",
+      "tags": [
+        "surf"
+      ]
+    },
+    {
+      "id": "a5730812210b",
+      "source": "google_surf",
+      "source_name": "Google News: Surfing",
+      "title": "FOUR WEST AUSSIES CHASE NATIONAL TITLES ON HOME SOIL - Surfing WA",
+      "snippet": "FOUR WEST AUSSIES CHASE NATIONAL TITLES ON HOME SOIL Surfing WA",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOdUZDTzk1akpiSmFKRGJXMWtTNEYzLUtxWk8tb2lxQmdEdzh6b1Y0QXNsNkNMZFA3OHRUZXlfbVp5eWozUzRvZDc3M19TaVBwUVNnTXhaOFozYThvWWk3dWxMWlU4SVNNY1Robk5wdkR6aWxILWdoZTBZUlh0SVotY3A2TEQ?oc=5",
+      "date": "2026-12-07T04:20:20.000Z",
+      "tags": [
+        "surf"
+      ]
+    },
+    {
+      "id": "81ecdd129868",
+      "source": "google_surf",
+      "source_name": "Google News: Surfing",
+      "title": "Leonardo Fioravanti: “Surfing isn’t everything in life, but for me it’s a religion” - la Repubblica",
+      "snippet": "Leonardo Fioravanti: “Surfing isn’t everything in life, but for me it’s a religion” la Repubblica",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOdzlPM3pjcmRmZTUtWFptNUlDZ3FZNmVER2ktN3lSQmtXc2twMDhLRl9aMGhvUThKd1VBY3RUcWY2VEx3RDZCSzljUGh3SXVZTEUweV9CR0FiLTJ2SWdLTTZKTkg0WmxZUkdtODhUOGtnVWxvVnNENEE1UWdXbHV4REZpajRrZ0EwU0EwbVZ1RGNrNVV6ZEoxM2VFeTVwVU95SjBhYnV6VkJKVGlCczUyRVpCYW13c0dnNU9FU3NnYlJ0blU?oc=5",
+      "date": "2026-12-07T00:00:00.000Z",
+      "tags": [
+        "surf"
+      ]
+    },
+    {
+      "id": "5bbcb8589374",
+      "source": "google_surf",
+      "source_name": "Google News: Surfing",
+      "title": "Victorians Turn Attention to MR Shield & State Tag Team at National Titles - Surfing Victoria",
+      "snippet": "Victorians Turn Attention to MR Shield & State Tag Team at National Titles Surfing Victoria",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPMlhHX2JDSEtwRXFjNnJSVkhfUUNHZmNJVlE4ekxEQmw5dE1KNjBjMnFDdEZYbTlqS1EyTmZZazRtTk41UXBiS2VId01CY1lSZ1A3ekdMT1hCMHZkcVJiTkI2YTZBV0tSWk9YeENvOWlxOWRtREhnb3d2ZWVybDgyZXM1WU1FNjJ1aDN1dUpSNUIyNDg4bTNNejBIZko?oc=5",
+      "date": "2026-12-06T23:11:40.000Z",
+      "tags": [
+        "surf"
+      ]
+    },
     {
       "id": "ea34a9db2780",
       "source": "google_kite",
@@ -60,18 +108,6 @@
       ]
     },
     {
-      "id": "11f952cca588",
-      "source": "google_wing",
-      "source_name": "Google News: Wing Foil",
-      "title": "Wingfoil Racing World Cup: Vaina Picot claims 2026 title, Maddalena Spanu runner-up - Pressmare",
-      "snippet": "Wingfoil Racing World Cup: Vaina Picot claims 2026 title, Maddalena Spanu runner-up Pressmare",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQUlBWaUhlbGw0YnZ6WEotUnRoTDdLNWp6RUhnaGZ0Y05SX2taZ1MtLXV2eFdEdlgtNmt1NG0zQ3BBSmgzSFEtOTNlMUNxMU1zeUktejl3c3NwdWlvSDZPcVdaVFVoMndERHN1TjByZ2ZIcmFyd3k3TkNfQlhTaFZMc0RELVliUW8wZHRsU1h3Y0M1Uk90eERGa2dUT0QtU1BJNHE0alNQNC1GUXhuM002V01MZk0zMUnSAbwBQVVfeXFMTXItOTlBTHZ3azhMcXp1eDRQa25qam5sMzd6dzRMMGU4NmlNSDhWcERUUkIzLTFQTmt3SGttajEzQ0Fwa1hoU2hVSkZWaEJORG10b0dNTFVhZlVPWkxFS1NzaTRDRDdTR0YzMEM3YzBTUFk2eFRERVN3cGo5TWxuR3lnSzNUTElGcVJvX1hnTzg2amlmTUVOZ3BxM3d2STRKb24wQ0RVaVBhTWVtQTBROE1UZTA4S0QzMXRTT2M?oc=5",
-      "date": "2026-12-06T11:07:00.000Z",
-      "tags": [
-        "wing"
-      ]
-    },
-    {
       "id": "6354f5f26f4b",
       "source": "iksurfmag",
       "source_name": "IKSURFMAG",
@@ -95,18 +131,6 @@
       "image": "https://www.windsurf.co.uk/wp-content/uploads/2026/12/DJI_20261201120902_0637_D-800x600.jpg",
       "tags": [
         "wind"
-      ]
-    },
-    {
-      "id": "45256e3e6a14",
-      "source": "google_surf",
-      "source_name": "Google News: Surfing",
-      "title": "Jensen and Tilly Triumph in Dramatic Bells Beach Longboard Classic Finals - Sportzhub",
-      "snippet": "Jensen and Tilly Triumph in Dramatic Bells Beach Longboard Classic Finals Sportzhub",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPS2ZxRVk1UTZkSThPRzFEbl9CVEIyVkxKX2QwX1YtaFZzYnpBOVZRZGJHRDJ3TUNNT3lDeTN1UzFYYkd4UThjdzE4aXRpMVBwbEdQTU93WEI2RXVMR3hGWHI0bXJhYWN1RUd4eTJEdm5NcXc0MXhNejhLZlZ1NDhRVll5ZTJXVFpGSjNSS3U0aUJSeHl3UnNjRWtfd1ExWGNQbWs0YXFCXzJpUi1iYkswYkJR?oc=5",
-      "date": "2026-12-06T06:21:41.000Z",
-      "tags": [
-        "surf"
       ]
     },
     {
@@ -247,6 +271,18 @@
       ]
     },
     {
+      "id": "c85ea500db05",
+      "source": "google_surf",
+      "source_name": "Google News: Surfing",
+      "title": "Young Cornish surfer set to make waves at international competition - Cornish & Devon Post",
+      "snippet": "Young Cornish surfer set to make waves at international competition Cornish & Devon Post",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOWHdZU1NvMTBPdzh1WVhJcDE4NThGOU9tLXgydVdSbHdGckF6NjNzdmQzcFk0cUxmQ3VJNk03czFFOUVvY0FGMjZ6czNma2lJbXdyMjJRa0RHbnpJQ2haM0I1eTdpakQ1OHNRTmhBMUJ2MExGVldENGF4VHZaVmhXeWVpaU9qclYyOEZaQjhqSk5vTVdUcFo0OWdwYVl1aFpUNnVTOThXWVVWQQ?oc=5",
+      "date": "2026-12-05T07:06:32.000Z",
+      "tags": [
+        "surf"
+      ]
+    },
+    {
       "id": "d70c0f400ff2",
       "source": "google_kite",
       "source_name": "Google News: Kitesurfing",
@@ -271,13 +307,25 @@
       ]
     },
     {
-      "id": "ed93e11a4579",
+      "id": "b9b416dc1f95",
       "source": "google_surf",
       "source_name": "Google News: Surfing",
-      "title": "The Imua Triple Crown: A Surf Contest for Moms Who Rip - The Inertia",
-      "snippet": "The Imua Triple Crown: A Surf Contest for Moms Who Rip The Inertia",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOZEdfMndMS3EwNExMV250ZHppbDdpV1dtNFVRY1hSYU5Wb1AyUUpudjgtZ0xBajdpc0FkTTEtUzY4NVdtTDRRVkxYZnJBaFhLalF2RG1fNy1Na2MxODFrNVlaZU9fbjRIVnVHT25wck1SbUFMWjlJSEV0c2R6eVFvV1JCaTBxUDhldXhsWFEtbnQwQV9H?oc=5",
-      "date": "2026-12-04T21:15:07.000Z",
+      "title": "citywave World Championships 2027 at Wai Kai - Aloha State Daily",
+      "snippet": "citywave World Championships 2027 at Wai Kai Aloha State Daily",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOX3ZDNXQwR3M5VUV6SDFVRHdfSHF6UjUzWktqQmhsbWFhd1ZxTGxid0o4dDRnSGlOZ0JkcVZSVWNTY3lPTXJvd0Q4cjBsUk83NzJ5SzFWUTk5SlhKUm5JV0hQY1RtdnJJZnhmVXZfSFJjVjdLMk93b0tnUDlabVNrWk04eXRyZw?oc=5",
+      "date": "2026-12-04T23:00:00.000Z",
+      "tags": [
+        "surf"
+      ]
+    },
+    {
+      "id": "8f1acb4fe304",
+      "source": "google_surf",
+      "source_name": "Google News: Surfing",
+      "title": "Quiksilver Brings Back ‘Young Guns’ Ski and Snowboard Competition as ‘King of the Groms’ - The Inertia",
+      "snippet": "Quiksilver Brings Back ‘Young Guns’ Ski and Snowboard Competition as ‘King of the Groms’ The Inertia",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNY0hiajFXUlZFVWFhTGhkYmVFUHBSNExhV1JFa2diTVdsWFI0dG9hTUo0MmV1X2V4QzhJR3l6MWtwTUVyalZtQk9oWklUd2RpWWhWVVRpOUduRE5hU0NiNGZYVWNrdEdnTXNUeVdxZ3EzaXBKc2wtcTVtakNjNGJIM1JoMzAzRHIxMURyRU5ENzQ0UXV4TlBfV3QwX09hYVRRd1M4MkVyS3FxOEljQV9QUXd2VmVuS0FlX2RZZ09R?oc=5",
+      "date": "2026-12-04T22:01:54.000Z",
       "tags": [
         "surf"
       ]
@@ -292,6 +340,18 @@
       "date": "2026-12-04T20:12:27.000Z",
       "tags": [
         "surf"
+      ]
+    },
+    {
+      "id": "6085cadfd88b",
+      "source": "google_kite",
+      "source_name": "Google News: Kitesurfing",
+      "title": "The Anam Mui Ne Introduces a New Kitesurfing Adventure Along Vietnam’s Coast - Drift Travel Magazine",
+      "snippet": "The Anam Mui Ne Introduces a New Kitesurfing Adventure Along Vietnam’s Coast Drift Travel Magazine",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1xSS1MbXNXNU04QzNJRHhXZy1wb00wZXU2N0xyNVlEZk1lNXdCaW9OWGxxMGJOYVFnRVp1aXQ1dDhCM3gxR3EwNkpab0FXZUxIcUxHekR5YjNCcjVjRllGZWhDYjJHaUdUYkhtVFhGMjFZUnM4MzVLdFVn0gF_QVVfeXFMUHU4VlJMQ0R6bG9obUp5RHZNRXhaOGZvQUEwakRWRHhMV1Q4dk92R0JLaUVLUzBGUDF1dXB6MU9WUTRuMC04NHhjOWQzU21ZclROZ1p0Rk1WLXoxNm42VFpYeUU4b1hNdHNPdkRZODFNN3BlUFB4RFlyYWIwRFhiMA?oc=5",
+      "date": "2026-12-04T18:22:04.000Z",
+      "tags": [
+        "kite"
       ]
     },
     {
@@ -317,68 +377,6 @@
       "date": "2026-12-04T17:31:37.000Z",
       "tags": [
         "surf"
-      ]
-    },
-    {
-      "id": "4b28fd1b7e5d",
-      "source": "iksurfmag",
-      "source_name": "IKSURFMAG",
-      "title": "The latest arrivals in Men’s Wetsuits for F/W 27",
-      "snippet": "We’re here to walk you through some of the latest arrivals from the New Range F/W 2027 Collection! The Seek Amp: when you want warmth AND stretch🔥 – Made with…",
-      "url": "https://www.iksurfmag.com/kitesurfing-news/2026/12/the-latest-arrivals-in-mens-wetsuits-for-f-w-27/",
-      "date": "2026-12-04T15:00:00.000Z",
-      "image": "https://www.iksurfmag.com/wp-content/uploads/2026/12/maxresdefault-14.jpg",
-      "tags": [
-        "kite"
-      ]
-    },
-    {
-      "id": "5eac57d6ca30",
-      "source": "google_surf",
-      "source_name": "Google News: Surfing",
-      "title": "World Surf League Calls Off Manokwari Pro Amid Papua Unrest - Jakarta Globe",
-      "snippet": "World Surf League Calls Off Manokwari Pro Amid Papua Unrest Jakarta Globe",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNUl9FVnlScFJnLXMwbTVyNEJXYWppaUhCTUdhcUVsUWt1QlhmWUV3dUZraWp2UUtPekZQc05GV0NSWGVTcUpYTmlnRFdqSlNaQzhTVHZPQmVlY0REVVBzZWplY0lWODkzSUtGRmhhUWZ6QjBEaUNZOE1kSzJMUUItYndCLUQzeXZrRHRzUjEzMnEtdw?oc=5",
-      "date": "2026-12-04T14:31:00.000Z",
-      "tags": [
-        "surf"
-      ]
-    },
-    {
-      "id": "97287d6c6e8c",
-      "source": "google_surf",
-      "source_name": "Google News: Surfing",
-      "title": "Surfing Australia launches 2027 Junior Series - Surfing Victoria",
-      "snippet": "Surfing Australia launches 2027 Junior Series Surfing Victoria",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5IbFNBRXYtWkNYR1Jlak85Zzg3c056Vlc5WkZSWFFrand1SnZTOUZZSHdhSnEtT21vMFdUWHMxcWdDQzNCeXM4d01YUGJ4a3JLZEprd01GRi1taGd0YVZjNDdDdS1RSnFsMVZQeEUySWRpLV9zZEtv?oc=5",
-      "date": "2026-12-04T08:00:00.000Z",
-      "tags": [
-        "surf"
-      ]
-    },
-    {
-      "id": "1435740afcd2",
-      "source": "google_surf",
-      "source_name": "Google News: Surfing",
-      "title": "Perfection Early at Margaret River for Day Four at the Australian Junior Surfing Titles - Surfing Victoria",
-      "snippet": "Perfection Early at Margaret River for Day Four at the Australian Junior Surfing Titles Surfing Victoria",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPcW5SbmZDZEZIVXczcjY2RU1IUXhjblhsRlhWc05Vdy1YOExtQXU4YS1uc3REN0dHcmtSOXJTY3ZBNC1paXBoME1ZM3kyQ0RzSGZpazFFUFp4Z0h1YV9wUDJfYlVhVHItTnc0LVl4UXpWRDc1RVlFTFlPWjNKd3JSZFZqTjlaaXBGMzV1NWZReXhLTjFZZUNNMlc3V3NfMnR2bTJJRFNFV3JhaXVRLWY3Zw?oc=5",
-      "date": "2026-12-04T08:00:00.000Z",
-      "tags": [
-        "surf"
-      ]
-    },
-    {
-      "id": "3e8456649b7e",
-      "source": "windsurf_uk",
-      "source_name": "Windsurf Magazine",
-      "title": "CORNISH CARNAGE… PART 1",
-      "snippet": "CORNISH CARNAGE… PART 1 CORNISH CARNAGE… PART 1 There are road trips, and then there are missions that make you question your sanity. This weeks sojourn to Cor…",
-      "url": "https://www.windsurf.co.uk/cornish-carnage-part-1/",
-      "date": "2026-12-04T05:49:27.000Z",
-      "image": "https://www.windsurf.co.uk/wp-content/uploads/2026/12/D3A8637-800x600.jpg",
-      "tags": [
-        "wind"
       ]
     }
   ]
