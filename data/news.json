@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T08:03:58.834Z",
+  "generated_at": "2026-12-08T01:57:54.593Z",
   "source_status": {
     "iksurfmag": "ok",
     "windsurf_uk": "ok",
@@ -8,6 +8,165 @@
     "google_surf": "ok"
   },
   "items": [
+    {
+      "id": "d0b17e7c6ad5",
+      "source": "google_surf",
+      "source_name": "Google News: Surfing",
+      "title": "Gran Canaria Open LPA Surf City: surfing competition in Las Palmas - Teneriffa News",
+      "snippet": "Gran Canaria Open LPA Surf City: surfing competition in Las Palmas Teneriffa News",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPRnR3ek9PaGtqWExicUZlV1FweGZFMlZLNy1EdVF0MFpjR0lJUjdPV0dWREZ0T1IyUjE0Y0o0aGVralhsMXVVbzU3am9tbkZOd0piMWpob3BYR3ZrMWh6Y1I1YTNLeFlxdlRoejhFTzZTc09MamZBS1dyYjFZMzU3Rmp3cUEwNFBCdWswUWNraF8?oc=5",
+      "date": "2026-12-07T23:57:48.000Z",
+      "tags": [
+        "surf"
+      ]
+    },
+    {
+      "id": "f4ce801766b0",
+      "source": "google_surf",
+      "source_name": "Google News: Surfing",
+      "title": "For the First Time, Women’s World Title Comes Down to Pipeline - SURFER Magazine",
+      "snippet": "For the First Time, Women’s World Title Comes Down to Pipeline SURFER Magazine",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPZ2FoTV9mZ2tNUFZ5RVJKUFd2aWhwT1ZLMUhhRHhZaHRmZ1hsai14SkpPaW5oWkpJdmhBcVhRQ0hGcl9odDQwdHNpV2NoV2xkd2FpNVhiWWxfcnhXeUFqT1FCeGowVUF6Q1ZJc0t3czJIcGpYNzdSTm9uRkVBTnFSSEM1Rno4QTRwZVNaenVYeDM?oc=5",
+      "date": "2026-12-07T18:23:17.000Z",
+      "tags": [
+        "surf"
+      ]
+    },
+    {
+      "id": "ea7a6e81622d",
+      "source": "google_surf",
+      "source_name": "Google News: Surfing",
+      "title": "Lexus Pipe Masters Explained - Sportsball - World Surf League",
+      "snippet": "Lexus Pipe Masters Explained - Sportsball World Surf League",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxObzJNWW9ENHAyMnc4Tndfc0ZkdkltQ2Fpcl9pazZuV04zM28tUzNFaXVIOV9ucVhGeEN2MUp3dE41RXpNeDY3VFdSejFBWHJqMlVlTzBzR2JrTDhNOXpNTGJBSmFaMUpzcDNDczVSc054ZklOZ2o2eHpvU1c4em9EblIxOTZRQVBrTmI4cQ?oc=5",
+      "date": "2026-12-07T18:09:00.000Z",
+      "tags": [
+        "surf"
+      ]
+    },
+    {
+      "id": "2436c7326513",
+      "source": "iksurfmag",
+      "source_name": "IKSURFMAG",
+      "title": "Inside the world of Duotone – Ireland is calling",
+      "snippet": "In episode 47 of Inside the World of Duotone, we sit down with Achille to talk about an unforgettable two-week kiteboarding road trip around Ireland with frien…",
+      "url": "https://www.iksurfmag.com/kitesurfing-news/2026/12/inside-the-world-of-duotone-ireland-is-calling/",
+      "date": "2026-12-07T18:00:00.000Z",
+      "image": "https://www.iksurfmag.com/wp-content/uploads/2026/12/maxresdefault-27.jpg",
+      "tags": [
+        "kite"
+      ]
+    },
+    {
+      "id": "c72aa8f3b428",
+      "source": "google_kite",
+      "source_name": "Google News: Kitesurfing",
+      "title": "Retired Cal Fire chief from Bay Area dies while kiteboarding in Brazil - San Francisco Chronicle",
+      "snippet": "Retired Cal Fire chief from Bay Area dies while kiteboarding in Brazil San Francisco Chronicle",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOdWVvbkI0M2Q3LWdrWU9rWlF4bXNSdUE5WUdtQWtQbnN4ZXJRc1JuYmR2Z0VkMmk1Y1dpbXhrX25aUDB1ZFZITlZ3aW85RG9XYjlDRE16MkRRcWN2ekp5OS0yeV90M2hKWVdEX3c3R0JEYm82NUtPN1YwU3lTcXlCQ2s0SDhya3lKMHIzag?oc=5",
+      "date": "2026-12-07T17:46:59.000Z",
+      "tags": [
+        "kite"
+      ]
+    },
+    {
+      "id": "c233437af4c6",
+      "source": "google_kite",
+      "source_name": "Google News: Kitesurfing",
+      "title": "Gone with the wind – World’s best kiteboarders excel in Red Bull King of the Air grand final held in gusty South Africa - News.com.au",
+      "snippet": "Gone with the wind – World’s best kiteboarders excel in Red Bull King of the Air grand final held in gusty South Africa News.com.au",
+      "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxObDM0Q1pGeHBYajFLTE5IWEg0cnZhYUF6VWtjdEJfRWFvaFZhckRPTmRrSGgzdmFoZXdscWg3dzhZVGYzeU84TzNRcVQ0WC1XakJKT1lHa3R0dUkwQ1hjLVlsdkc5bUdlUTJKOTBzRTRIdzZsWmpTN3RVS0FHdU1TLXZlUHVTR2VDU3BhUm5ZWkJpQnd4MnZEZUJsRE9BcGFvZlpCV1hDX3ZNX1E2U0VZcVhfMnVLVlo0ckoxTDVoZG9FczRORFRGV1p6emdHVHg5VjlLQ2tjTDVzMVBMNXpONzlRR05yZVI5bHRtMFlZYUlFcklsLUYza3ZyQkp5SXMtSlJSdWY1anRpUThqYmVWNDZoWdIBmAJBVV95cUxPT3l3c25BOTQzTHBZb1pXUU5nMW5JZzgtZVgyeEZ0azc5NU9HeEdyOW56M3BBRUdOaUUyWnl3c2hDYUZWZFdMUzZ2UktEdXBVaWgxM241MmJqZ29rQ2JObHppeElDcmNyZWxFaXlXZGJ1MW9GQkxTcTVWS09RX0R5ektsVHhNMW56a1JpNHJ1Q2NZZ3M5WlNtUFZPOExuaHdSMXMwZWF0cG9DcUhhb0c1em9PbHQxbFl2bFg5d05iVXdaVTN5dVFZYmNJRURDTllKdDgxQjM4Rmo0elJEY1UzaVJHeVBJcjBGMjJ6OTdUTGhZLWFDOVRkdDU3ajZwMk84NlZoRmNwTWpHeXNkbGxFVGNrU0FsZ2Ru?oc=5",
+      "date": "2026-12-07T15:06:02.000Z",
+      "tags": [
+        "kite"
+      ]
+    },
+    {
+      "id": "5f392d5910cf",
+      "source": "iksurfmag",
+      "source_name": "IKSURFMAG",
+      "title": "FINAL + CERIMONY RED BULL KING OF THE AIR 2026 – Lorenzo Casati – Jeremy Burlando – Cohan Van Dijk",
+      "snippet": "If you missed the KOTA 2026 final then check it out! It’s not something you should miss! The post FINAL + CERIMONY RED BULL KING OF THE AIR 2026 – Lorenzo Casa…",
+      "url": "https://www.iksurfmag.com/kitesurfing-news/2026/12/final-cerimony-red-bull-king-of-the-air-2026-lorenzo-casati-jeremy-burlando-cohan-van-dijk/",
+      "date": "2026-12-07T15:00:00.000Z",
+      "image": "https://www.iksurfmag.com/wp-content/uploads/2026/12/maxresdefault-26.jpg",
+      "tags": [
+        "kite"
+      ]
+    },
+    {
+      "id": "1bc58c6488b5",
+      "source": "iksurfmag",
+      "source_name": "IKSURFMAG",
+      "title": "The Storm Coat gets new updates for F/W 27",
+      "snippet": "We put the Storm Coat to the test in the Norwegian elements—and it didn’t disappoint. With protection from the wind, water resistance, and, not to mention, nex…",
+      "url": "https://www.iksurfmag.com/kitesurfing-news/2026/12/the-storm-coat-gets-new-updates-for-f-w-27/",
+      "date": "2026-12-07T12:00:00.000Z",
+      "image": "https://www.iksurfmag.com/wp-content/uploads/2026/12/maxresdefault-25.jpg",
+      "tags": [
+        "kite"
+      ]
+    },
+    {
+      "id": "3a12ed368048",
+      "source": "google_surf",
+      "source_name": "Google News: Surfing",
+      "title": "Australia’s Junior Surfing Champions Crowned in a Spectacular Finals Day at Margaret River, WA. - Surfing Australia",
+      "snippet": "Australia’s Junior Surfing Champions Crowned in a Spectacular Finals Day at Margaret River, WA. Surfing Australia",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQRldYR3Y1aTB6a2pNbTlIUU5HUmZGbzhXeURRZUFQcjcxUk55Zk5INzg4VmlGS2NKdFExWjZfd05nZ3NoSEdHNVhRZUpuNkxtSURhNF9veVBCeWYzbmVTRFVGRGE1UDlqTmRfSkNUNVpVVDFOR1BRVzZiaGFIWnVlRUoxZmJWUTF1a0VKSE80NTJOS0MxdXZRM21wWlVIM1BkZURTU24yUlkxb2l5bTFoeTVYU1ZVZWVzWThfcmh1SQ?oc=5",
+      "date": "2026-12-07T09:44:19.000Z",
+      "tags": [
+        "surf"
+      ]
+    },
+    {
+      "id": "afe5f3e40e03",
+      "source": "google_surf",
+      "source_name": "Google News: Surfing",
+      "title": "Meet Audrey Pascual, the Paralympic champion who wants to do it all - Paralympic.org.",
+      "snippet": "Meet Audrey Pascual, the Paralympic champion who wants to do it all Paralympic.org.",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNb3B6MXpxTDJRN051WWZWNjdjQjNhcl8tYVo3cDhSeDlydFk4allxTDlFZVFTVEF1LWRVMnl3ZVFlSjE4dzREMHQ5SjA0T2JYaVlVVU9VckxKM0dhWmNiT3VCMWIwZnRvZDlvcnlPVVdWYjNSVHVncVlseXJpanN2UEdkWXpPaHZ4QnhBRmRBbXZHY3M?oc=5",
+      "date": "2026-12-07T09:15:26.000Z",
+      "tags": [
+        "surf"
+      ]
+    },
+    {
+      "id": "ef039f76c2cd",
+      "source": "iksurfmag",
+      "source_name": "IKSURFMAG",
+      "title": "Red Bull KOTA 2026 Champions",
+      "snippet": "Loading… The 2026 Champions have been crowned 👑 The post Red Bull KOTA 2026 Champions first appeared on IKSURFMAG.",
+      "url": "https://www.iksurfmag.com/kitesurfing-news/2026/12/254431/",
+      "date": "2026-12-07T09:00:52.000Z",
+      "tags": [
+        "kite"
+      ]
+    },
+    {
+      "id": "ddb5c0eb3a56",
+      "source": "google_kite",
+      "source_name": "Google News: Kitesurfing",
+      "title": "Watch: Kitesurfer rescued after being swept two kilometers off Haifa coast - Israel National News",
+      "snippet": "Watch: Kitesurfer rescued after being swept two kilometers off Haifa coast Israel National News",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9UUENiYm9POGZReDQ4WlRRc0wtLTRCZWVNRjJRVmFVMHAzbVlRbnByd0FNa3llVndpODY0b21IVzI0M04zbnRVOFZDQ0VQSXZiRlpnMUJIczJGUQ?oc=5",
+      "date": "2026-12-07T08:50:00.000Z",
+      "tags": [
+        "kite"
+      ]
+    },
+    {
+      "id": "edba6204d539",
+      "source": "google_kite",
+      "source_name": "Google News: Kitesurfing",
+      "title": "Israeli police rescue kitesurfer swept more than a mile off Haifa coast - JNS",
+      "snippet": "Israeli police rescue kitesurfer swept more than a mile off Haifa coast JNS",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPVW9vLUd2cS1vTjhYM1pWNGh4b2ZMc3lRbEJwVWQ1ZzliMi1Ma1lyYjFHMzRiNC01TlY1REhPYl9VNjBPaTZqV1VCaWJpRzlOVzJoc2ZpQ2pudHRoclZCSVo0VjFnTnBnZDhzSXJQdEpwclVFVjR6c3kxdndvM016eWpObzJ1dzRmV09xTml5aGNPOUpHbUxYMGUwM1NaMUpzMnp1VjdwT2lZTGRq?oc=5",
+      "date": "2026-12-07T08:41:34.000Z",
+      "tags": [
+        "kite"
+      ]
+    },
     {
       "id": "00f9ff7c97d6",
       "source": "google_surf",
@@ -28,18 +187,6 @@
       "snippet": "FOUR WEST AUSSIES CHASE NATIONAL TITLES ON HOME SOIL Surfing WA",
       "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOdUZDTzk1akpiSmFKRGJXMWtTNEYzLUtxWk8tb2lxQmdEdzh6b1Y0QXNsNkNMZFA3OHRUZXlfbVp5eWozUzRvZDc3M19TaVBwUVNnTXhaOFozYThvWWk3dWxMWlU4SVNNY1Robk5wdkR6aWxILWdoZTBZUlh0SVotY3A2TEQ?oc=5",
       "date": "2026-12-07T04:20:20.000Z",
-      "tags": [
-        "surf"
-      ]
-    },
-    {
-      "id": "81ecdd129868",
-      "source": "google_surf",
-      "source_name": "Google News: Surfing",
-      "title": "Leonardo Fioravanti: “Surfing isn’t everything in life, but for me it’s a religion” - la Repubblica",
-      "snippet": "Leonardo Fioravanti: “Surfing isn’t everything in life, but for me it’s a religion” la Repubblica",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOdzlPM3pjcmRmZTUtWFptNUlDZ3FZNmVER2ktN3lSQmtXc2twMDhLRl9aMGhvUThKd1VBY3RUcWY2VEx3RDZCSzljUGh3SXVZTEUweV9CR0FiLTJ2SWdLTTZKTkg0WmxZUkdtODhUOGtnVWxvVnNENEE1UWdXbHV4REZpajRrZ0EwU0EwbVZ1RGNrNVV6ZEoxM2VFeTVwVU95SjBhYnV6VkJKVGlCczUyRVpCYW13c0dnNU9FU3NnYlJ0blU?oc=5",
-      "date": "2026-12-07T00:00:00.000Z",
       "tags": [
         "surf"
       ]
@@ -230,153 +377,6 @@
       "image": "https://www.windsurf.co.uk/wp-content/uploads/2026/12/victor-fernandez-pro-set-up-800x600.jpg",
       "tags": [
         "wind"
-      ]
-    },
-    {
-      "id": "c9b137d76713",
-      "source": "iksurfmag",
-      "source_name": "IKSURFMAG",
-      "title": "Which darkslide is better?!",
-      "snippet": "Sand vs Water, pick your fave! The post Which darkslide is better?! first appeared on IKSURFMAG.",
-      "url": "https://www.iksurfmag.com/kitesurfing-news/2026/12/which-darkslide-is-better/",
-      "date": "2026-12-05T12:00:00.000Z",
-      "image": "https://www.iksurfmag.com/wp-content/uploads/2026/12/maxresdefault-17.jpg",
-      "tags": [
-        "kite"
-      ]
-    },
-    {
-      "id": "4ef05461e4f9",
-      "source": "iksurfmag",
-      "source_name": "IKSURFMAG",
-      "title": "A dreamy Kitesurf session in Cape Town",
-      "snippet": "Cape Town is delivering! 🌞🌊 If you’re into kitesurfing, chances are you’ve seen some epic videos from Cape Town! It’s one of the world’s most iconic kitesurf…",
-      "url": "https://www.iksurfmag.com/kitesurfing-news/2026/12/a-dreamy-kitesurf-session-in-cape-town/",
-      "date": "2026-12-05T09:00:00.000Z",
-      "image": "https://www.iksurfmag.com/wp-content/uploads/2026/12/maxresdefault-16.jpg",
-      "tags": [
-        "kite"
-      ]
-    },
-    {
-      "id": "b3d41a5655bb",
-      "source": "google_surf",
-      "source_name": "Google News: Surfing",
-      "title": "Californian Duo Taylor Jensen and Rachael Tilly Win 2026 Bioglan Bells Beach Longboard Classic Presented by Bonsoy - Surf News Network",
-      "snippet": "Californian Duo Taylor Jensen and Rachael Tilly Win 2026 Bioglan Bells Beach Longboard Classic Presented by Bonsoy Surf News Network",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQYUF0WjF3U0hDTl9JWFhoMnU4UTY1UkE0a0FMVUh4NVBHTXBrQ0lPVjdIdDNXMHJQU2pOWTB5ckozbGxKU2JwWl91ZGVwNkpGaUJiSEpfX2RGZjJyOVF4X0M4VUlHejJLWnJ6Q2dlQkJZWm5hSmZpangtLWdudkJ0a1NhMDFIUTRMWW5Jdlh3SmtWdHhyS00xSU03OFdOVC13ZDlXaU1mVjE3V0tGb2diNkpHejY5Mjk0S0E?oc=5",
-      "date": "2026-12-05T08:00:00.000Z",
-      "tags": [
-        "surf"
-      ]
-    },
-    {
-      "id": "c85ea500db05",
-      "source": "google_surf",
-      "source_name": "Google News: Surfing",
-      "title": "Young Cornish surfer set to make waves at international competition - Cornish & Devon Post",
-      "snippet": "Young Cornish surfer set to make waves at international competition Cornish & Devon Post",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOWHdZU1NvMTBPdzh1WVhJcDE4NThGOU9tLXgydVdSbHdGckF6NjNzdmQzcFk0cUxmQ3VJNk03czFFOUVvY0FGMjZ6czNma2lJbXdyMjJRa0RHbnpJQ2haM0I1eTdpakQ1OHNRTmhBMUJ2MExGVldENGF4VHZaVmhXeWVpaU9qclYyOEZaQjhqSk5vTVdUcFo0OWdwYVl1aFpUNnVTOThXWVVWQQ?oc=5",
-      "date": "2026-12-05T07:06:32.000Z",
-      "tags": [
-        "surf"
-      ]
-    },
-    {
-      "id": "d70c0f400ff2",
-      "source": "google_kite",
-      "source_name": "Google News: Kitesurfing",
-      "title": "Formula Kite one step closer to Brisbane 2032 - Mysailing",
-      "snippet": "Formula Kite one step closer to Brisbane 2032 Mysailing",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPb3R5UXItdXExcUVSUFhWa3RELXpEdzBSR3ZJMDRydXdPcUhDQ2R2UnVzeUpyZzNrYzBWM2V5SjBWWm91cWlxd0V1WTdzOTg1NU5QeDFLLV90QmsxYVhaampBT1J4YnJZcWtCUE0xQXJRYTZtdXhFWHVOVDRBN3E0cA?oc=5",
-      "date": "2026-12-04T23:14:41.000Z",
-      "tags": [
-        "kite"
-      ]
-    },
-    {
-      "id": "344ace79d1b8",
-      "source": "google_surf",
-      "source_name": "Google News: Surfing",
-      "title": "Claim your spot at the first-ever citywave World Championships - Aloha State Daily",
-      "snippet": "Claim your spot at the first-ever citywave World Championships Aloha State Daily",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNVzY0bzlSWENUdzF1VG54MklIYzlBQkNDQnZWQWFWZ092UW4tSWpFUXRaQTNuRmlENFNBdjIwY2JpSHU2Q1ctWGY0bUw2VGRBOHlhazVPcW8xUDlOQi1GOXJHTVJocERfUWQ0LVdMZTNQYlZabEFwOTRIZjl4VHprWExlQklLSG03NTh3OXhFSFdrWTRTSXpWX3pCZ19QdkhId1JPbEkwQVRvWTQ?oc=5",
-      "date": "2026-12-04T23:05:00.000Z",
-      "tags": [
-        "surf"
-      ]
-    },
-    {
-      "id": "b9b416dc1f95",
-      "source": "google_surf",
-      "source_name": "Google News: Surfing",
-      "title": "citywave World Championships 2027 at Wai Kai - Aloha State Daily",
-      "snippet": "citywave World Championships 2027 at Wai Kai Aloha State Daily",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOX3ZDNXQwR3M5VUV6SDFVRHdfSHF6UjUzWktqQmhsbWFhd1ZxTGxid0o4dDRnSGlOZ0JkcVZSVWNTY3lPTXJvd0Q4cjBsUk83NzJ5SzFWUTk5SlhKUm5JV0hQY1RtdnJJZnhmVXZfSFJjVjdLMk93b0tnUDlabVNrWk04eXRyZw?oc=5",
-      "date": "2026-12-04T23:00:00.000Z",
-      "tags": [
-        "surf"
-      ]
-    },
-    {
-      "id": "8f1acb4fe304",
-      "source": "google_surf",
-      "source_name": "Google News: Surfing",
-      "title": "Quiksilver Brings Back ‘Young Guns’ Ski and Snowboard Competition as ‘King of the Groms’ - The Inertia",
-      "snippet": "Quiksilver Brings Back ‘Young Guns’ Ski and Snowboard Competition as ‘King of the Groms’ The Inertia",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNY0hiajFXUlZFVWFhTGhkYmVFUHBSNExhV1JFa2diTVdsWFI0dG9hTUo0MmV1X2V4QzhJR3l6MWtwTUVyalZtQk9oWklUd2RpWWhWVVRpOUduRE5hU0NiNGZYVWNrdEdnTXNUeVdxZ3EzaXBKc2wtcTVtakNjNGJIM1JoMzAzRHIxMURyRU5ENzQ0UXV4TlBfV3QwX09hYVRRd1M4MkVyS3FxOEljQV9QUXd2VmVuS0FlX2RZZ09R?oc=5",
-      "date": "2026-12-04T22:01:54.000Z",
-      "tags": [
-        "surf"
-      ]
-    },
-    {
-      "id": "5c4ebe0654ec",
-      "source": "google_surf",
-      "source_name": "Google News: Surfing",
-      "title": "Top Big Wave Surfers Gather for The Rip Curl Eddie Aikau Big Wave Invitational Opening Ceremony - HAWAIʻI Magazine",
-      "snippet": "Top Big Wave Surfers Gather for The Rip Curl Eddie Aikau Big Wave Invitational Opening Ceremony HAWAIʻI Magazine",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQS2g1dXJOMUVvRzBzeW9HbTBRa0ZOWXA2NVNxX3AzdFhheGk1V3VmWDZrNmRqbmd3bmVKNmozTWczT3Blc3FsY3BpcVZqLVhOQXRuZUczanY0NzdKNnFia01jWmVDcXFCN01NeFBsSWthcmlsMW5iWWpwRU5ETFpsMTk2U3ViMHVzTFE?oc=5",
-      "date": "2026-12-04T20:12:27.000Z",
-      "tags": [
-        "surf"
-      ]
-    },
-    {
-      "id": "6085cadfd88b",
-      "source": "google_kite",
-      "source_name": "Google News: Kitesurfing",
-      "title": "The Anam Mui Ne Introduces a New Kitesurfing Adventure Along Vietnam’s Coast - Drift Travel Magazine",
-      "snippet": "The Anam Mui Ne Introduces a New Kitesurfing Adventure Along Vietnam’s Coast Drift Travel Magazine",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1xSS1MbXNXNU04QzNJRHhXZy1wb00wZXU2N0xyNVlEZk1lNXdCaW9OWGxxMGJOYVFnRVp1aXQ1dDhCM3gxR3EwNkpab0FXZUxIcUxHekR5YjNCcjVjRllGZWhDYjJHaUdUYkhtVFhGMjFZUnM4MzVLdFVn0gF_QVVfeXFMUHU4VlJMQ0R6bG9obUp5RHZNRXhaOGZvQUEwakRWRHhMV1Q4dk92R0JLaUVLUzBGUDF1dXB6MU9WUTRuMC04NHhjOWQzU21ZclROZ1p0Rk1WLXoxNm42VFpYeUU4b1hNdHNPdkRZODFNN3BlUFB4RFlyYWIwRFhiMA?oc=5",
-      "date": "2026-12-04T18:22:04.000Z",
-      "tags": [
-        "kite"
-      ]
-    },
-    {
-      "id": "c75ec0e28165",
-      "source": "iksurfmag",
-      "source_name": "IKSURFMAG",
-      "title": "If you don’t crash, you’re not trying hard enough",
-      "snippet": "Failure equals success The post If you don’t crash, you’re not trying hard enough first appeared on IKSURFMAG.",
-      "url": "https://www.iksurfmag.com/kitesurfing-news/2026/12/if-you-dont-crash-youre-not-trying-hard-enough/",
-      "date": "2026-12-04T18:00:00.000Z",
-      "image": "https://www.iksurfmag.com/wp-content/uploads/2026/12/maxresdefault-15.jpg",
-      "tags": [
-        "kite"
-      ]
-    },
-    {
-      "id": "e622c8ce6088",
-      "source": "google_surf",
-      "source_name": "Google News: Surfing",
-      "title": "Noah Beschen Explains to Jamie O’Brien Why He Doesn’t Compete - The Inertia",
-      "snippet": "Noah Beschen Explains to Jamie O’Brien Why He Doesn’t Compete The Inertia",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNZWN6N3Q0azExWDZjRXZtTnZlci1LcUNHV1FtenRMcTExWDV6TVhzSEhjS3ZMYm9ZenMtMlBuNjV6eEVLU2ZmTjNlMkxRaXJYVHVGSVRaTGtob1ZNRXc3Q2tDX0xPaWpUQXFjUW15UzVVWERBMEJhNFlkelh5V2Y1QlYzTVZTRHpMZlE5RWViZk9DQlk?oc=5",
-      "date": "2026-12-04T17:31:37.000Z",
-      "tags": [
-        "surf"
       ]
     }
   ]
