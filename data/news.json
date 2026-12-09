@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T18:20:21.208Z",
+  "generated_at": "2026-12-09T11:17:27.134Z",
   "source_status": {
     "iksurfmag": "ok",
     "windsurf_uk": "ok",
@@ -8,6 +8,81 @@
     "google_surf": "ok"
   },
   "items": [
+    {
+      "id": "c7969316a31f",
+      "source": "iksurfmag",
+      "source_name": "IKSURFMAG",
+      "title": "Your ultimate high-performance all-rounder kite, the Evo D/LAB!",
+      "snippet": "The all-rounder kite you should put on your Christmas list. The post Your ultimate high-performance all-rounder kite, the Evo D/LAB! first appeared on IKSURFMA…",
+      "url": "https://www.iksurfmag.com/kitesurfing-news/2026/12/your-ultimate-high-performance-all-rounder-kite-the-evo-d-lab/",
+      "date": "2026-12-09T09:00:00.000Z",
+      "image": "https://www.iksurfmag.com/wp-content/uploads/2026/12/maxresdefault-31.jpg",
+      "tags": [
+        "kite"
+      ]
+    },
+    {
+      "id": "f31d262f056a",
+      "source": "google_surf",
+      "source_name": "Google News: Surfing",
+      "title": "Surfing Victoria Releases 2027 State Title Calendar - Surfing Victoria",
+      "snippet": "Surfing Victoria Releases 2027 State Title Calendar Surfing Victoria",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOZjJMR0hmRFZuUERsUllmdWcwZDRia1VXSXRWWm1qUU9ELUIzd25uN2x6a01haURWeEhNWE1PclNETXVGSEwyQjVqZk93UTlQd2JZLUQ2bjAtcXJ3M1RPTmY1cTZwMERlVWRPM1ZUQjMzOHcwblgwR3o3R1JzaGQ2UA?oc=5",
+      "date": "2026-12-09T02:41:21.000Z",
+      "tags": [
+        "surf"
+      ]
+    },
+    {
+      "id": "7c748ef84ada",
+      "source": "windsurf_uk",
+      "source_name": "Windsurf Magazine",
+      "title": "TICKETS ON SALE NOW FOR THE 2027 RYA DINGHY AND WATERSPORTS SHOW!",
+      "snippet": "TICKETS ON SALE NOW FOR THE 2027 RYA DINGHY AND WATERSPORTS SHOW! TICKETS ON SALE NOW FOR THE 2027 RYA DINGHY AND WATERSPORTS SHOW! The countdown is on! The RY…",
+      "url": "https://www.windsurf.co.uk/tickets-on-sale-now-for-the-2027-rya-dinghy-and-watersports-show/",
+      "date": "2026-12-09T01:55:57.000Z",
+      "image": "https://www.windsurf.co.uk/wp-content/uploads/2025/11/494074913_1273808138080730_3276083044323021115_n-800x600.jpg",
+      "tags": [
+        "wind"
+      ]
+    },
+    {
+      "id": "b221012d4729",
+      "source": "google_surf",
+      "source_name": "Google News: Surfing",
+      "title": "HOMETOWN HEROES HARDY AND FRASER CROWNED AUSTRALIAN JUNIOR SURFING CHAMPIONS - Surfing WA",
+      "snippet": "HOMETOWN HEROES HARDY AND FRASER CROWNED AUSTRALIAN JUNIOR SURFING CHAMPIONS Surfing WA",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNa2hUMnBadWtoMVhpVTNsRktkSFFJWl9NcklpWlctS2tROTFOOGlSc1BONW9VM2g1cUpTdndpdGJoRWF2VnZ4aGRhM0lvc3BrT29icTRrRVM3TVFnZHBWZ2tuYjNyY3A2R0pxMGdDQWZGdnBoRzJrcWRpbmRaVHVEbjJBX0pleXlRX0ZiZmlJN3BQTWtWa1B5V0hUeDQtTWxPbVNRYw?oc=5",
+      "date": "2026-12-09T01:51:43.000Z",
+      "tags": [
+        "surf"
+      ]
+    },
+    {
+      "id": "d8e4932a759d",
+      "source": "google_surf",
+      "source_name": "Google News: Surfing",
+      "title": "Surf Champion Carissa Moore Is Finding New Purpose In Her Family - Forbes",
+      "snippet": "Surf Champion Carissa Moore Is Finding New Purpose In Her Family Forbes",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOSjA1TVd1NjJfZHd6bTVTcmRqcnhIUm9mYjdNUW5wVm03RUtuNTdGd2JZSm12cTY5ZElndld1ejdyZktoc0pVZjRlU2s2VWlzQXdWMU1VSTFTMldWa0VXNVp1ZEV4M1FwWjBNTXdWWmROdlVfYVVzeG40a1ljMkVZLVNQRUliX2pOVDBYX3ZsNzhtM3k3eTZjcEh2WGxnWWVFdkVxVW94UGloaFp3UGdNeXFKRFhLdw?oc=5",
+      "date": "2026-12-08T22:29:11.000Z",
+      "tags": [
+        "surf"
+      ]
+    },
+    {
+      "id": "8fdef3f828f8",
+      "source": "iksurfmag",
+      "source_name": "IKSURFMAG",
+      "title": "Wanna be like Francesca? X-Mas special 2026 I Duotone Kiteboarding",
+      "snippet": "This X-Mas, we’re giving away a luxury Red Sea kite safari for two! Waking up to sunrise espresso on the deck of a 60-metre mega-yacht, anchored in a turquoise…",
+      "url": "https://www.iksurfmag.com/kitesurfing-news/2026/12/wanna-be-like-francesca-x-mas-special-2026-i-duotone-kiteboarding/",
+      "date": "2026-12-08T21:00:00.000Z",
+      "image": "https://www.iksurfmag.com/wp-content/uploads/2026/12/maxresdefault-30.jpg",
+      "tags": [
+        "kite"
+      ]
+    },
     {
       "id": "d83a9ed75f8a",
       "source": "google_kite",
@@ -206,18 +281,6 @@
       ]
     },
     {
-      "id": "afe5f3e40e03",
-      "source": "google_surf",
-      "source_name": "Google News: Surfing",
-      "title": "Meet Audrey Pascual, the Paralympic champion who wants to do it all - Paralympic.org.",
-      "snippet": "Meet Audrey Pascual, the Paralympic champion who wants to do it all Paralympic.org.",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNb3B6MXpxTDJRN051WWZWNjdjQjNhcl8tYVo3cDhSeDlydFk4allxTDlFZVFTVEF1LWRVMnl3ZVFlSjE4dzREMHQ5SjA0T2JYaVlVVU9VckxKM0dhWmNiT3VCMWIwZnRvZDlvcnlPVVdWYjNSVHVncVlseXJpanN2UEdkWXpPaHZ4QnhBRmRBbXZHY3M?oc=5",
-      "date": "2026-12-07T09:15:26.000Z",
-      "tags": [
-        "surf"
-      ]
-    },
-    {
       "id": "ef039f76c2cd",
       "source": "iksurfmag",
       "source_name": "IKSURFMAG",
@@ -237,18 +300,6 @@
       "snippet": "Watch: Kitesurfer rescued after being swept two kilometers off Haifa coast Israel National News",
       "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9UUENiYm9POGZReDQ4WlRRc0wtLTRCZWVNRjJRVmFVMHAzbVlRbnByd0FNa3llVndpODY0b21IVzI0M04zbnRVOFZDQ0VQSXZiRlpnMUJIczJGUQ?oc=5",
       "date": "2026-12-07T08:50:00.000Z",
-      "tags": [
-        "kite"
-      ]
-    },
-    {
-      "id": "edba6204d539",
-      "source": "google_kite",
-      "source_name": "Google News: Kitesurfing",
-      "title": "Israeli police rescue kitesurfer swept more than a mile off Haifa coast - JNS",
-      "snippet": "Israeli police rescue kitesurfer swept more than a mile off Haifa coast JNS",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPVW9vLUd2cS1vTjhYM1pWNGh4b2ZMc3lRbEJwVWQ1ZzliMi1Ma1lyYjFHMzRiNC01TlY1REhPYl9VNjBPaTZqV1VCaWJpRzlOVzJoc2ZpQ2pudHRoclZCSVo0VjFnTnBnZDhzSXJQdEpwclVFVjR6c3kxdndvM016eWpObzJ1dzRmV09xTml5aGNPOUpHbUxYMGUwM1NaMUpzMnp1VjdwT2lZTGRq?oc=5",
-      "date": "2026-12-07T08:41:34.000Z",
       "tags": [
         "kite"
       ]
@@ -291,32 +342,6 @@
       ]
     },
     {
-      "id": "bdc948b18d3f",
-      "source": "iksurfmag",
-      "source_name": "IKSURFMAG",
-      "title": "ION GEAR GUIDES: Front Zip vs Back Zip?",
-      "snippet": "Front Zip vs Back Zip Wetsuit: Which Is Better? Front zip or back zip wetsuit? It’s not about good or bad, it’s about what you need. ION explains the differenc…",
-      "url": "https://www.iksurfmag.com/kitesurfing-news/2026/12/ion-gear-guides-front-zip-vs-back-zip/",
-      "date": "2026-12-06T15:00:00.000Z",
-      "image": "https://www.iksurfmag.com/wp-content/uploads/2026/12/maxresdefault-23.jpg",
-      "tags": [
-        "kite"
-      ]
-    },
-    {
-      "id": "ee6678e59b89",
-      "source": "iksurfmag",
-      "source_name": "IKSURFMAG",
-      "title": "Sunset lights",
-      "snippet": "Casual sunset lights, this isn’t a dream! The post Sunset lights first appeared on IKSURFMAG.",
-      "url": "https://www.iksurfmag.com/kitesurfing-news/2026/12/sunset-lights/",
-      "date": "2026-12-06T12:00:00.000Z",
-      "image": "https://www.iksurfmag.com/wp-content/uploads/2026/12/maxresdefault-22.jpg",
-      "tags": [
-        "kite"
-      ]
-    },
-    {
       "id": "9be8077b9fae",
       "source": "windsurf_uk",
       "source_name": "Windsurf Magazine",
@@ -351,30 +376,6 @@
       "date": "2026-12-05T23:41:19.000Z",
       "tags": [
         "surf"
-      ]
-    },
-    {
-      "id": "e0d8e00dacc7",
-      "source": "google_kite",
-      "source_name": "Google News: Kitesurfing",
-      "title": "Day 1 Delivers for Red Bull King of the Air - Red Bull",
-      "snippet": "Day 1 Delivers for Red Bull King of the Air Red Bull",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5SaGRobVNocXc5WGk5dENNb3dILXZYS3NzLXNnU21RQ2xmUXdDbzU0VHQzRVpXc0FxQzR5LWd0VnpHNjFHcDhKcFNpQkRtOGtzVXJLT05aVkFQc2NrR1NLbWZoSlhHeVdPazN2QlhGSmxrZw?oc=5",
-      "date": "2026-12-05T19:41:20.000Z",
-      "tags": [
-        "kite"
-      ]
-    },
-    {
-      "id": "d86d3b71e4ac",
-      "source": "google_kite",
-      "source_name": "Google News: Kitesurfing",
-      "title": "Oman-based kitesurfers celebrate success at world’s longest rally - Oman Observer",
-      "snippet": "Oman-based kitesurfers celebrate success at world’s longest rally Oman Observer",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOUEJsNUtabjhkSVdlcHFSVTdaalNXNVRSNkNqZ1V5QTk2dlZkUmxoOGt4WFNIYmlFLTVoX21wcGpyVXc4aTg1eE1BclJhN3BjcW16UDZGTFRIR0FpT193aW1wRlJRWXJqbDEyaExVVEVHNG41eWNaVjNnZW96eUVOVU4yaC1fVFpkQVhiSUY2RUtrMEtCZGplY194a3Z2bVNXR0hjWG1fd2hjM21OTVJxMklCRV9UWGQyYVBKZHBLbmhKNzdmanlN0gFaQVVfeXFMUDVJSHhSVVBrdTg5WGxOU0FXWl9xcDBWVU5XejdLWVdfVFVPOEdURDUwZGQ2dW5ub1IyenJBUHpmc3pxaE8xbGxWZ19MUW5pUzJxNmdLN0YyUXlB?oc=5",
-      "date": "2026-12-05T17:27:56.000Z",
-      "tags": [
-        "kite"
       ]
     }
   ]
