@@ -1,13 +1,87 @@
 {
-  "generated_at": "2026-12-09T11:17:27.134Z",
+  "generated_at": "2026-12-10T02:58:31.402Z",
   "source_status": {
     "iksurfmag": "ok",
-    "windsurf_uk": "ok",
-    "google_wing": "ok",
+    "windsurf_uk": "failed",
+    "google_wing": "failed",
     "google_kite": "ok",
     "google_surf": "ok"
   },
   "items": [
+    {
+      "id": "5f6490b0658b",
+      "source": "google_surf",
+      "source_name": "Google News: Surfing",
+      "title": "Locals fall short in wild waves at Longboard Classic - Times News Group",
+      "snippet": "Locals fall short in wild waves at Longboard Classic Times News Group",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQMUxVcUtDeko3a0pNZ2I4Y1BQSkR5el9DSXdNSU4wM1BoM2JrYWVrMFJVd09iWjRzeldUeWx4V0Eybjdud1A4QlZMdHNzeUU0clJXN2xucGt5QTRvb19HVWdxZjBNbEMzbFh3NnM0a3dtYlZHVEZzNlpZSWhFemRGWG1jWmRneV8xV09RajR4clp3OFNVU1V5ZHBKR2x4ZS1RYjA1SW9OMA?oc=5",
+      "date": "2026-12-10T02:03:17.000Z",
+      "tags": [
+        "surf"
+      ]
+    },
+    {
+      "id": "bd26d75f4c47",
+      "source": "google_surf",
+      "source_name": "Google News: Surfing",
+      "title": "Hawaii's biggest waves in years force 120 rescues, delay Pipe Masters - upi",
+      "snippet": "Hawaii's biggest waves in years force 120 rescues, delay Pipe Masters upi",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNQ2hJRHcxc2NBd0VCMG9xNU50ZVhoSFZRZ3dJUmNfeVUxWWJ0N1ZDaEdwY2pJOXpBSjV1VS1XLTZhWU1nbkJtWF9Lb29feWxnSWZ5YXFZY01jS2k2M3ZDU1cwbVdIWUxiRVBpM0V4RlFyT0xWRzFlcjBPTTJrRk1adFgzc0vSAYoBQVVfeXFMTkN1NUROUnFxQ0NtYTBORzJjSTlkWFRmSExCQktiNnpBLU16STlQb2hZZFU2ZEpYZ0hpN0RxUUVZNHFBTzJOQjBLQ3k0MGJLTmxZdDkwck5aNzJxRTk5N0FhM1NvTi1wZzlSWENKYi12RHBzU282Vm1ja2V6TnRINzQ3WkRHQUFXQXV3?oc=5",
+      "date": "2026-12-09T20:55:53.000Z",
+      "tags": [
+        "surf"
+      ]
+    },
+    {
+      "id": "9abfa6a229ea",
+      "source": "iksurfmag",
+      "source_name": "IKSURFMAG",
+      "title": "A little too comfortable up there! #bigair #mykonos #gka #kiteboarding #gkakiteworldtour",
+      "snippet": "Be right back, just watching Jamie Overbeek on loop. The post A little too comfortable up there! #bigair #mykonos #gka #kiteboarding #gkakiteworldtour first ap…",
+      "url": "https://www.iksurfmag.com/kitesurfing-news/2026/12/a-little-too-comfortable-up-there-bigair-mykonos-gka-kiteboarding-gkakiteworldtour/",
+      "date": "2026-12-09T18:00:00.000Z",
+      "image": "https://www.iksurfmag.com/wp-content/uploads/2026/12/maxresdefault-32.jpg",
+      "tags": [
+        "kite"
+      ]
+    },
+    {
+      "id": "07d73fdd978c",
+      "source": "iksurfmag",
+      "source_name": "IKSURFMAG",
+      "title": "Add a little Lieuwe to your Christmas tree",
+      "snippet": "It’s almost time to slow down and enjoy the holidays with your loved ones. Before we do, we want to thank you for being part of another great year with Lieuwe.…",
+      "url": "https://www.iksurfmag.com/kitesurfing-news/2026/12/add-a-little-lieuwe-to-your-christmas-tree/",
+      "date": "2026-12-09T15:00:00.000Z",
+      "image": "https://www.iksurfmag.com/wp-content/uploads/2026/12/01-lieuwe-christmas.jpg",
+      "tags": [
+        "kite"
+      ]
+    },
+    {
+      "id": "2811e5a66523",
+      "source": "google_surf",
+      "source_name": "Google News: Surfing",
+      "title": "Byron Bay to open 2027 adaptive surfing world tour ahead of Brisbane 2032 - Australasian Leisure Management Magazine",
+      "snippet": "Byron Bay to open 2027 adaptive surfing world tour ahead of Brisbane 2032 Australasian Leisure Management Magazine",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPaE1Pc09ZYXgzSHAzSy1hbkp0cUQwRmZ1M3NiQzloM1Fia2ozSXVpQWJnTngyZllSM2p4M1N4ZzJQR0VIa3pMa2dDUFpkR1dYcDYxMXdnR0JxUGZqYkFQZWIzaDFSM2EwQjJkZHZXczRNcUdydlpjRXlYMkcwUUZlNklaNWVrdVozQzhPMWRJQzVVcnJQRGJtczd0d3NIeUg0WVBnelJmLXpQdHhx?oc=5",
+      "date": "2026-12-09T14:04:42.000Z",
+      "tags": [
+        "surf"
+      ]
+    },
+    {
+      "id": "1db210496add",
+      "source": "google_kite",
+      "source_name": "Google News: Kitesurfing",
+      "title": "A Sudden Gust Sends This Kitesurfer Sliding Across the Beach Before She Can Take Off - Yahoo",
+      "snippet": "A Sudden Gust Sends This Kitesurfer Sliding Across the Beach Before She Can Take Off Yahoo",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPSFpRVzBiNk1DeVNQb2ZBakJuWlhTcFJKOTcwdUV4Si1Ea0F3bkw3dy1McFN3WVVQOVQzcG10VEgtOHpoREdCS0dIOGdpbnNIcnE0cUM2RF9MLWRZYU9LTWxhVFZabXZjMW53ejlhQXZTRU1iSXV5MU5VdlRYZFZ4WWR1amlGTzd3dERwTndNbWRnXy1j?oc=5",
+      "date": "2026-12-09T13:00:41.000Z",
+      "tags": [
+        "kite"
+      ]
+    },
     {
       "id": "c7969316a31f",
       "source": "iksurfmag",
@@ -34,19 +108,6 @@
       ]
     },
     {
-      "id": "7c748ef84ada",
-      "source": "windsurf_uk",
-      "source_name": "Windsurf Magazine",
-      "title": "TICKETS ON SALE NOW FOR THE 2027 RYA DINGHY AND WATERSPORTS SHOW!",
-      "snippet": "TICKETS ON SALE NOW FOR THE 2027 RYA DINGHY AND WATERSPORTS SHOW! TICKETS ON SALE NOW FOR THE 2027 RYA DINGHY AND WATERSPORTS SHOW! The countdown is on! The RY…",
-      "url": "https://www.windsurf.co.uk/tickets-on-sale-now-for-the-2027-rya-dinghy-and-watersports-show/",
-      "date": "2026-12-09T01:55:57.000Z",
-      "image": "https://www.windsurf.co.uk/wp-content/uploads/2025/11/494074913_1273808138080730_3276083044323021115_n-800x600.jpg",
-      "tags": [
-        "wind"
-      ]
-    },
-    {
       "id": "b221012d4729",
       "source": "google_surf",
       "source_name": "Google News: Surfing",
@@ -59,12 +120,12 @@
       ]
     },
     {
-      "id": "d8e4932a759d",
+      "id": "86295f392254",
       "source": "google_surf",
       "source_name": "Google News: Surfing",
-      "title": "Surf Champion Carissa Moore Is Finding New Purpose In Her Family - Forbes",
-      "snippet": "Surf Champion Carissa Moore Is Finding New Purpose In Her Family Forbes",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOSjA1TVd1NjJfZHd6bTVTcmRqcnhIUm9mYjdNUW5wVm03RUtuNTdGd2JZSm12cTY5ZElndld1ejdyZktoc0pVZjRlU2s2VWlzQXdWMU1VSTFTMldWa0VXNVp1ZEV4M1FwWjBNTXdWWmROdlVfYVVzeG40a1ljMkVZLVNQRUliX2pOVDBYX3ZsNzhtM3k3eTZjcEh2WGxnWWVFdkVxVW94UGloaFp3UGdNeXFKRFhLdw?oc=5",
+      "title": "Surf Champion Carissa Moore Is Finding New Purpose In Her Family - Yahoo Sports",
+      "snippet": "Surf Champion Carissa Moore Is Finding New Purpose In Her Family Yahoo Sports",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQV28tdWhMZEQ4cWx2WE80R01fZ2N1ZWgzcG9qTTZZUm9veHFTeXcxSTFSZjFOS0hDSm56WTlSbDZZWFdCX195ZFJwdFJXc1Q3SFVpSFlSSTlKclViNFBOMEY1S2gwdS1wSkllTE1SN1NEc25BZXpqQ1JqN1B3R1BhR0VlUGJlRzJzaXR3MWZzZWlmZ1NLbkhvQw?oc=5",
       "date": "2026-12-08T22:29:11.000Z",
       "tags": [
         "surf"
@@ -108,12 +169,12 @@
       ]
     },
     {
-      "id": "e9627f212f4b",
+      "id": "e98ce8aa7095",
       "source": "google_kite",
       "source_name": "Google News: Kitesurfing",
       "title": "Retired tennis star Eugenie Bouchard takes on kiteboarding during Caribbean getaway - Chosunbiz",
       "snippet": "Retired tennis star Eugenie Bouchard takes on kiteboarding during Caribbean getaway Chosunbiz",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9ubC1ETWdPajdhR1VRTzU3NVBodG9vSW0zZ2FtcnlHeTJhWmI1Sk5TSmN2Q3ItWUJ1VFlXclRqUmIwcmFWbTFNeVN1SDRZNHBuUTM2dEw5ak02QjVYQWpGaEEyVzdDUnBzS3JZeXNLdnFFSDZoWGJTM1dFMjMxOHfSAZMBQVVfeXFMTUdVak9aTHFtY09jdzAwZl9XQlk4SEhOX2dQdEtEZFVvVHdvN0xraDR6VXNDQzZNMHF6elVOWXEyQ1pwOVZhM01Dc3I5a3owbk5GMEVVR0hZbnRhQjJ2Tmh1UmluMnBXZlc0NFpfVXFqejJnMGJaTlRnMXdCYWFvYWVlMzcwRGtSa2JuS3owYld1YmVZ?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNR1VqT1pMcW1jT2N3MDBmX1dCWThISE5fZ1B0S0RkVW9Ud283TGtoNHpVc0NDNk0wcXp6VU5ZcTJDWnA5VmEzTUNzcjlrejBuTkYwRVVHSFludGFCMnZOaHVSaW4ycFdmVzQ0Wl9VcWp6MmcwYlpOVGcxd0JhYW9hZWUzNzBEa1JrYm5LejBiV3ViZVnSAZMBQVVfeXFMTUdVak9aTHFtY09jdzAwZl9XQlk4SEhOX2dQdEtEZFVvVHdvN0xraDR6VXNDQzZNMHF6elVOWXEyQ1pwOVZhM01Dc3I5a3owbk5GMEVVR0hZbnRhQjJ2Tmh1UmluMnBXZlc0NFpfVXFqejJnMGJaTlRnMXdCYWFvYWVlMzcwRGtSa2JuS3owYld1YmVZ?oc=5",
       "date": "2026-12-08T16:40:00.000Z",
       "tags": [
         "kite"
@@ -281,15 +342,15 @@
       ]
     },
     {
-      "id": "ef039f76c2cd",
-      "source": "iksurfmag",
-      "source_name": "IKSURFMAG",
-      "title": "Red Bull KOTA 2026 Champions",
-      "snippet": "Loading… The 2026 Champions have been crowned 👑 The post Red Bull KOTA 2026 Champions first appeared on IKSURFMAG.",
-      "url": "https://www.iksurfmag.com/kitesurfing-news/2026/12/254431/",
-      "date": "2026-12-07T09:00:52.000Z",
+      "id": "afe5f3e40e03",
+      "source": "google_surf",
+      "source_name": "Google News: Surfing",
+      "title": "Meet Audrey Pascual, the Paralympic champion who wants to do it all - Paralympic.org.",
+      "snippet": "Meet Audrey Pascual, the Paralympic champion who wants to do it all Paralympic.org.",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNb3B6MXpxTDJRN051WWZWNjdjQjNhcl8tYVo3cDhSeDlydFk4allxTDlFZVFTVEF1LWRVMnl3ZVFlSjE4dzREMHQ5SjA0T2JYaVlVVU9VckxKM0dhWmNiT3VCMWIwZnRvZDlvcnlPVVdWYjNSVHVncVlseXJpanN2UEdkWXpPaHZ4QnhBRmRBbXZHY3M?oc=5",
+      "date": "2026-12-07T09:15:26.000Z",
       "tags": [
-        "kite"
+        "surf"
       ]
     },
     {
@@ -305,18 +366,6 @@
       ]
     },
     {
-      "id": "5bbcb8589374",
-      "source": "google_surf",
-      "source_name": "Google News: Surfing",
-      "title": "Victorians Turn Attention to MR Shield & State Tag Team at National Titles - Surfing Victoria",
-      "snippet": "Victorians Turn Attention to MR Shield & State Tag Team at National Titles Surfing Victoria",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPMlhHX2JDSEtwRXFjNnJSVkhfUUNHZmNJVlE4ekxEQmw5dE1KNjBjMnFDdEZYbTlqS1EyTmZZazRtTk41UXBiS2VId01CY1lSZ1A3ekdMT1hCMHZkcVJiTkI2YTZBV0tSWk9YeENvOWlxOWRtREhnb3d2ZWVybDgyZXM1WU1FNjJ1aDN1dUpSNUIyNDg4bTNNejBIZko?oc=5",
-      "date": "2026-12-06T23:11:40.000Z",
-      "tags": [
-        "surf"
-      ]
-    },
-    {
       "id": "ea34a9db2780",
       "source": "google_kite",
       "source_name": "Google News: Kitesurfing",
@@ -326,56 +375,6 @@
       "date": "2026-12-06T18:56:07.000Z",
       "tags": [
         "kite"
-      ]
-    },
-    {
-      "id": "752cc8e2e39e",
-      "source": "iksurfmag",
-      "source_name": "IKSURFMAG",
-      "title": "Sand Surfing!?! ‍",
-      "snippet": "Hold tight! The post Sand Surfing!?! ‍ first appeared on IKSURFMAG.",
-      "url": "https://www.iksurfmag.com/kitesurfing-news/2026/12/sand-surfing/",
-      "date": "2026-12-06T18:00:00.000Z",
-      "image": "https://www.iksurfmag.com/wp-content/uploads/2026/12/maxresdefault-24.jpg",
-      "tags": [
-        "kite"
-      ]
-    },
-    {
-      "id": "9be8077b9fae",
-      "source": "windsurf_uk",
-      "source_name": "Windsurf Magazine",
-      "title": "CORNISH CARNAGE… PART 2",
-      "snippet": "CORNISH CARNAGE… PART 2 CORNISH CARNAGE… PART 2 After Monday’s full-on battering at Gwithian, Tuesday promised a slightly more civilised affair. A change of sp…",
-      "url": "https://www.windsurf.co.uk/cornish-carnage-part-2/",
-      "date": "2026-12-06T07:00:36.000Z",
-      "image": "https://www.windsurf.co.uk/wp-content/uploads/2026/12/DJI_20261201120902_0637_D-800x600.jpg",
-      "tags": [
-        "wind"
-      ]
-    },
-    {
-      "id": "80d734f0dd92",
-      "source": "google_surf",
-      "source_name": "Google News: Surfing",
-      "title": "Human Remains Found After Shark Attack on Surfer in Australia - Tempo.co English",
-      "snippet": "Human Remains Found After Shark Attack on Surfer in Australia Tempo.co English",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNVFQ2SDhra2FBbE1ZMS1VTzFkY0tnWFIzbGNGNmFBblVPaHBqUEVzaFVybFBseTRVelRka0RTLVhiOFNGTFZYNWJ2SVU2eGJISGo0UXJkbmJsRVY2RDZWVHpTdVNYNXE1bS10M0l0Y0dfVXVnMDNYeEduWG9mSjQxQl9KbUJBZVpoc1BYSEU0Wm9IdTB0eHhXQ3h3?oc=5",
-      "date": "2026-12-06T04:38:09.000Z",
-      "tags": [
-        "surf"
-      ]
-    },
-    {
-      "id": "2538e30f4a79",
-      "source": "google_surf",
-      "source_name": "Google News: Surfing",
-      "title": "Solid Surf Greets Competitors on Day 2 of Competition at the Bioglan Bells Beach Longboard Classic Presented by Bonsoy - Surfing Victoria",
-      "snippet": "Solid Surf Greets Competitors on Day 2 of Competition at the Bioglan Bells Beach Longboard Classic Presented by Bonsoy Surfing Victoria",
-      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPSVNlTmlHWktEYVkwYlhPSlVYeHZnNjhPUllRMUpqY0pNMGQxLUhEcUpYSDNlN3dfVlNpa0xIWGVodWtLZWNjLVM4Rm9JbjIyOWFNLTJrbFNDNk15dlZIdFVldzdXdXd3U1FtcGlxNklLNzBqS2hPd1JsYW5jN2hVbkJhZnFOc3otQ0ZLbTVVb21BY3pUSV91ZGdmbENnT1RBV1NhSjNNeTFnRXY0UGhzLS1oTWoyaUNGYWtjNVVLTnY4T3hLcnZkRVd3WWwtdHVOa2FpSU1ub2Jwdw?oc=5",
-      "date": "2026-12-05T23:41:19.000Z",
-      "tags": [
-        "surf"
       ]
     }
   ]
