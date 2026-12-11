@@ -1,13 +1,100 @@
 {
-  "generated_at": "2026-12-10T22:37:52.962Z",
+  "generated_at": "2026-12-11T15:01:47.613Z",
   "source_status": {
     "iksurfmag": "ok",
     "windsurf_uk": "ok",
     "google_wing": "ok",
-    "google_kite": "ok",
+    "google_kite": "failed",
     "google_surf": "ok"
   },
   "items": [
+    {
+      "id": "9a0f25374ac9",
+      "source": "iksurfmag",
+      "source_name": "IKSURFMAG",
+      "title": "Kite Girl Super Yacht Jump!",
+      "snippet": "From yacht to YEAH! The post Kite Girl Super Yacht Jump! first appeared on IKSURFMAG.",
+      "url": "https://www.iksurfmag.com/kitesurfing-news/2026/12/kite-girl-super-yacht-jump/",
+      "date": "2026-12-11T09:00:00.000Z",
+      "image": "https://www.iksurfmag.com/wp-content/uploads/2026/12/maxresdefault-38.jpg",
+      "tags": [
+        "kite"
+      ]
+    },
+    {
+      "id": "c88d64f510c4",
+      "source": "iksurfmag",
+      "source_name": "IKSURFMAG",
+      "title": "ION Products Celebrates Mikaili Sol’s King of the Air Crown",
+      "snippet": "It’s official! Mikaili Sol has claimed the podium at this year’s Red Bull King of the Air! Starting in the Challengers Round, Mika fought her way through the c…",
+      "url": "https://www.iksurfmag.com/kitesurfing-news/2026/12/ion-products-celebrates-mikaili-sols-king-of-the-air-crown/",
+      "date": "2026-12-11T03:00:00.000Z",
+      "image": "https://www.iksurfmag.com/wp-content/uploads/2026/12/02-ion-mikaili.jpg",
+      "tags": [
+        "kite"
+      ]
+    },
+    {
+      "id": "51e6bf57629d",
+      "source": "google_surf",
+      "source_name": "Google News: Surfing",
+      "title": "TLW2026: 25th Infantry Division Soldiers Compete in Division Surf Competition [Image 13 of 13] - DVIDS",
+      "snippet": "TLW2026: 25th Infantry Division Soldiers Compete in Division Surf Competition [Image 13 of 13] DVIDS",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNVFlPN2Z0V3pVUkVNejJjYm9ycjNtdEFaWTRIdlZ1aENESmNGU3FBZjg5V0F0SE9ZdW5yc1ZKQVpkaHBYREtrc2NWMDZza3ZvQUZJTGlnbzlKd05YUWhTZzZyS2R1TE5Va1Z6YjljWm13LThEbE1GdFI1VTF1WjlmN0tVTkktOEdaZnZscm1abG01YUgxUW9zLVlha2NWSXZ0eGlZV1dRQXpQV2dQZHhLVEVYTQ?oc=5",
+      "date": "2026-12-11T02:41:00.000Z",
+      "tags": [
+        "surf"
+      ]
+    },
+    {
+      "id": "ae6d7632f915",
+      "source": "google_surf",
+      "source_name": "Google News: Surfing",
+      "title": "The Women Who Changed Teahupo’o - Adventure Magazine",
+      "snippet": "The Women Who Changed Teahupo’o Adventure Magazine",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9OLWxYNTZQak9oZ0hTSVF2OU16Zk53MEtUblJMTzk2SmY3Zk5QYkdvSHZuNnAxYVNRWkh4RFQzNTZ1VTFSZDM4NjdNODZaOWtZQU1FSzV4eEg0dU5QYlBCMERieC1zaDZxYzZLaGFodjU?oc=5",
+      "date": "2026-12-11T02:20:59.000Z",
+      "tags": [
+        "surf"
+      ]
+    },
+    {
+      "id": "ae1b8227aff8",
+      "source": "iksurfmag",
+      "source_name": "IKSURFMAG",
+      "title": "Mystic Celebrates Four Podium Finishes at King of the Air 2026",
+      "snippet": "Red Bull King of the Air 2026 Cape Town, you made us wait. Sixteen days of checking the sky. Then the wind showed up, right at the last moment. Thirty-plus kno…",
+      "url": "https://www.iksurfmag.com/kitesurfing-news/2026/12/mystic-celebrates-four-podium-finishes-at-king-of-the-air-2026/",
+      "date": "2026-12-11T00:00:00.000Z",
+      "image": "https://www.iksurfmag.com/wp-content/uploads/2026/12/03-mystic-kota.jpg",
+      "tags": [
+        "kite"
+      ]
+    },
+    {
+      "id": "de8ae7fa1034",
+      "source": "google_surf",
+      "source_name": "Google News: Surfing",
+      "title": "Canadian phenom Erin Brooks chasing 4th surfing tour win - CBC",
+      "snippet": "Canadian phenom Erin Brooks chasing 4th surfing tour win CBC",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQOU9NZ09CUFVaWklYakZxemxFYUN0QUI1U2haQ3pvNEQ1SUVsaEZoa2EwVEJZdWNoTm4wOERXS09pd2ZNbF9vWnd6c29pOVFlLTBPVnpHSksyT00waTdGZUl6NXpZajhtdlhCc2xVTURLR1hkOEJYcjNhMnRrT3NnMDZsaFYtMDJRYW1sVlZTb29xS0pJd0tiLS0zNndDY3lH?oc=5",
+      "date": "2026-12-10T23:56:13.000Z",
+      "tags": [
+        "surf"
+      ]
+    },
+    {
+      "id": "0c4e8ac04922",
+      "source": "google_surf",
+      "source_name": "Google News: Surfing",
+      "title": "Suspended surfer Al Cleland Jr. just won a surf contest in Mexico - USA Today",
+      "snippet": "Suspended surfer Al Cleland Jr. just won a surf contest in Mexico USA Today",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNWUJvLVpLd0ZITDJaZjVTNWVpNjI4M0ZHdGx1bjJNY1BqWEstbDMyVXBqSkhQQ1luTTQ5N21JNlVteFVIbXpVMERtV1hNanRFaVZMUG9xS2JQTG9pNG5JYmhTbkM0NXhhOUJNWkJ3UTUyUVEzdGpVOVJ2SGlidlZMSlRKWXluNzJhRGJhUTViaUh4TVczc1k5TFNFaEJseV9UUlQzYW5R?oc=5",
+      "date": "2026-12-10T23:31:00.000Z",
+      "tags": [
+        "surf"
+      ]
+    },
     {
       "id": "baadcf408ac0",
       "source": "google_surf",
@@ -31,30 +118,6 @@
       "image": "https://www.iksurfmag.com/wp-content/uploads/2026/12/maxresdefault-35.jpg",
       "tags": [
         "kite"
-      ]
-    },
-    {
-      "id": "e841ddab1eca",
-      "source": "google_surf",
-      "source_name": "Google News: Surfing",
-      "title": "Florence Returns to Pipeline and Challenges Australian Surfers - www.suaralandak.co.id",
-      "snippet": "Florence Returns to Pipeline and Challenges Australian Surfers www.suaralandak.co.id",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBiZWZUa0JqRXhONTN3QXVnQTRfNFM4cHhpWmd4SG9HcG1EVjR3WHVzZFpTM05kQnBfQmhreXVuTGJ5bkFvTWhEODhQSjdCX0xGNW5JRFBUR2pnUTVFWjJreExnSHU2dk5leVVEazNpZDhiS00?oc=5",
-      "date": "2026-12-10T19:32:00.000Z",
-      "tags": [
-        "surf"
-      ]
-    },
-    {
-      "id": "de8ae7fa1034",
-      "source": "google_surf",
-      "source_name": "Google News: Surfing",
-      "title": "Canadian phenom Erin Brooks chasing 4th surfing tour win - CBC",
-      "snippet": "Canadian phenom Erin Brooks chasing 4th surfing tour win CBC",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQOU9NZ09CUFVaWklYakZxemxFYUN0QUI1U2haQ3pvNEQ1SUVsaEZoa2EwVEJZdWNoTm4wOERXS09pd2ZNbF9vWnd6c29pOVFlLTBPVnpHSksyT00waTdGZUl6NXpZajhtdlhCc2xVTURLR1hkOEJYcjNhMnRrT3NnMDZsaFYtMDJRYW1sVlZTb29xS0pJd0tiLS0zNndDY3lH?oc=5",
-      "date": "2026-12-10T18:35:21.000Z",
-      "tags": [
-        "surf"
       ]
     },
     {
@@ -133,18 +196,6 @@
       ]
     },
     {
-      "id": "411b6ac906bc",
-      "source": "google_surf",
-      "source_name": "Google News: Surfing",
-      "title": "Seven USVI surfers to compete in Josiah’s Bay Surf Classic - The Virgin Islands Daily News",
-      "snippet": "Seven USVI surfers to compete in Josiah’s Bay Surf Classic The Virgin Islands Daily News",
-      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNZjluVHJmVzlPQTJuTHB5SThJTFJGMmZ1cVZuYVJwSkViZVBwekVMRWg2U25oelZXLU1ncUJ4dERXbnd3MlFfOExQRmozRXpyTm5ESE1RLVZrRkxCeGtQcmMwRnpvb2VERXBYZzhvMU1nS1VBd1Itd0tMTUVvTkZxQjJnLUJfNy1Lejc3YVZCM2FNOXkycmpJSFlJaUowZ1FMVDZPMExfYzFMTzJfcDl2akItM3p3ZE14ZlJYQjRSVzRPdU1TMVp1T2NOMm9RUlAyNXFBZXJsQjdhOF96OTlvcmUyMXdfTkhKZWc?oc=5",
-      "date": "2026-12-10T07:00:00.000Z",
-      "tags": [
-        "surf"
-      ]
-    },
-    {
       "id": "acc9492515dd",
       "source": "google_surf",
       "source_name": "Google News: Surfing",
@@ -164,18 +215,6 @@
       "snippet": "Pipeline Unleashed: John John Florence Returns as the World Title Showdown Begins Adventure Magazine",
       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNeF9KdDFXOEV1OVpVOExmNmJVZFYwRnJ2SHNpY1BWUERIZzNxa05oQVVlMC0ybVFSQVBFazllQVhtWGxudnZ1VjVvNG9iZVc5bmpLU25uSjZXMHZvbGpYT1ZGd0gta0wzZENONkZaQmpieS1teWdIdVljRnBZSVpqX1ZzSnNZOTJIaFg5ZUdQd1F2VklZSmpSNVk4RGNHb293T1dBcUh4elNLc0lrbmlWMngtZw?oc=5",
       "date": "2026-12-10T03:34:56.000Z",
-      "tags": [
-        "surf"
-      ]
-    },
-    {
-      "id": "3baf57986171",
-      "source": "google_surf",
-      "source_name": "Google News: Surfing",
-      "title": "Highlights: Lexus Pipe Masters 2026 - Day 1 - World Surf League",
-      "snippet": "Highlights: Lexus Pipe Masters 2026 - Day 1 World Surf League",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOQ3JsUThTdnNuY2NXSmdkUWN2b2V4ZUtpUzVKd0NTeE1hZml1ZGVSbHJ3RVZJaE00YTdlLXBOQnNJaWtBU1dpUU5Ta04ycVlJUmhBMzlJMDZtU05fZEFSR09wLU9jaDBGVnBGOXh5MjVIeFk5Y0lBeHg0MmRIajNSNTRzVHNBdVFoMlZLZGJn?oc=5",
-      "date": "2026-12-10T02:51:00.000Z",
       "tags": [
         "surf"
       ]
@@ -232,18 +271,6 @@
       ]
     },
     {
-      "id": "1db210496add",
-      "source": "google_kite",
-      "source_name": "Google News: Kitesurfing",
-      "title": "A Sudden Gust Sends This Kitesurfer Sliding Across the Beach Before She Can Take Off - Yahoo",
-      "snippet": "A Sudden Gust Sends This Kitesurfer Sliding Across the Beach Before She Can Take Off Yahoo",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPSFpRVzBiNk1DeVNQb2ZBakJuWlhTcFJKOTcwdUV4Si1Ea0F3bkw3dy1McFN3WVVQOVQzcG10VEgtOHpoREdCS0dIOGdpbnNIcnE0cUM2RF9MLWRZYU9LTWxhVFZabXZjMW53ejlhQXZTRU1iSXV5MU5VdlRYZFZ4WWR1amlGTzd3dERwTndNbWRnXy1j?oc=5",
-      "date": "2026-12-09T13:00:41.000Z",
-      "tags": [
-        "kite"
-      ]
-    },
-    {
       "id": "c7969316a31f",
       "source": "iksurfmag",
       "source_name": "IKSURFMAG",
@@ -282,102 +309,77 @@
       ]
     },
     {
-      "id": "8fdef3f828f8",
-      "source": "iksurfmag",
-      "source_name": "IKSURFMAG",
-      "title": "Wanna be like Francesca? X-Mas special 2026 I Duotone Kiteboarding",
-      "snippet": "This X-Mas, we’re giving away a luxury Red Sea kite safari for two! Waking up to sunrise espresso on the deck of a 60-metre mega-yacht, anchored in a turquoise…",
-      "url": "https://www.iksurfmag.com/kitesurfing-news/2026/12/wanna-be-like-francesca-x-mas-special-2026-i-duotone-kiteboarding/",
-      "date": "2026-12-08T21:00:00.000Z",
-      "image": "https://www.iksurfmag.com/wp-content/uploads/2026/12/maxresdefault-30.jpg",
+      "id": "d8e4932a759d",
+      "source": "google_surf",
+      "source_name": "Google News: Surfing",
+      "title": "Surf Champion Carissa Moore Is Finding New Purpose In Her Family - Forbes",
+      "snippet": "Surf Champion Carissa Moore Is Finding New Purpose In Her Family Forbes",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOSjA1TVd1NjJfZHd6bTVTcmRqcnhIUm9mYjdNUW5wVm03RUtuNTdGd2JZSm12cTY5ZElndld1ejdyZktoc0pVZjRlU2s2VWlzQXdWMU1VSTFTMldWa0VXNVp1ZEV4M1FwWjBNTXdWWmROdlVfYVVzeG40a1ljMkVZLVNQRUliX2pOVDBYX3ZsNzhtM3k3eTZjcEh2WGxnWWVFdkVxVW94UGloaFp3UGdNeXFKRFhLdw?oc=5",
+      "date": "2026-12-08T22:29:11.000Z",
       "tags": [
-        "kite"
+        "surf"
       ]
     },
     {
-      "id": "d83a9ed75f8a",
-      "source": "google_kite",
-      "source_name": "Google News: Kitesurfing",
-      "title": "Lorenzo Casati and Mikaili Sol win 2026 Red Bull King of the Air - Surfertoday",
-      "snippet": "Lorenzo Casati and Mikaili Sol win 2026 Red Bull King of the Air Surfertoday",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPajE5aTREVlpyaTBCeENOc25EZjZhLVFtSXV6NXhCc1NRX0RUMTVzVS1tNTY0MXByMmxZcUdiMFhyRzlzb01xQm1GZWtGZXNXQW0xXzJsNWpNVDJPcXIyQTd2blFJbEVCQmF4TUg1djhzeVdFbkp4YzlBanNZY3Y2T3NWYW9jTXd3dV9iRjRybTFuWEd2MWZtLXNCQVlGbXN4aThr?oc=5",
-      "date": "2026-12-08T17:04:16.000Z",
+      "id": "f4ce801766b0",
+      "source": "google_surf",
+      "source_name": "Google News: Surfing",
+      "title": "For the First Time, Women’s World Title Comes Down to Pipeline - SURFER Magazine",
+      "snippet": "For the First Time, Women’s World Title Comes Down to Pipeline SURFER Magazine",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPZ2FoTV9mZ2tNUFZ5RVJKUFd2aWhwT1ZLMUhhRHhZaHRmZ1hsai14SkpPaW5oWkpJdmhBcVhRQ0hGcl9odDQwdHNpV2NoV2xkd2FpNVhiWWxfcnhXeUFqT1FCeGowVUF6Q1ZJc0t3czJIcGpYNzdSTm9uRkVBTnFSSEM1Rno4QTRwZVNaenVYeDM?oc=5",
+      "date": "2026-12-07T18:23:17.000Z",
       "tags": [
-        "kite"
+        "surf"
       ]
     },
     {
-      "id": "a09c6076a636",
-      "source": "google_kite",
-      "source_name": "Google News: Kitesurfing",
-      "title": "Wimbledon Runner-Up Eugenie Bouchard Takes on Kitesurfing in Bikini - 조선일보",
-      "snippet": "Wimbledon Runner-Up Eugenie Bouchard Takes on Kitesurfing in Bikini 조선일보",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOYlZzWl85eFBPa0lxN2U2YlNxZkFaeDNuem9LeUtlc1ZRMkczaEFTd043eW9QQTlPazBvRHJKNWtPMlh4OVJjX0xFcFZQSkpFNEdkSHppWWMzS3NVWVM4eE56RFBobFZHNFhvX0tNSjdZbjZEUy1RT0VrY29aNXVwYWppWnlRQQ?oc=5",
-      "date": "2026-12-08T16:46:07.000Z",
+      "id": "3a12ed368048",
+      "source": "google_surf",
+      "source_name": "Google News: Surfing",
+      "title": "Australia’s Junior Surfing Champions Crowned in a Spectacular Finals Day at Margaret River, WA. - Surfing Australia",
+      "snippet": "Australia’s Junior Surfing Champions Crowned in a Spectacular Finals Day at Margaret River, WA. Surfing Australia",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQRldYR3Y1aTB6a2pNbTlIUU5HUmZGbzhXeURRZUFQcjcxUk55Zk5INzg4VmlGS2NKdFExWjZfd05nZ3NoSEdHNVhRZUpuNkxtSURhNF9veVBCeWYzbmVTRFVGRGE1UDlqTmRfSkNUNVpVVDFOR1BRVzZiaGFIWnVlRUoxZmJWUTF1a0VKSE80NTJOS0MxdXZRM21wWlVIM1BkZURTU24yUlkxb2l5bTFoeTVYU1ZVZWVzWThfcmh1SQ?oc=5",
+      "date": "2026-12-07T09:44:19.000Z",
       "tags": [
-        "kite"
+        "surf"
       ]
     },
     {
-      "id": "e9627f212f4b",
-      "source": "google_kite",
-      "source_name": "Google News: Kitesurfing",
-      "title": "Retired tennis star Eugenie Bouchard takes on kiteboarding during Caribbean getaway - Chosunbiz",
-      "snippet": "Retired tennis star Eugenie Bouchard takes on kiteboarding during Caribbean getaway Chosunbiz",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9ubC1ETWdPajdhR1VRTzU3NVBodG9vSW0zZ2FtcnlHeTJhWmI1Sk5TSmN2Q3ItWUJ1VFlXclRqUmIwcmFWbTFNeVN1SDRZNHBuUTM2dEw5ak02QjVYQWpGaEEyVzdDUnBzS3JZeXNLdnFFSDZoWGJTM1dFMjMxOHfSAZMBQVVfeXFMTUdVak9aTHFtY09jdzAwZl9XQlk4SEhOX2dQdEtEZFVvVHdvN0xraDR6VXNDQzZNMHF6elVOWXEyQ1pwOVZhM01Dc3I5a3owbk5GMEVVR0hZbnRhQjJ2Tmh1UmluMnBXZlc0NFpfVXFqejJnMGJaTlRnMXdCYWFvYWVlMzcwRGtSa2JuS3owYld1YmVZ?oc=5",
-      "date": "2026-12-08T16:40:00.000Z",
+      "id": "9be8077b9fae",
+      "source": "windsurf_uk",
+      "source_name": "Windsurf Magazine",
+      "title": "CORNISH CARNAGE… PART 2",
+      "snippet": "CORNISH CARNAGE… PART 2 CORNISH CARNAGE… PART 2 After Monday’s full-on battering at Gwithian, Tuesday promised a slightly more civilised affair. A change of sp…",
+      "url": "https://www.windsurf.co.uk/cornish-carnage-part-2/",
+      "date": "2026-12-06T07:00:36.000Z",
+      "image": "https://www.windsurf.co.uk/wp-content/uploads/2026/12/DJI_20261201120902_0637_D-800x600.jpg",
       "tags": [
-        "kite"
+        "wind"
       ]
     },
     {
-      "id": "d147d603573e",
-      "source": "iksurfmag",
-      "source_name": "IKSURFMAG",
-      "title": "Flow state",
-      "snippet": "Slowing down time to watch Hannah Whiteley all day long. The post Flow state first appeared on IKSURFMAG.",
-      "url": "https://www.iksurfmag.com/kitesurfing-news/2026/12/flow-state-2/",
-      "date": "2026-12-08T15:00:00.000Z",
-      "image": "https://www.iksurfmag.com/wp-content/uploads/2026/12/maxresdefault-29.jpg",
+      "id": "5a159943a327",
+      "source": "windsurf_uk",
+      "source_name": "Windsurf Magazine",
+      "title": "VICTOR FERNANDEZ: PRO SET UP",
+      "snippet": "VICTOR FERNANDEZ: PRO SET UP VICTOR FERNANDEZ: PRO SET UP Ben Proffitt catches up with Victor Fernandez to take a closer look at his Duotone quiver and the sai…",
+      "url": "https://www.windsurf.co.uk/victor-fernandez-pro-set-up/",
+      "date": "2026-12-05T13:03:59.000Z",
+      "image": "https://www.windsurf.co.uk/wp-content/uploads/2026/12/victor-fernandez-pro-set-up-800x600.jpg",
       "tags": [
-        "kite"
+        "wind"
       ]
     },
     {
-      "id": "b530e7a7ea61",
-      "source": "iksurfmag",
-      "source_name": "IKSURFMAG",
-      "title": "Tech Talk – Behind the new SLS construction design I Duotone Kiteboarding",
-      "snippet": "For 2027, Duotone has developed its SLS construction, allowing the kites to be inflated to a higher pressure. We caught up with Duotone kite designer Sky Solba…",
-      "url": "https://www.iksurfmag.com/kitesurfing-news/2026/12/tech-talk-behind-the-new-sls-construction-design-i-duotone-kiteboarding/",
-      "date": "2026-12-08T12:00:00.000Z",
-      "image": "https://www.iksurfmag.com/wp-content/uploads/2026/12/maxresdefault-28.jpg",
+      "id": "5c4ebe0654ec",
+      "source": "google_surf",
+      "source_name": "Google News: Surfing",
+      "title": "Top Big Wave Surfers Gather for The Rip Curl Eddie Aikau Big Wave Invitational Opening Ceremony - HAWAIʻI Magazine",
+      "snippet": "Top Big Wave Surfers Gather for The Rip Curl Eddie Aikau Big Wave Invitational Opening Ceremony HAWAIʻI Magazine",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQS2g1dXJOMUVvRzBzeW9HbTBRa0ZOWXA2NVNxX3AzdFhheGk1V3VmWDZrNmRqbmd3bmVKNmozTWczT3Blc3FsY3BpcVZqLVhOQXRuZUczanY0NzdKNnFia01jWmVDcXFCN01NeFBsSWthcmlsMW5iWWpwRU5ETFpsMTk2U3ViMHVzTFE?oc=5",
+      "date": "2026-12-04T20:12:27.000Z",
       "tags": [
-        "kite"
-      ]
-    },
-    {
-      "id": "0d5e2db6a4f4",
-      "source": "google_kite",
-      "source_name": "Google News: Kitesurfing",
-      "title": "Wimbledon finalist stuns in tiny bikini as she's seen 'draped over' kitesurfer - The Sun",
-      "snippet": "Wimbledon finalist stuns in tiny bikini as she's seen 'draped over' kitesurfer The Sun",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPcy0xckNoTjYtSTVITmZ4SXVNcUV6S01EOUJGd1BFaEcwUDNZM0t0VFk3WjhFR0o5eXNqd3dONXFMWFVrOVpRTkZLNmliUm9yNkZLRy13MTcxZkZObVZzMExyYnc5SUZ0SXJaUGVQZlRRckdkUU9kRUNYTm14WUluaGlxa1JhcDZ0S1A1TXRtMmg5cWpJWER4d2loaWJTUQ?oc=5",
-      "date": "2026-12-08T07:48:00.000Z",
-      "tags": [
-        "kite"
-      ]
-    },
-    {
-      "id": "395749e8cf2e",
-      "source": "google_kite",
-      "source_name": "Google News: Kitesurfing",
-      "title": "Retired Cal Fire chief dies kiteboarding in Brazil, colleague says - AOL.com",
-      "snippet": "Retired Cal Fire chief dies kiteboarding in Brazil, colleague says AOL.com",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1YY0VXYlVQOVRYd2JleFJzSUNneFBNV0dlNkR1bzVnWmE2dDV0UWNJWEJqVURiTF9nSDdmMW12MlBzQUVIY2ZxVktQaGNJTFdrRE9WWFRDYTl6dlNkV2xyVExTaWNSVVhOUUZkelNqSmV2V3oteWF5eDk2WQ?oc=5",
-      "date": "2026-12-08T03:32:00.000Z",
-      "tags": [
-        "kite"
+        "surf"
       ]
     }
   ]
