@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T04:22:49.171Z",
+  "generated_at": "2026-12-13T21:30:14.750Z",
   "source_status": {
     "iksurfmag": "ok",
     "windsurf_uk": "ok",
@@ -8,6 +8,84 @@
     "google_surf": "ok"
   },
   "items": [
+    {
+      "id": "f75641fe7201",
+      "source": "windsurf_uk",
+      "source_name": "Windsurf Magazine",
+      "title": "PEAHI: RIDING THE GIANTS",
+      "snippet": "PEAHI: RIDING THE GIANTS PEAHI: RIDING THE GIANTS The first monster swell of the season rolled into Maui last Monday and Tuesday, sending some serious waves in…",
+      "url": "https://www.windsurf.co.uk/peahi-riding-the-giants/",
+      "date": "2026-12-13T20:49:27.000Z",
+      "image": "https://www.windsurf.co.uk/wp-content/uploads/2026/12/peahi-riding-the-giants-800x600.jpg",
+      "tags": [
+        "wind"
+      ]
+    },
+    {
+      "id": "b6e010c0fcc7",
+      "source": "iksurfmag",
+      "source_name": "IKSURFMAG",
+      "title": "New trick #kiteboarding",
+      "snippet": "That feeling when you land a new trick tho… The post New trick #kiteboarding first appeared on IKSURFMAG.",
+      "url": "https://www.iksurfmag.com/kitesurfing-news/2026/12/new-trick-kiteboarding/",
+      "date": "2026-12-13T15:30:00.000Z",
+      "image": "https://www.iksurfmag.com/wp-content/uploads/2026/12/maxresdefault-46.jpg",
+      "tags": [
+        "kite"
+      ]
+    },
+    {
+      "id": "4031384759d3",
+      "source": "iksurfmag",
+      "source_name": "IKSURFMAG",
+      "title": "Are you ready for winter?",
+      "snippet": "The cold doesn’t have to slow you down – the latest arrivals in neoprene accessories will keep you warm so you can stay warm on the water all winter long. Here…",
+      "url": "https://www.iksurfmag.com/kitesurfing-news/2026/12/are-you-ready-for-winter/",
+      "date": "2026-12-13T12:00:00.000Z",
+      "image": "https://www.iksurfmag.com/wp-content/uploads/2026/12/maxresdefault-44.jpg",
+      "tags": [
+        "kite"
+      ]
+    },
+    {
+      "id": "1f7d2f70ffec",
+      "source": "iksurfmag",
+      "source_name": "IKSURFMAG",
+      "title": "My kind of Art",
+      "snippet": "Hannah just doing Hannah things… The post My kind of Art first appeared on IKSURFMAG.",
+      "url": "https://www.iksurfmag.com/kitesurfing-news/2026/12/my-kind-of-art/",
+      "date": "2026-12-13T09:00:00.000Z",
+      "image": "https://www.iksurfmag.com/wp-content/uploads/2026/12/maxresdefault-45.jpg",
+      "tags": [
+        "kite"
+      ]
+    },
+    {
+      "id": "9cd49c97a6b9",
+      "source": "windsurf_uk",
+      "source_name": "Windsurf Magazine",
+      "title": "FRESH TRACKS: ROBBY SWIFT GOES SOLO AT HO’OKIPA",
+      "snippet": "FRESH TRACKS: ROBBY SWIFT GOES SOLO AT HO'OKIPA FRESH TRACKS: ROBBY SWIFT GOES SOLO AT HO’OKIPA Ho’okipa all to yourself…well that is almost unheard of…Althoug…",
+      "url": "https://www.windsurf.co.uk/fresh-tracks-robby-swift-goes-solo-at-hookipa/",
+      "date": "2026-12-13T06:01:34.000Z",
+      "image": "https://www.windsurf.co.uk/wp-content/uploads/2026/12/DJI_20261210031552_0396_D-800x600.jpg",
+      "tags": [
+        "wind"
+      ]
+    },
+    {
+      "id": "1d8470d6f93b",
+      "source": "windsurf_uk",
+      "source_name": "Windsurf Magazine",
+      "title": "GEORGE GRISLEY: ULTIMATE GUIDE TO JERICOACOARA",
+      "snippet": "GEORGE GRISLEY: ULTIMATE GUIDE TO JERICOACOARA GEORGE GRISLEY: ULTIMATE GUIDE TO JERICOACOARA George Grisley has put together a comprehensive guide to one of h…",
+      "url": "https://www.windsurf.co.uk/george-grisley-ultimate-guide-to-jericoacoara/",
+      "date": "2026-12-13T04:42:27.000Z",
+      "image": "https://www.windsurf.co.uk/wp-content/uploads/2026/12/george-grisley-ultimate-guide-to-800x600.jpg",
+      "tags": [
+        "wind"
+      ]
+    },
     {
       "id": "8a561704373f",
       "source": "google_surf",
@@ -43,18 +121,6 @@
       "image": "https://www.iksurfmag.com/wp-content/uploads/2026/12/maxresdefault-43.jpg",
       "tags": [
         "kite"
-      ]
-    },
-    {
-      "id": "44731c17ce03",
-      "source": "google_surf",
-      "source_name": "Google News: Surfing",
-      "title": "19-Year-Old Surf Phenom Erin Brooks on Sacrificing Prom Night to Chase ‘Biggest Dream’ of a Championship (Exclusive) - شبكة تواصل الإخبارية",
-      "snippet": "19-Year-Old Surf Phenom Erin Brooks on Sacrificing Prom Night to Chase ‘Biggest Dream’ of a Championship (Exclusive) شبكة تواصل الإخبارية",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9kUWkxMk9VbkF5YlY3NzlCQjlzeHZZY3ZucXhMeEE2RFpDVVAxNC04VHFMWU0wOWw5MjI3RHg3Q3VGZUp1RzdiVFlreEl2U0RSMUlF?oc=5",
-      "date": "2026-12-12T14:21:43.000Z",
-      "tags": [
-        "surf"
       ]
     },
     {
@@ -220,28 +286,15 @@
       ]
     },
     {
-      "id": "ae6d7632f915",
+      "id": "c864e5cb5c7e",
       "source": "google_surf",
       "source_name": "Google News: Surfing",
-      "title": "The Women Who Changed Teahupo’o - Adventure Magazine",
-      "snippet": "The Women Who Changed Teahupo’o Adventure Magazine",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9OLWxYNTZQak9oZ0hTSVF2OU16Zk53MEtUblJMTzk2SmY3Zk5QYkdvSHZuNnAxYVNRWkh4RFQzNTZ1VTFSZDM4NjdNODZaOWtZQU1FSzV4eEg0dU5QYlBCMERieC1zaDZxYzZLaGFodjU?oc=5",
-      "date": "2026-12-11T02:20:59.000Z",
+      "title": "John John Shines as Savage Surf Opens 2026 Pipe Masters - Yahoo Sports",
+      "snippet": "John John Shines as Savage Surf Opens 2026 Pipe Masters Yahoo Sports",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNeWtvTEd5a0ljMkhad3JhNmNWTnpUejRNa2lCWnBNQUI5QmdCUm1nd0J0NjFrY0xmcG9ib2x2Q2QzeEstNk5VdXdITkJWM3VISjJvWHZTNnY0emVZOGpmWVFtdTh0VU1JQS04elhqQ2hoZHRYNVZKNGtPTzBuQk5aSEJuWjNhZGFFdTJYR1Fn?oc=5",
+      "date": "2026-12-10T23:18:14.000Z",
       "tags": [
         "surf"
-      ]
-    },
-    {
-      "id": "ae1b8227aff8",
-      "source": "iksurfmag",
-      "source_name": "IKSURFMAG",
-      "title": "Mystic Celebrates Four Podium Finishes at King of the Air 2026",
-      "snippet": "Red Bull King of the Air 2026 Cape Town, you made us wait. Sixteen days of checking the sky. Then the wind showed up, right at the last moment. Thirty-plus kno…",
-      "url": "https://www.iksurfmag.com/kitesurfing-news/2026/12/mystic-celebrates-four-podium-finishes-at-king-of-the-air-2026/",
-      "date": "2026-12-11T00:00:00.000Z",
-      "image": "https://www.iksurfmag.com/wp-content/uploads/2026/12/03-mystic-kota.jpg",
-      "tags": [
-        "kite"
       ]
     },
     {
@@ -254,32 +307,6 @@
       "date": "2026-12-10T21:59:08.000Z",
       "tags": [
         "surf"
-      ]
-    },
-    {
-      "id": "e8c5c378dbb9",
-      "source": "iksurfmag",
-      "source_name": "IKSURFMAG",
-      "title": "Enter our Kite Safari Giveaway",
-      "snippet": "Check out this giveaway!! The post Enter our Kite Safari Giveaway first appeared on IKSURFMAG.",
-      "url": "https://www.iksurfmag.com/kitesurfing-news/2026/12/enter-our-kite-safari-giveaway/",
-      "date": "2026-12-10T21:00:00.000Z",
-      "image": "https://www.iksurfmag.com/wp-content/uploads/2026/12/maxresdefault-35.jpg",
-      "tags": [
-        "kite"
-      ]
-    },
-    {
-      "id": "adc87015d99d",
-      "source": "iksurfmag",
-      "source_name": "IKSURFMAG",
-      "title": "The Dream That Didn’t Come True | The Diary of a Kitesurf Girl",
-      "snippet": "Truly touched by the raw content produced by Zara in this latest episode. It really isn’t always smooth sailing for these athletes. The post The Dream That Did…",
-      "url": "https://www.iksurfmag.com/kitesurfing-news/2026/12/the-dream-that-didnt-come-true-the-diary-of-a-kitesurf-girl/",
-      "date": "2026-12-10T18:00:00.000Z",
-      "image": "https://www.iksurfmag.com/wp-content/uploads/2026/12/maxresdefault-37.jpg",
-      "tags": [
-        "kite"
       ]
     },
     {
@@ -352,31 +379,6 @@
       "date": "2026-12-10T03:34:56.000Z",
       "tags": [
         "surf"
-      ]
-    },
-    {
-      "id": "542319b15221",
-      "source": "google_surf",
-      "source_name": "Google News: Surfing",
-      "title": "Hawaii’s biggest waves in years force 120 rescues, delay Pipe Masters - AccuWeather",
-      "snippet": "Hawaii’s biggest waves in years force 120 rescues, delay Pipe Masters AccuWeather",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQb3BKZmNjU2VXSnRQUGtNWWljMUlEekFCNDdYTjdwOTRPMWNGSjB5allJdnZHVzVmUHUxOU4zS2ZFQk1hellpYTFQalhpRXg4TURaY2pObmxELVZWdU5VYTlQZ2FJSFlDQkt0bDdvRGVXOGFETVJBaGNETm00RmpxSHROVndyNURyNURQTG15emxLOUM3MXVFRHRxQVdBcDZ3OUtsV255Y3cxUk54LTV5dng4MHVta01yb19R?oc=5",
-      "date": "2026-12-09T18:07:14.000Z",
-      "tags": [
-        "surf"
-      ]
-    },
-    {
-      "id": "3056ecde6e14",
-      "source": "windsurf_uk",
-      "source_name": "Windsurf Magazine",
-      "title": "MARC PARE: SIMMER EQUIPMENT SET UP",
-      "snippet": "MARC PARE: SIMMER EQUIPMENT SET UP MARC PARE: SIMMER EQUIPMENT SET UP Ben Proffitt from Windsurfing TV caught up with two-time world champion Marc Paré in Chil…",
-      "url": "https://www.windsurf.co.uk/marc-pare-simmer-equipment-set-up/",
-      "date": "2026-12-09T17:46:59.000Z",
-      "image": "https://www.windsurf.co.uk/wp-content/uploads/2026/12/marc-pare-simmer-equipment-set-u-800x600.jpg",
-      "tags": [
-        "wind"
       ]
     }
   ]
