@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T09:31:26.386Z",
+  "generated_at": "2026-12-13T04:22:49.171Z",
   "source_status": {
     "iksurfmag": "ok",
     "windsurf_uk": "ok",
@@ -8,6 +8,67 @@
     "google_surf": "ok"
   },
   "items": [
+    {
+      "id": "8a561704373f",
+      "source": "google_surf",
+      "source_name": "Google News: Surfing",
+      "title": "How Kai went from sudden paralysis to world champ shredder - ABC News & Headlines – Australian Broadcasting Corporation",
+      "snippet": "How Kai went from sudden paralysis to world champ shredder ABC News & Headlines – Australian Broadcasting Corporation",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQOVNQRGJ4cGxfaV9GbUlBMVl6S0RVRTYzWjhMV2tfdUQtWWJCT29LUTkzV2oyMktDQnQ2b3NmemE2WlFkYzVaRUo3OHdWU0gxbzBQa0cxTDFlR1B6NS1rTGxlbzBycWtjQXotWVpNdTVuc25UaHg2LVpiVU9mRDc1LTdnWXI4QQ?oc=5",
+      "date": "2026-12-13T03:10:29.000Z",
+      "tags": [
+        "surf"
+      ]
+    },
+    {
+      "id": "e790f8de79b3",
+      "source": "google_surf",
+      "source_name": "Google News: Surfing",
+      "title": "Canada’s Erin Brooks reveals devastating cost of chasing title on World Surf League’s Championship Tour - BeachGrit.com",
+      "snippet": "Canada’s Erin Brooks reveals devastating cost of chasing title on World Surf League’s Championship Tour BeachGrit.com",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQaS1ac0ZGaFVTZUpvajdzZWR5OFZxREJWTWw2YWk5X2Vlb0poNWJSNmpPa3JRUGFQbURIeFVWZGpDOW9FRnJOdXVudWp1ZlNMYmpOSHJLTTlHeWJDT1hNRXo5RWpSUDhRaHlVc09La05sSG9nSkxmZWUxQW1VVFZHNEg3dEVLRTFuUF9YenlKbHA3SEhGR2xOczNvNm5vUzhVcllTZ0JxX0M1REZIMUxPU3JOcGVISml0b1ZFaTlBWWkwalNlX2VrbXMycjA?oc=5",
+      "date": "2026-12-12T17:33:38.000Z",
+      "tags": [
+        "surf"
+      ]
+    },
+    {
+      "id": "eba0394e1bd8",
+      "source": "iksurfmag",
+      "source_name": "IKSURFMAG",
+      "title": "This is Kitesurfing!",
+      "snippet": "The best feeling! The post This is Kitesurfing! first appeared on IKSURFMAG.",
+      "url": "https://www.iksurfmag.com/kitesurfing-news/2026/12/this-is-kitesurfing-3/",
+      "date": "2026-12-12T15:00:00.000Z",
+      "image": "https://www.iksurfmag.com/wp-content/uploads/2026/12/maxresdefault-43.jpg",
+      "tags": [
+        "kite"
+      ]
+    },
+    {
+      "id": "44731c17ce03",
+      "source": "google_surf",
+      "source_name": "Google News: Surfing",
+      "title": "19-Year-Old Surf Phenom Erin Brooks on Sacrificing Prom Night to Chase ‘Biggest Dream’ of a Championship (Exclusive) - شبكة تواصل الإخبارية",
+      "snippet": "19-Year-Old Surf Phenom Erin Brooks on Sacrificing Prom Night to Chase ‘Biggest Dream’ of a Championship (Exclusive) شبكة تواصل الإخبارية",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9kUWkxMk9VbkF5YlY3NzlCQjlzeHZZY3ZucXhMeEE2RFpDVVAxNC04VHFMWU0wOWw5MjI3RHg3Q3VGZUp1RzdiVFlreEl2U0RSMUlF?oc=5",
+      "date": "2026-12-12T14:21:43.000Z",
+      "tags": [
+        "surf"
+      ]
+    },
+    {
+      "id": "70287b724611",
+      "source": "google_surf",
+      "source_name": "Google News: Surfing",
+      "title": "Hainan Corona Cero Pro Delivers Full Day of Action as QS 6000 Competition Begins - World Surf League",
+      "snippet": "Hainan Corona Cero Pro Delivers Full Day of Action as QS 6000 Competition Begins World Surf League",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNellsYWNOREpwc3d2Q1Q4c1dDTHRqYWVvWEV2dUFDUTdlWGR6N2swdmNnNjFFX0NfUDhkLVYzMExGSzNFa0h3ZktrT0Rockk0RmFZZzRqLVg0YnM3ZjFmdkVqOGpCckVCT2JxQ2ptNS1SVXNQQklNS3I2bDdRTWMyUkM3dVJabEdrSVRUaUZRbXJGTVY1Yi1NeEFEVHZ5YkhxY3NObEgzUFlvMUJhVnBjSHlVWW1MRzl3V2FKd0p1dV9SNXM?oc=5",
+      "date": "2026-12-12T10:16:23.000Z",
+      "tags": [
+        "surf"
+      ]
+    },
     {
       "id": "efbedb7f56fa",
       "source": "iksurfmag",
@@ -28,7 +89,7 @@
       "title": "Grip Strength and Paddling Force Track Points in 14 Junior Surfers - Bioengineer.org",
       "snippet": "Grip Strength and Paddling Force Track Points in 14 Junior Surfers Bioengineer.org",
       "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNZkwzSWRFaFk2amVIOGVhS3A4OHhvcDZiMW9RSWNjZTdCcUtWS29sRVRtUUpYNnBCMWt2ejFabzBhWm9aQ3R1eXpaZkRrUHR1UXhCTEJ3ekl2djA3c0R0OElBbW9RRnhIMHJGMTRGRlRHZXE1VkprWmpRTDFQd0JpYjZ0WEp1enlIQmtQV0lWMGJFYThnS1E?oc=5",
-      "date": "2026-12-12T06:11:15.000Z",
+      "date": "2026-12-12T06:13:42.000Z",
       "tags": [
         "surf"
       ]
@@ -40,9 +101,21 @@
       "title": "Red Wings' losing streak continues as Rangers foil comeback, 5-4 (OT) - The Detroit News",
       "snippet": "Red Wings' losing streak continues as Rangers foil comeback, 5-4 (OT) The Detroit News",
       "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNMVpXVVlhMXpiajJBVC1STjdqWFEzakROcmZ0WUFwOWE4VXRBN2M0UVo4eFl1LTNPNUlDdlhBUzN1dUFVRVQ2YUhLZG14Rzd1U09semt1ZDhGRVlFMVM1ZVF5Q2FKN0tNUDB4WmpndUd6UFNNWThzeDhVeS1pb1Q3WHpIZUdpZTFmRzQ0M0l3SmMzbVZ4NWRMamdOd0I4a3IxYXdncGVSS1RHVDkxVWNfbkpvQ0duTkNvU2RObEZRaUd4TFBvckphZGIzaTRjcHptbjdhemJPaUQyWjNzR2Z4MA?oc=5",
-      "date": "2026-12-12T03:00:00.000Z",
+      "date": "2026-12-12T04:19:00.000Z",
       "tags": [
         "wing"
+      ]
+    },
+    {
+      "id": "df3ac0aa6f7a",
+      "source": "google_kite",
+      "source_name": "Google News: Kitesurfing",
+      "title": "Former Davis man dies in kiteboarding mishap - The Davis Enterprise",
+      "snippet": "Former Davis man dies in kiteboarding mishap The Davis Enterprise",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQT3JFZUNHa3Vud2ZvYk90QWlLV2taVVVmUlpZd3Vaa1RZclZwY285bDBPLThHZlllRUFvNkU2YTlTTHlsQjNpYVQydDVHNnd6NTI2Z1lxQWtqanFGVEdqS1NIcksyUkZaSkVaTEN3TEJhYjU2NE5UVTRHOEowTnN1TDl1WWdTRWZ6aHhwa2F2bjU2SWo0Szk1cGNWVm5yZzZlb2ZXRzdRdmxCUmZWVWFZRW5DMUdiUWY3dW5pUFZoQ3p0X2pJLThTUXo1Zw?oc=5",
+      "date": "2026-12-11T19:55:00.000Z",
+      "tags": [
+        "kite"
       ]
     },
     {
@@ -147,6 +220,18 @@
       ]
     },
     {
+      "id": "ae6d7632f915",
+      "source": "google_surf",
+      "source_name": "Google News: Surfing",
+      "title": "The Women Who Changed Teahupo’o - Adventure Magazine",
+      "snippet": "The Women Who Changed Teahupo’o Adventure Magazine",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9OLWxYNTZQak9oZ0hTSVF2OU16Zk53MEtUblJMTzk2SmY3Zk5QYkdvSHZuNnAxYVNRWkh4RFQzNTZ1VTFSZDM4NjdNODZaOWtZQU1FSzV4eEg0dU5QYlBCMERieC1zaDZxYzZLaGFodjU?oc=5",
+      "date": "2026-12-11T02:20:59.000Z",
+      "tags": [
+        "surf"
+      ]
+    },
+    {
       "id": "ae1b8227aff8",
       "source": "iksurfmag",
       "source_name": "IKSURFMAG",
@@ -234,19 +319,6 @@
       ]
     },
     {
-      "id": "6d1c8279830c",
-      "source": "iksurfmag",
-      "source_name": "IKSURFMAG",
-      "title": "Ozone EXP V2 | The most advanced snowkite we’ve ever built",
-      "snippet": "The EXP V2 – for performance and adventure. Whether you are pushing into untracked alpine terrain to free your mind, or launching a multi-week polar expedition…",
-      "url": "https://www.iksurfmag.com/kitesurfing-news/2026/12/ozone-exp-v2-the-most-advanced-snowkite-weve-ever-built/",
-      "date": "2026-12-10T15:00:00.000Z",
-      "image": "https://www.iksurfmag.com/wp-content/uploads/2026/12/maxresdefault-36.jpg",
-      "tags": [
-        "kite"
-      ]
-    },
-    {
       "id": "feac6779e49f",
       "source": "google_surf",
       "source_name": "Google News: Surfing",
@@ -256,18 +328,6 @@
       "date": "2026-12-10T14:15:35.000Z",
       "tags": [
         "surf"
-      ]
-    },
-    {
-      "id": "df3ac0aa6f7a",
-      "source": "google_kite",
-      "source_name": "Google News: Kitesurfing",
-      "title": "Former Davis man dies in kiteboarding mishap - The Davis Enterprise",
-      "snippet": "Former Davis man dies in kiteboarding mishap The Davis Enterprise",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQT3JFZUNHa3Vud2ZvYk90QWlLV2taVVVmUlpZd3Vaa1RZclZwY285bDBPLThHZlllRUFvNkU2YTlTTHlsQjNpYVQydDVHNnd6NTI2Z1lxQWtqanFGVEdqS1NIcksyUkZaSkVaTEN3TEJhYjU2NE5UVTRHOEowTnN1TDl1WWdTRWZ6aHhwa2F2bjU2SWo0Szk1cGNWVm5yZzZlb2ZXRzdRdmxCUmZWVWFZRW5DMUdiUWY3dW5pUFZoQ3p0X2pJLThTUXo1Zw?oc=5",
-      "date": "2026-12-10T08:00:00.000Z",
-      "tags": [
-        "kite"
       ]
     },
     {
@@ -317,67 +377,6 @@
       "image": "https://www.windsurf.co.uk/wp-content/uploads/2026/12/marc-pare-simmer-equipment-set-u-800x600.jpg",
       "tags": [
         "wind"
-      ]
-    },
-    {
-      "id": "7c748ef84ada",
-      "source": "windsurf_uk",
-      "source_name": "Windsurf Magazine",
-      "title": "TICKETS ON SALE NOW FOR THE 2027 RYA DINGHY AND WATERSPORTS SHOW!",
-      "snippet": "TICKETS ON SALE NOW FOR THE 2027 RYA DINGHY AND WATERSPORTS SHOW! TICKETS ON SALE NOW FOR THE 2027 RYA DINGHY AND WATERSPORTS SHOW! The countdown is on! The RY…",
-      "url": "https://www.windsurf.co.uk/tickets-on-sale-now-for-the-2027-rya-dinghy-and-watersports-show/",
-      "date": "2026-12-09T01:55:57.000Z",
-      "image": "https://www.windsurf.co.uk/wp-content/uploads/2025/11/494074913_1273808138080730_3276083044323021115_n-800x600.jpg",
-      "tags": [
-        "wind"
-      ]
-    },
-    {
-      "id": "d83a9ed75f8a",
-      "source": "google_kite",
-      "source_name": "Google News: Kitesurfing",
-      "title": "Lorenzo Casati and Mikaili Sol win 2026 Red Bull King of the Air - Surfertoday",
-      "snippet": "Lorenzo Casati and Mikaili Sol win 2026 Red Bull King of the Air Surfertoday",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPajE5aTREVlpyaTBCeENOc25EZjZhLVFtSXV6NXhCc1NRX0RUMTVzVS1tNTY0MXByMmxZcUdiMFhyRzlzb01xQm1GZWtGZXNXQW0xXzJsNWpNVDJPcXIyQTd2blFJbEVCQmF4TUg1djhzeVdFbkp4YzlBanNZY3Y2T3NWYW9jTXd3dV9iRjRybTFuWEd2MWZtLXNCQVlGbXN4aThr?oc=5",
-      "date": "2026-12-08T17:04:16.000Z",
-      "tags": [
-        "kite"
-      ]
-    },
-    {
-      "id": "a09c6076a636",
-      "source": "google_kite",
-      "source_name": "Google News: Kitesurfing",
-      "title": "Wimbledon Runner-Up Eugenie Bouchard Takes on Kitesurfing in Bikini - 조선일보",
-      "snippet": "Wimbledon Runner-Up Eugenie Bouchard Takes on Kitesurfing in Bikini 조선일보",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOYlZzWl85eFBPa0lxN2U2YlNxZkFaeDNuem9LeUtlc1ZRMkczaEFTd043eW9QQTlPazBvRHJKNWtPMlh4OVJjX0xFcFZQSkpFNEdkSHppWWMzS3NVWVM4eE56RFBobFZHNFhvX0tNSjdZbjZEUy1RT0VrY29aNXVwYWppWnlRQQ?oc=5",
-      "date": "2026-12-08T16:46:07.000Z",
-      "tags": [
-        "kite"
-      ]
-    },
-    {
-      "id": "e9627f212f4b",
-      "source": "google_kite",
-      "source_name": "Google News: Kitesurfing",
-      "title": "Retired tennis star Eugenie Bouchard takes on kiteboarding during Caribbean getaway - Chosunbiz",
-      "snippet": "Retired tennis star Eugenie Bouchard takes on kiteboarding during Caribbean getaway Chosunbiz",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9ubC1ETWdPajdhR1VRTzU3NVBodG9vSW0zZ2FtcnlHeTJhWmI1Sk5TSmN2Q3ItWUJ1VFlXclRqUmIwcmFWbTFNeVN1SDRZNHBuUTM2dEw5ak02QjVYQWpGaEEyVzdDUnBzS3JZeXNLdnFFSDZoWGJTM1dFMjMxOHfSAZMBQVVfeXFMTUdVak9aTHFtY09jdzAwZl9XQlk4SEhOX2dQdEtEZFVvVHdvN0xraDR6VXNDQzZNMHF6elVOWXEyQ1pwOVZhM01Dc3I5a3owbk5GMEVVR0hZbnRhQjJ2Tmh1UmluMnBXZlc0NFpfVXFqejJnMGJaTlRnMXdCYWFvYWVlMzcwRGtSa2JuS3owYld1YmVZ?oc=5",
-      "date": "2026-12-08T16:40:00.000Z",
-      "tags": [
-        "kite"
-      ]
-    },
-    {
-      "id": "0d5e2db6a4f4",
-      "source": "google_kite",
-      "source_name": "Google News: Kitesurfing",
-      "title": "Wimbledon finalist stuns in tiny bikini as she's seen 'draped over' kitesurfer - The Sun",
-      "snippet": "Wimbledon finalist stuns in tiny bikini as she's seen 'draped over' kitesurfer The Sun",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPcy0xckNoTjYtSTVITmZ4SXVNcUV6S01EOUJGd1BFaEcwUDNZM0t0VFk3WjhFR0o5eXNqd3dONXFMWFVrOVpRTkZLNmliUm9yNkZLRy13MTcxZkZObVZzMExyYnc5SUZ0SXJaUGVQZlRRckdkUU9kRUNYTm14WUluaGlxa1JhcDZ0S1A1TXRtMmg5cWpJWER4d2loaWJTUQ?oc=5",
-      "date": "2026-12-08T07:48:00.000Z",
-      "tags": [
-        "kite"
       ]
     }
   ]
