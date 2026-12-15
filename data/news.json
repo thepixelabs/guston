@@ -1,13 +1,138 @@
 {
-  "generated_at": "2026-12-14T14:00:08.108Z",
+  "generated_at": "2026-12-15T13:54:22.733Z",
   "source_status": {
     "iksurfmag": "ok",
-    "windsurf_uk": "failed",
+    "windsurf_uk": "ok",
     "google_wing": "ok",
     "google_kite": "ok",
     "google_surf": "ok"
   },
   "items": [
+    {
+      "id": "597adb96ad2a",
+      "source": "google_kite",
+      "source_name": "Google News: Kitesurfing",
+      "title": "Club Med unveils plans for 350-room Moroccan kitesurfing resort - Travel Gossip",
+      "snippet": "Club Med unveils plans for 350-room Moroccan kitesurfing resort Travel Gossip",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOZWJvS3o0TEZFY1UyWXI1eU1tV1pfamdCUWdfeG01V0hjSXY3RHYtTVhzRWVsbkVEbVNORWlfVW1mU2NPa2J1WmY1RllJcGdGWjQwUGE2Yi1KbWNXTEtXR0dHc2VrY2RkOXNmVWRCalJzOEtmeTk4UWFCTGlYZC1xUjNwTEFMLV9xbmw4ZkUxejZmTmk3TXl2R3k5S2JsWDctRnNvdQ?oc=5",
+      "date": "2026-12-15T10:34:03.000Z",
+      "tags": [
+        "kite"
+      ]
+    },
+    {
+      "id": "b6d09c7a4e67",
+      "source": "windsurf_uk",
+      "source_name": "Windsurf Magazine",
+      "title": "NEILPRYDE: RIGMORALE 1990",
+      "snippet": "NEILPRYDE: RIGMORALE 1990 NEILPRYDE: RIGMORALE 1990 Let’s rewind to 1990 and the days of the classic NeilPryde videos. Rigmorale was a Robert Masters Productio…",
+      "url": "https://www.windsurf.co.uk/neilpryde-rigmorale-1990/",
+      "date": "2026-12-15T10:26:00.000Z",
+      "image": "https://www.windsurf.co.uk/wp-content/uploads/2026/09/neilpryde-rigmorale-1990-800x600.jpg",
+      "tags": [
+        "wind"
+      ]
+    },
+    {
+      "id": "55377a8a03ee",
+      "source": "iksurfmag",
+      "source_name": "IKSURFMAG",
+      "title": "Driven by the Escape | The Story of Claire Lasserre",
+      "snippet": "Claire Lasserre works as an AI engineer in New York. She is also a new mum, and she is learning to kitesurf. She went to Ilha do Guajiru, Ceará, Brazil, to get…",
+      "url": "https://www.iksurfmag.com/kitesurfing-news/2026/12/driven-by-the-escape-the-story-of-claire-lasserre/",
+      "date": "2026-12-15T09:00:00.000Z",
+      "image": "https://www.iksurfmag.com/wp-content/uploads/2026/12/maxresdefault-50.jpg",
+      "tags": [
+        "kite"
+      ]
+    },
+    {
+      "id": "b36590419eb7",
+      "source": "windsurf_uk",
+      "source_name": "Windsurf Magazine",
+      "title": "WINDSURFING DIVAS: THE GIRLS OF CLUB VASS",
+      "snippet": "WINDSURFING DIVAS: THE GIRLS OF CLUB VASS WINDSURFING DIVAS: THE GIRLS OF CLUB VASS We caught up with Rachel Pyke, Phoebe Pyke, Caitlin Boothroyd and Olivia Ro…",
+      "url": "https://www.windsurf.co.uk/windsurfing-divas-the-girls-of-club-vass/",
+      "date": "2026-12-15T07:17:14.000Z",
+      "image": "https://www.windsurf.co.uk/wp-content/uploads/2026/11/IMG_8971-800x600.jpg",
+      "tags": [
+        "wind"
+      ]
+    },
+    {
+      "id": "2a3740dfa4e7",
+      "source": "google_wing",
+      "source_name": "Google News: Wing Foil",
+      "title": "Saudi air defenses intercept Houthi missile, foil drone attack on Riyadh - Al Arabiya English",
+      "snippet": "Saudi air defenses intercept Houthi missile, foil drone attack on Riyadh Al Arabiya English",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPS1U1c25VUFJNakVvak5oU0lHckNBMFl2dTlfSGxOV3F3YThpdzNOSktiT3h6SDZlTUVrNndJMlpfalVEQi1LVjQ4OUZ6Vmt5Q1hpSUhWckhneS0wa1pNSDNLTlk0MDRJTmRSM0tLZE03VXdmNVhDbFh3NE9UX0o2NnU1b0ZUOGVwNEU0MUpvaGlXd0E5QkplNHIzRUJWV0V3VlBFdlo3QWpzYlRaX2lWSno5Q2liQnFJNVlYRnRDc0lQN1BNWWFCUNIBzgFBVV95cUxNc0Joc0JzLVFWT21CdndaN0pnYlBWOU84U0FZNzN2ZXRURjB0S2thR0JrQ0pUVWxvbThFNll5Qm5PM3RfeEh0OGVfcmNZa2JaX2xjTGgwN2ZMWklWTnhNeDZ4VVpuV29UYkpKcWItQUlrX1Q2UzZMMlF3Z3hOSGpjTXYyVVJ4QUh5WTEyY2htZXU4dV9McnJSMksxR3M0aWpjTjF6ZThBZ0J1TldWVlppUUpKaWlsUG5oUXQxWUEtWmxzbTJwZGdqdTFTTDhPdw?oc=5",
+      "date": "2026-12-15T07:08:00.000Z",
+      "tags": [
+        "wing"
+      ]
+    },
+    {
+      "id": "45ba6f6ad9ef",
+      "source": "windsurf_uk",
+      "source_name": "Windsurf Magazine",
+      "title": "THE ARMY’S SECRET MORALE BOOSTING WEAPON…WINDSURFING!",
+      "snippet": "THE ARMY'S SECRET MORALE BOOSTING WEAPON…WINDSURFING! THE ARMY’S SECRET MORALE BOOSTING WEAPON…WINDSURFING! Inside Army Windsurfing with Jon Metcalfe Jon Metca…",
+      "url": "https://www.windsurf.co.uk/the-armys-secret-morale-boosting-weaponwindsurfing/",
+      "date": "2026-12-15T06:00:27.000Z",
+      "image": "https://www.windsurf.co.uk/wp-content/uploads/2026/11/L5A9982-800x600.jpg",
+      "tags": [
+        "wind"
+      ]
+    },
+    {
+      "id": "0d4a449cdfc5",
+      "source": "google_kite",
+      "source_name": "Google News: Kitesurfing",
+      "title": "Youth Sailing World Championships Day 1 - Sailweb",
+      "snippet": "Youth Sailing World Championships Day 1 Sailweb",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQNzlXb2Y5dGRhd2xYLUI4RElSYzlfcktpTFppdFYteER6eUVjWVdxdXRKSE05VDF0X01nb3V0QzM1ZEpZQ1pfLUptMDNhazhSOWlsanBOeGRnZ1ozMFl4ZEhXQVM5dXRSVzViaVVCM0hlNHVjT0pPUDhWVm1YVVM3V29PWQ?oc=5",
+      "date": "2026-12-14T23:36:26.000Z",
+      "tags": [
+        "kite"
+      ]
+    },
+    {
+      "id": "1fba93bbc665",
+      "source": "google_wing",
+      "source_name": "Google News: Wing Foil",
+      "title": "2026 Wingfoil Racing World Cup - Yachts and Yachting Online",
+      "snippet": "2026 Wingfoil Racing World Cup Yachts and Yachting Online",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE0ybndJbFk2N01nVmVTOWhNWkkzVFJZLWtCUXZYYk9KajF2c3ZqWUFhLUM1R2tWUGg2Y1RFSUppWmxiYXRCbkdqc3Y4OVFDR1NoSmJuREZEZVJDUQ?oc=5",
+      "date": "2026-12-14T23:31:25.000Z",
+      "tags": [
+        "wing"
+      ]
+    },
+    {
+      "id": "9ab66b65592c",
+      "source": "iksurfmag",
+      "source_name": "IKSURFMAG",
+      "title": "This trip was something else ‍",
+      "snippet": "Blue water, sunny skies and all your friends in one place The post This trip was something else ‍ first appeared on IKSURFMAG.",
+      "url": "https://www.iksurfmag.com/kitesurfing-news/2026/12/this-trip-was-something-else/",
+      "date": "2026-12-14T18:00:00.000Z",
+      "image": "https://www.iksurfmag.com/wp-content/uploads/2026/12/maxresdefault-49.jpg",
+      "tags": [
+        "kite"
+      ]
+    },
+    {
+      "id": "b50feb030e8b",
+      "source": "google_kite",
+      "source_name": "Google News: Kitesurfing",
+      "title": "- Kitesurfer's Attempt To Soar Through The Air Ends In Painful Crash - Yahoo",
+      "snippet": "- Kitesurfer's Attempt To Soar Through The Air Ends In Painful Crash Yahoo",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOcVluQ2dEUXUzbG5fcG9HaHNtMklHckR6aExGTXE4YlFOcjRQVzJSa3pSYzNDYnJVYjg0X1VWNVQ3VGk0NExaM1hweWI2VHYzV29PVks4bVdJZWh2LWRvN0ZndEN3dC1JUFZyTUdPX3NkaEx0SFNBbnNlMkVYOHVDdzJyWmg4OGQtVXY5al9qRUM?oc=5",
+      "date": "2026-12-14T14:00:38.000Z",
+      "tags": [
+        "kite"
+      ]
+    },
     {
       "id": "07dc187087e3",
       "source": "iksurfmag",
@@ -35,15 +160,16 @@
       ]
     },
     {
-      "id": "7ac7c8cc4a7a",
-      "source": "google_surf",
-      "source_name": "Google News: Surfing",
-      "title": "Watch Surfing Live - Kayo Sports",
-      "snippet": "Watch Surfing Live Kayo Sports",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPN3lwZGVmay1kX3Q4dFlCOXFWT09iMmRzREpfa0dqdzZNdUl2cE1XdHhJamI4Um41OVJudVVEYkhuWXliUnExMzhLdmVtT1YzS1hFQk9WakZwMUpYbTBFdTRCaG0wOElDbnYzX1ZoTm9GQ2xGVmJ2SzhCVU1tb040Qjlkd2NaQnpKTHVqaFJkVHA2bkZRMzlGRUZzN0U?oc=5",
-      "date": "2026-12-14T05:09:20.000Z",
+      "id": "f75641fe7201",
+      "source": "windsurf_uk",
+      "source_name": "Windsurf Magazine",
+      "title": "PEAHI: RIDING THE GIANTS",
+      "snippet": "PEAHI: RIDING THE GIANTS PEAHI: RIDING THE GIANTS The first monster swell of the season rolled into Maui last Monday and Tuesday, sending some serious waves in…",
+      "url": "https://www.windsurf.co.uk/peahi-riding-the-giants/",
+      "date": "2026-12-13T20:49:27.000Z",
+      "image": "https://www.windsurf.co.uk/wp-content/uploads/2026/12/peahi-riding-the-giants-800x600.jpg",
       "tags": [
-        "surf"
+        "wind"
       ]
     },
     {
@@ -83,6 +209,32 @@
       "image": "https://www.iksurfmag.com/wp-content/uploads/2026/12/maxresdefault-45.jpg",
       "tags": [
         "kite"
+      ]
+    },
+    {
+      "id": "9cd49c97a6b9",
+      "source": "windsurf_uk",
+      "source_name": "Windsurf Magazine",
+      "title": "FRESH TRACKS: ROBBY SWIFT GOES SOLO AT HO’OKIPA",
+      "snippet": "FRESH TRACKS: ROBBY SWIFT GOES SOLO AT HO'OKIPA FRESH TRACKS: ROBBY SWIFT GOES SOLO AT HO’OKIPA Ho’okipa all to yourself…well that is almost unheard of…Althoug…",
+      "url": "https://www.windsurf.co.uk/fresh-tracks-robby-swift-goes-solo-at-hookipa/",
+      "date": "2026-12-13T06:01:34.000Z",
+      "image": "https://www.windsurf.co.uk/wp-content/uploads/2026/12/DJI_20261210031552_0396_D-800x600.jpg",
+      "tags": [
+        "wind"
+      ]
+    },
+    {
+      "id": "1d8470d6f93b",
+      "source": "windsurf_uk",
+      "source_name": "Windsurf Magazine",
+      "title": "GEORGE GRISLEY: ULTIMATE GUIDE TO JERICOACOARA",
+      "snippet": "GEORGE GRISLEY: ULTIMATE GUIDE TO JERICOACOARA GEORGE GRISLEY: ULTIMATE GUIDE TO JERICOACOARA George Grisley has put together a comprehensive guide to one of h…",
+      "url": "https://www.windsurf.co.uk/george-grisley-ultimate-guide-to-jericoacoara/",
+      "date": "2026-12-13T04:42:27.000Z",
+      "image": "https://www.windsurf.co.uk/wp-content/uploads/2026/12/george-grisley-ultimate-guide-to-800x600.jpg",
+      "tags": [
+        "wind"
       ]
     },
     {
@@ -148,18 +300,6 @@
       ]
     },
     {
-      "id": "00b8de06798e",
-      "source": "google_surf",
-      "source_name": "Google News: Surfing",
-      "title": "Grip Strength and Paddling Force Track Points in 14 Junior Surfers - Bioengineer.org",
-      "snippet": "Grip Strength and Paddling Force Track Points in 14 Junior Surfers Bioengineer.org",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNZkwzSWRFaFk2amVIOGVhS3A4OHhvcDZiMW9RSWNjZTdCcUtWS29sRVRtUUpYNnBCMWt2ejFabzBhWm9aQ3R1eXpaZkRrUHR1UXhCTEJ3ekl2djA3c0R0OElBbW9RRnhIMHJGMTRGRlRHZXE1VkprWmpRTDFQd0JpYjZ0WEp1enlIQmtQV0lWMGJFYThnS1E?oc=5",
-      "date": "2026-12-12T06:13:42.000Z",
-      "tags": [
-        "surf"
-      ]
-    },
-    {
       "id": "0d9b63b7a454",
       "source": "google_wing",
       "source_name": "Google News: Wing Foil",
@@ -209,32 +349,6 @@
       ]
     },
     {
-      "id": "7c41114ada6f",
-      "source": "iksurfmag",
-      "source_name": "IKSURFMAG",
-      "title": "Viral hand slide?",
-      "snippet": "That feeling when time slows for a moment. The post Viral hand slide? first appeared on IKSURFMAG.",
-      "url": "https://www.iksurfmag.com/kitesurfing-news/2026/12/viral-hand-slide/",
-      "date": "2026-12-11T15:00:00.000Z",
-      "image": "https://www.iksurfmag.com/wp-content/uploads/2026/12/maxresdefault-40.jpg",
-      "tags": [
-        "kite"
-      ]
-    },
-    {
-      "id": "da4e431e9a53",
-      "source": "iksurfmag",
-      "source_name": "IKSURFMAG",
-      "title": "Tune into our latest Podcast Episode!",
-      "snippet": "Tune into the latest Duotone Podcast. The post Tune into our latest Podcast Episode! first appeared on IKSURFMAG.",
-      "url": "https://www.iksurfmag.com/kitesurfing-news/2026/12/tune-into-our-latest-podcast-episode-3/",
-      "date": "2026-12-11T12:00:00.000Z",
-      "image": "https://www.iksurfmag.com/wp-content/uploads/2026/12/maxresdefault-39.jpg",
-      "tags": [
-        "kite"
-      ]
-    },
-    {
       "id": "ddbbf74a83a7",
       "source": "google_kite",
       "source_name": "Google News: Kitesurfing",
@@ -266,114 +380,6 @@
       "snippet": "John John Shines as Savage Surf Opens 2026 Pipe Masters Yahoo Sports",
       "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNeWtvTEd5a0ljMkhad3JhNmNWTnpUejRNa2lCWnBNQUI5QmdCUm1nd0J0NjFrY0xmcG9ib2x2Q2QzeEstNk5VdXdITkJWM3VISjJvWHZTNnY0emVZOGpmWVFtdTh0VU1JQS04elhqQ2hoZHRYNVZKNGtPTzBuQk5aSEJuWjNhZGFFdTJYR1Fn?oc=5",
       "date": "2026-12-10T23:18:14.000Z",
-      "tags": [
-        "surf"
-      ]
-    },
-    {
-      "id": "47294b7fa156",
-      "source": "google_surf",
-      "source_name": "Google News: Surfing",
-      "title": "Alan Cleland Jr. Wins Mexico Surf Contest Amidst Sexual Assault Investigation in Tahiti (Video) - SURFER Magazine",
-      "snippet": "Alan Cleland Jr. Wins Mexico Surf Contest Amidst Sexual Assault Investigation in Tahiti (Video) SURFER Magazine",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQUFFZYW5sWDBzVEJLU0tfV3c4eFBzVjRFSGFLeGJ2MEV3aXBOODF1TWFLSEZoT3VmeFVkcEwxZGdKc3g3RjJlR0gwRUJ0aldrV0lLbmh1NFNiWjJtbEhXcWpUTl9uV2poLUNBVUxqdnlRdTNHbzlKMXJyTGUweXJPX2J3cEViRlNvdXBBZQ?oc=5",
-      "date": "2026-12-10T17:38:17.000Z",
-      "tags": [
-        "surf"
-      ]
-    },
-    {
-      "id": "de8ae7fa1034",
-      "source": "google_surf",
-      "source_name": "Google News: Surfing",
-      "title": "Canadian phenom Erin Brooks chasing 4th surfing tour win - CBC",
-      "snippet": "Canadian phenom Erin Brooks chasing 4th surfing tour win CBC",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQOU9NZ09CUFVaWklYakZxemxFYUN0QUI1U2haQ3pvNEQ1SUVsaEZoa2EwVEJZdWNoTm4wOERXS09pd2ZNbF9vWnd6c29pOVFlLTBPVnpHSksyT00waTdGZUl6NXpZajhtdlhCc2xVTURLR1hkOEJYcjNhMnRrT3NnMDZsaFYtMDJRYW1sVlZTb29xS0pJd0tiLS0zNndDY3lH?oc=5",
-      "date": "2026-12-10T16:58:15.000Z",
-      "tags": [
-        "surf"
-      ]
-    },
-    {
-      "id": "16bd37084a11",
-      "source": "google_surf",
-      "source_name": "Google News: Surfing",
-      "title": "Carissa Moore reflects on motherhood and her surfing comeback: “Strength and softness can coexist” - Olympics",
-      "snippet": "Carissa Moore reflects on motherhood and her surfing comeback: “Strength and softness can coexist” Olympics",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQTC1LOVg0d3N2MUkwa3FFRjc2OHVsTlJQSzdJbGMyTnkzVDRDa2VuSDlOTE4wM1RDX0haaDhJSjc3TTlRdldjeGI0cFI1c1I4ZFdtWjk0aUpjRlJ1RVduWThqcDF6RGZQbnVuaWQ2ZXVYUXVsVjQweDJfWnBPcElYU19vTF9lTTNhdEt1NnlTZGNkdWNhRjNtMmxDZmpNbFZKbVE?oc=5",
-      "date": "2026-12-10T16:11:00.000Z",
-      "tags": [
-        "surf"
-      ]
-    },
-    {
-      "id": "feac6779e49f",
-      "source": "google_surf",
-      "source_name": "Google News: Surfing",
-      "title": "Meet Brazil’s Surf Gods: Yago Dora, Gabriel Medina, and Ítalo Ferreira - Interview Magazine",
-      "snippet": "Meet Brazil’s Surf Gods: Yago Dora, Gabriel Medina, and Ítalo Ferreira Interview Magazine",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPbDhXMm53OWNtY2FYeWF3d0dlV2JXN3RtMHpQTUtFU0NtREpWdDk1a2tSeWFLNmJuM2h1RkxlSlp4WC1WR2ZjTG9VNGVqYWRqaHl2X3RPaFhwZVpuVTZLZzV5MzA2X1BhNVRxZ2NuZ0lrUmlTYkR0cnBMUnQ2VE9vMF9ma0dDYVRabFpkb0V6eTZBWmZ3T1NFUkVlYm1lMWxxUG5aaXdISHNDUDNm?oc=5",
-      "date": "2026-12-10T14:15:35.000Z",
-      "tags": [
-        "surf"
-      ]
-    },
-    {
-      "id": "411b6ac906bc",
-      "source": "google_surf",
-      "source_name": "Google News: Surfing",
-      "title": "Seven USVI surfers to compete in Josiah’s Bay Surf Classic - The Virgin Islands Daily News",
-      "snippet": "Seven USVI surfers to compete in Josiah’s Bay Surf Classic The Virgin Islands Daily News",
-      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNZjluVHJmVzlPQTJuTHB5SThJTFJGMmZ1cVZuYVJwSkViZVBwekVMRWg2U25oelZXLU1ncUJ4dERXbnd3MlFfOExQRmozRXpyTm5ESE1RLVZrRkxCeGtQcmMwRnpvb2VERXBYZzhvMU1nS1VBd1Itd0tMTUVvTkZxQjJnLUJfNy1Lejc3YVZCM2FNOXkycmpJSFlJaUowZ1FMVDZPMExfYzFMTzJfcDl2akItM3p3ZE14ZlJYQjRSVzRPdU1TMVp1T2NOMm9RUlAyNXFBZXJsQjdhOF96OTlvcmUyMXdfTkhKZWc?oc=5",
-      "date": "2026-12-10T07:00:00.000Z",
-      "tags": [
-        "surf"
-      ]
-    },
-    {
-      "id": "acc9492515dd",
-      "source": "google_surf",
-      "source_name": "Google News: Surfing",
-      "title": "Monster waves slam Hawaii as El Niño keeps hopes alive for legendary Oahu big wave competition - FOX Weather",
-      "snippet": "Monster waves slam Hawaii as El Niño keeps hopes alive for legendary Oahu big wave competition FOX Weather",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPSHlzNENiTjRUTEo2MTVYSkc4R2duNWNrWmNqdG5MR2dTaW9uZ0tJaHVGU1FWTVBlZ3pvb3FBdGh5Vnp3Vm1sUTFpT2RCckkzNDFYNmg5emk3Uy1UcHR3d1lXelZLOGpETzRJNWoxZTZmVXRkZlFjZDBybkZJbUxPeGROZTIyREdfSmdncHljSWJmcXF0Q2Q1VTdoLXdpM3J1T1pj0gGoAUFVX3lxTE9TMEpuNG16VUt5ekdmUk5ORjU3ek16QjhtbUZTWElaUnRyVW5NZnBnT3hKUXMyVTFESGt6cDAyeDhVWmVaSFZwcnBMU3I2amhlR3RiTmlJZkpCVkZiSkNDcUlDUzlHbHRtZ2lnOXhoOUpkdGs4aXRfRU5WZ1pJelVmQkphRFEydWs3SEdnMVZiOXNtNDg4RFo1aHlpQnpQLUlMTlFrZWM0eg?oc=5",
-      "date": "2026-12-10T05:31:00.000Z",
-      "tags": [
-        "surf"
-      ]
-    },
-    {
-      "id": "6aea6ef2efe0",
-      "source": "google_surf",
-      "source_name": "Google News: Surfing",
-      "title": "Pipeline Unleashed: John John Florence Returns as the World Title Showdown Begins - Adventure Magazine",
-      "snippet": "Pipeline Unleashed: John John Florence Returns as the World Title Showdown Begins Adventure Magazine",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNeF9KdDFXOEV1OVpVOExmNmJVZFYwRnJ2SHNpY1BWUERIZzNxa05oQVVlMC0ybVFSQVBFazllQVhtWGxudnZ1VjVvNG9iZVc5bmpLU25uSjZXMHZvbGpYT1ZGd0gta0wzZENONkZaQmpieS1teWdIdVljRnBZSVpqX1ZzSnNZOTJIaFg5ZUdQd1F2VklZSmpSNVk4RGNHb293T1dBcUh4elNLc0lrbmlWMngtZw?oc=5",
-      "date": "2026-12-10T03:34:56.000Z",
-      "tags": [
-        "surf"
-      ]
-    },
-    {
-      "id": "3baf57986171",
-      "source": "google_surf",
-      "source_name": "Google News: Surfing",
-      "title": "Highlights: Lexus Pipe Masters 2026 - Day 1 - World Surf League",
-      "snippet": "Highlights: Lexus Pipe Masters 2026 - Day 1 World Surf League",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOQ3JsUThTdnNuY2NXSmdkUWN2b2V4ZUtpUzVKd0NTeE1hZml1ZGVSbHJ3RVZJaE00YTdlLXBOQnNJaWtBU1dpUU5Ta04ycVlJUmhBMzlJMDZtU05fZEFSR09wLU9jaDBGVnBGOXh5MjVIeFk5Y0lBeHg0MmRIajNSNTRzVHNBdVFoMlZLZGJn?oc=5",
-      "date": "2026-12-10T02:51:00.000Z",
-      "tags": [
-        "surf"
-      ]
-    },
-    {
-      "id": "542319b15221",
-      "source": "google_surf",
-      "source_name": "Google News: Surfing",
-      "title": "Hawaii’s biggest waves in years force 120 rescues, delay Pipe Masters - AccuWeather",
-      "snippet": "Hawaii’s biggest waves in years force 120 rescues, delay Pipe Masters AccuWeather",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQb3BKZmNjU2VXSnRQUGtNWWljMUlEekFCNDdYTjdwOTRPMWNGSjB5allJdnZHVzVmUHUxOU4zS2ZFQk1hellpYTFQalhpRXg4TURaY2pObmxELVZWdU5VYTlQZ2FJSFlDQkt0bDdvRGVXOGFETVJBaGNETm00RmpxSHROVndyNURyNURQTG15emxLOUM3MXVFRHRxQVdBcDZ3OUtsV255Y3cxUk54LTV5dng4MHVta01yb19R?oc=5",
-      "date": "2026-12-09T18:07:14.000Z",
       "tags": [
         "surf"
       ]
