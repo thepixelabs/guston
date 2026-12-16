@@ -1,84 +1,100 @@
 {
-  "generated_at": "2026-12-16T08:31:21.315Z",
+  "generated_at": "2026-12-16T21:01:35.672Z",
   "source_status": {
     "iksurfmag": "ok",
     "windsurf_uk": "ok",
     "google_wing": "ok",
     "google_kite": "ok",
-    "google_surf": "ok"
+    "google_surf": "failed"
   },
   "items": [
+    {
+      "id": "ed3b6cddb2f0",
+      "source": "google_kite",
+      "source_name": "Google News: Kitesurfing",
+      "title": "I do this sport for me - Karl Maeder on his Olympic ambitions - Sail-World.com",
+      "snippet": "I do this sport for me - Karl Maeder on his Olympic ambitions Sail-World.com",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9rcFlHYXdIcHVaWWd6QW4xQ2sxY09keUhYQUZnUVc3cmM5ZWQ5RFJVZ0dyb2FFOTVUdW9UczJuOXpiMDktMWlCUDZxZ04xLU9udktaTWRHNzhqYUp4MzY4MzZ1MmlqZDJ0VHY5UTl3?oc=5",
+      "date": "2026-12-16T20:55:00.000Z",
+      "tags": [
+        "kite"
+      ]
+    },
+    {
+      "id": "0fe6c20b94d4",
+      "source": "google_kite",
+      "source_name": "Google News: Kitesurfing",
+      "title": "Karl Maeder: Swiss Formula Kite hope at Youth Worlds - Live Sail Die",
+      "snippet": "Karl Maeder: Swiss Formula Kite hope at Youth Worlds Live Sail Die",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNVkd6Qjl5bHp6UXVTckRzN3RNMkJHWWJJenllWDJsX1p0QnRTUzBteFE4UWczaHhtNlFDbWFITmpVTGVTMXdWMGVFV2h1VW5qSUVwdW9oOFNvZ0s0SlpqZnhtLTRSN1J0LVF6X2RyaGhoeU1lOWt5X1JiTUUxQlZHYktyYUpIbS1SY0E?oc=5",
+      "date": "2026-12-16T19:10:56.000Z",
+      "tags": [
+        "kite"
+      ]
+    },
+    {
+      "id": "8d5612db24b5",
+      "source": "iksurfmag",
+      "source_name": "IKSURFMAG",
+      "title": "Mystic: Don’t Forget to Buy Your Presents!",
+      "snippet": "Still have a few gifts left to sort? We’ve got you covered. Explore the Mystic Gift Guide and find something they’ll love, whether it’s for their next session…",
+      "url": "https://www.iksurfmag.com/kitesurfing-news/2026/12/mystic-dont-forget-to-buy-your-presents/",
+      "date": "2026-12-16T18:00:00.000Z",
+      "image": "https://www.iksurfmag.com/wp-content/uploads/2026/12/02-mystic-gift-guide.jpg",
+      "tags": [
+        "kite"
+      ]
+    },
+    {
+      "id": "14eb472138e6",
+      "source": "iksurfmag",
+      "source_name": "IKSURFMAG",
+      "title": "ION: The Gift Guide",
+      "snippet": "The best moments don’t come wrapped – they are found out there. We just provide the gear to go outside & make it happen. Explore our handpicked ideas for every…",
+      "url": "https://www.iksurfmag.com/kitesurfing-news/2026/12/ion-the-gift-guide/",
+      "date": "2026-12-16T15:00:00.000Z",
+      "image": "https://www.iksurfmag.com/wp-content/uploads/2026/12/04-ion-gift-guide.png",
+      "tags": [
+        "kite"
+      ]
+    },
+    {
+      "id": "1651ba51b34a",
+      "source": "iksurfmag",
+      "source_name": "IKSURFMAG",
+      "title": "Multiple Downloops on Short Lines | Ozone Reflex First Impressions",
+      "snippet": "Short lines normally mean short hang time. Not on the Reflex. Jett took Ozone’s new three-strut kite out and went from one downloop to several. The post Multip…",
+      "url": "https://www.iksurfmag.com/kitesurfing-news/2026/12/multiple-downloops-on-short-lines-ozone-reflex-first-impressions/",
+      "date": "2026-12-16T12:00:00.000Z",
+      "image": "https://www.iksurfmag.com/wp-content/uploads/2026/12/maxresdefault-55.jpg",
+      "tags": [
+        "kite"
+      ]
+    },
+    {
+      "id": "6e0433dac646",
+      "source": "iksurfmag",
+      "source_name": "IKSURFMAG",
+      "title": "From AI engineer to kitesurfer | Driven by the Escape",
+      "snippet": "Claire Lasserre works as an AI engineer in New York. She is also a new mum, and she is learning to kitesurf. She went to Ilha do Guajiru, Ceará, Brazil, to get…",
+      "url": "https://www.iksurfmag.com/kitesurfing-news/2026/12/from-ai-engineer-to-kitesurfer-driven-by-the-escape/",
+      "date": "2026-12-16T09:00:00.000Z",
+      "image": "https://www.iksurfmag.com/wp-content/uploads/2026/12/maxresdefault-54.jpg",
+      "tags": [
+        "kite"
+      ]
+    },
     {
       "id": "44c0adcdfdcb",
       "source": "windsurf_uk",
       "source_name": "Windsurf Magazine",
       "title": "VOLUME 2 WINDSURFER MAGAZINE OUT SOON!",
-      "snippet": "VOLUME 2 WINDSURFER MAGAZINE OUT SOON! VOLUME 2 WINDSURFER MAGAZINE OUT SOON! The team at Windsurfer Magazine are excited to share that Volume 2 of Windsurfer…",
+      "snippet": "VOLUME 2 WINDSURFER MAGAZINE OUT SOON! VOLUME 2 WINDSURFER MAGAZINE OUT SOON! The team at Windsurfer Magazine are excited to share the news that Volume 2 of Wi…",
       "url": "https://www.windsurf.co.uk/volume-2-windsurfer-magazine-out-soon/",
       "date": "2026-12-16T06:09:48.000Z",
       "image": "https://www.windsurf.co.uk/wp-content/uploads/2026/12/JC-Magazine-Stack-Mockup-copy-800x600.jpg",
       "tags": [
         "wind"
-      ]
-    },
-    {
-      "id": "e96a5545c053",
-      "source": "google_surf",
-      "source_name": "Google News: Surfing",
-      "title": "Winner take all: World title and Pipe alive for Picklum - https://aapnews.aap.com.au/",
-      "snippet": "Winner take all: World title and Pipe alive for Picklum https://aapnews.aap.com.au/",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxObTNSb0w4WEVFTlVsQ0NmTm5zVFBNSnFOOWFqMlBoT0s1M0NxNXNrby1OcWI0WDRvMk1lbXRqd1RYWkd1S05oVTBtQlNqOXNwWmdBRFdkS2tINHlZaEhteEhTbl9UeTFJdWZmZDRYS3VKOWNoOUtVYWxfclNXeG1Gc01LUGhSdnEz?oc=5",
-      "date": "2026-12-16T05:59:51.000Z",
-      "tags": [
-        "surf"
-      ]
-    },
-    {
-      "id": "b66d5afcb9bc",
-      "source": "google_surf",
-      "source_name": "Google News: Surfing",
-      "title": "Surfing-Picklum, Moore to battle for world title at Pipeline final - SRN News",
-      "snippet": "Surfing-Picklum, Moore to battle for world title at Pipeline final SRN News",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNTENsWFN0Y1JMZDAwMVJoYjJsUnN2QnZfZk1jeDBSeE95Vy1weTlWQ2V1ZUJSSEJURUNTY21TNjM4R3dmcVVZN2x5dlVRWmduSmxNelBxUEltNkpRLVNiSERkYkR0a0l6aGNNQ19URHlVSUxpOFp0T1ZXSHc5bERKaDhNMVM5cWNKUHM3cEVlbw?oc=5",
-      "date": "2026-12-16T05:09:10.000Z",
-      "tags": [
-        "surf"
-      ]
-    },
-    {
-      "id": "3e9a8b45f588",
-      "source": "google_surf",
-      "source_name": "Google News: Surfing",
-      "title": "El Niño delivers for SBBC season opener at El Porto - Easy Reader",
-      "snippet": "El Niño delivers for SBBC season opener at El Porto Easy Reader",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQY2F6ZDR5RHh4UTVRRjdtWHBFWEE3VXBvbGRueDlHdUVHRWVGRnh6UFFtNHlKVExoaVpNVUpNUXktc01zR0d1MDhoY2M5QkFEV0U3RXB0Tkt3TkpoTGpMZFotQVF5VUh0MnlscndYSzZvUTJPNkMxSURtNXNhTXBubi1QaW8?oc=5",
-      "date": "2026-12-16T02:31:44.000Z",
-      "tags": [
-        "surf"
-      ]
-    },
-    {
-      "id": "d80332857730",
-      "source": "google_surf",
-      "source_name": "Google News: Surfing",
-      "title": "Leihani Zoric, 14, wins two world surfing titles in two months - Northern Rivers Times",
-      "snippet": "Leihani Zoric, 14, wins two world surfing titles in two months Northern Rivers Times",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPN2Rva1NCOTViZnV5SjdJXzI5Zkd4Nm1xV084NnF2RFYwS3k5RkdzR09VQWFueGtaUkx2TnhCcUFKV0t0LVhGN0FYczJOTVZMa2gyTkpJMUkyTkFEaHFoSXUwSEdsV1JDTVkwUmdESWIzd2t0X3d0ZWtHZW5HcjVzRTBNVWVCWk9HUElDakUycDNyYUgxVE82cTY4cjVuVFJnaTJwNDRxYV9KZw?oc=5",
-      "date": "2026-12-15T23:59:49.000Z",
-      "tags": [
-        "surf"
-      ]
-    },
-    {
-      "id": "082e7ee0ac43",
-      "source": "google_surf",
-      "source_name": "Google News: Surfing",
-      "title": "Lexus Pipe Masters Gets Underway as World Title Battle Heats Up at Pipeline - Sportzhub",
-      "snippet": "Lexus Pipe Masters Gets Underway as World Title Battle Heats Up at Pipeline Sportzhub",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNTjNwSC0zSDRfX1c5Vkc4ZVdHMHVFa21qZlJJcWhSS1RkLWNfaEtKbWNUSDBjNHIyQXZRLUwtRG1HTUdhWkk2TUpZcmZLOFF2ejQ2RS1YaG5SOVRpYjlJUTMzUDl3OWpMSkozcVB4Z2RZRFpWbXQ1TEhac2dNRFNyQ216VmtFQXRWM1hGLUdLMS1MQXB1cnFraFpaSUhSUjZQRlJNaUZOcTQ1NC1TeC12M3RXdlA?oc=5",
-      "date": "2026-12-15T21:56:34.000Z",
-      "tags": [
-        "surf"
       ]
     },
     {
@@ -155,18 +171,6 @@
       "date": "2026-12-15T11:54:19.000Z",
       "tags": [
         "kite"
-      ]
-    },
-    {
-      "id": "0654a415e34f",
-      "source": "google_surf",
-      "source_name": "Google News: Surfing",
-      "title": "Japan's Next Generation Takes Centre Stage as Hainan Pro Junior Finals Are Set - World Surf League",
-      "snippet": "Japan's Next Generation Takes Centre Stage as Hainan Pro Junior Finals Are Set World Surf League",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNWUs4cDJReW54dlNNZGxzR0ctOFdKSzE3NUZUTTdxQWU1OGJMQlBXVlk2eTQwQVgtN3pDSzdtX201MTFvTUVzQUJxeEN6U3FsUGZNcTVjT2ZHaW5NdG9OODhQZzRhN3dKZ0VSWDl5S1FjcWFSN1pHcXFMeVJuanl2T0ZybHNSRmh3eDlLamxGTUZzTkdGMTNuMW1JSDRrek5Ocm9OY3BLUDBROGEyMkNqaklIYkxJQ0pPT0VIbVg4UFU?oc=5",
-      "date": "2026-12-15T11:41:50.000Z",
-      "tags": [
-        "surf"
       ]
     },
     {
@@ -258,19 +262,6 @@
       ]
     },
     {
-      "id": "b8cd2d0055c8",
-      "source": "iksurfmag",
-      "source_name": "IKSURFMAG",
-      "title": "Pass the camera, Duotone girls edition",
-      "snippet": "When the girls trip finally happens! The post Pass the camera, Duotone girls edition first appeared on IKSURFMAG.",
-      "url": "https://www.iksurfmag.com/kitesurfing-news/2026/12/pass-the-camera-duotone-girls-edition/",
-      "date": "2026-12-14T09:00:00.000Z",
-      "image": "https://www.iksurfmag.com/wp-content/uploads/2026/12/maxresdefault-47.jpg",
-      "tags": [
-        "kite"
-      ]
-    },
-    {
       "id": "f75641fe7201",
       "source": "windsurf_uk",
       "source_name": "Windsurf Magazine",
@@ -281,45 +272,6 @@
       "image": "https://www.windsurf.co.uk/wp-content/uploads/2026/12/peahi-riding-the-giants-800x600.jpg",
       "tags": [
         "wind"
-      ]
-    },
-    {
-      "id": "b6e010c0fcc7",
-      "source": "iksurfmag",
-      "source_name": "IKSURFMAG",
-      "title": "New trick #kiteboarding",
-      "snippet": "That feeling when you land a new trick tho… The post New trick #kiteboarding first appeared on IKSURFMAG.",
-      "url": "https://www.iksurfmag.com/kitesurfing-news/2026/12/new-trick-kiteboarding/",
-      "date": "2026-12-13T15:30:00.000Z",
-      "image": "https://www.iksurfmag.com/wp-content/uploads/2026/12/maxresdefault-46.jpg",
-      "tags": [
-        "kite"
-      ]
-    },
-    {
-      "id": "4031384759d3",
-      "source": "iksurfmag",
-      "source_name": "IKSURFMAG",
-      "title": "Are you ready for winter?",
-      "snippet": "The cold doesn’t have to slow you down – the latest arrivals in neoprene accessories will keep you warm so you can stay warm on the water all winter long. Here…",
-      "url": "https://www.iksurfmag.com/kitesurfing-news/2026/12/are-you-ready-for-winter/",
-      "date": "2026-12-13T12:00:00.000Z",
-      "image": "https://www.iksurfmag.com/wp-content/uploads/2026/12/maxresdefault-44.jpg",
-      "tags": [
-        "kite"
-      ]
-    },
-    {
-      "id": "1f7d2f70ffec",
-      "source": "iksurfmag",
-      "source_name": "IKSURFMAG",
-      "title": "My kind of Art",
-      "snippet": "Hannah just doing Hannah things… The post My kind of Art first appeared on IKSURFMAG.",
-      "url": "https://www.iksurfmag.com/kitesurfing-news/2026/12/my-kind-of-art/",
-      "date": "2026-12-13T09:00:00.000Z",
-      "image": "https://www.iksurfmag.com/wp-content/uploads/2026/12/maxresdefault-45.jpg",
-      "tags": [
-        "kite"
       ]
     },
     {
@@ -349,39 +301,89 @@
       ]
     },
     {
-      "id": "8a561704373f",
-      "source": "google_surf",
-      "source_name": "Google News: Surfing",
-      "title": "How Kai went from sudden paralysis to world champ shredder - ABC News & Headlines – Australian Broadcasting Corporation",
-      "snippet": "How Kai went from sudden paralysis to world champ shredder ABC News & Headlines – Australian Broadcasting Corporation",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQOVNQRGJ4cGxfaV9GbUlBMVl6S0RVRTYzWjhMV2tfdUQtWWJCT29LUTkzV2oyMktDQnQ2b3NmemE2WlFkYzVaRUo3OHdWU0gxbzBQa0cxTDFlR1B6NS1rTGxlbzBycWtjQXotWVpNdTVuc25UaHg2LVpiVU9mRDc1LTdnWXI4QQ?oc=5",
-      "date": "2026-12-13T03:08:16.000Z",
+      "id": "0d9b63b7a454",
+      "source": "google_wing",
+      "source_name": "Google News: Wing Foil",
+      "title": "Red Wings' losing streak continues as Rangers foil comeback, 5-4 (OT) - The Detroit News",
+      "snippet": "Red Wings' losing streak continues as Rangers foil comeback, 5-4 (OT) The Detroit News",
+      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNMVpXVVlhMXpiajJBVC1STjdqWFEzakROcmZ0WUFwOWE4VXRBN2M0UVo4eFl1LTNPNUlDdlhBUzN1dUFVRVQ2YUhLZG14Rzd1U09semt1ZDhGRVlFMVM1ZVF5Q2FKN0tNUDB4WmpndUd6UFNNWThzeDhVeS1pb1Q3WHpIZUdpZTFmRzQ0M0l3SmMzbVZ4NWRMamdOd0I4a3IxYXdncGVSS1RHVDkxVWNfbkpvQ0duTkNvU2RObEZRaUd4TFBvckphZGIzaTRjcHptbjdhemJPaUQyWjNzR2Z4MA?oc=5",
+      "date": "2026-12-12T04:19:00.000Z",
       "tags": [
-        "surf"
+        "wing"
       ]
     },
     {
-      "id": "e790f8de79b3",
-      "source": "google_surf",
-      "source_name": "Google News: Surfing",
-      "title": "Canada’s Erin Brooks reveals devastating cost of chasing title on World Surf League’s Championship Tour - BeachGrit.com",
-      "snippet": "Canada’s Erin Brooks reveals devastating cost of chasing title on World Surf League’s Championship Tour BeachGrit.com",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQaS1ac0ZGaFVTZUpvajdzZWR5OFZxREJWTWw2YWk5X2Vlb0poNWJSNmpPa3JRUGFQbURIeFVWZGpDOW9FRnJOdXVudWp1ZlNMYmpOSHJLTTlHeWJDT1hNRXo5RWpSUDhRaHlVc09La05sSG9nSkxmZWUxQW1VVFZHNEg3dEVLRTFuUF9YenlKbHA3SEhGR2xOczNvNm5vUzhVcllTZ0JxX0M1REZIMUxPU3JOcGVISml0b1ZFaTlBWWkwalNlX2VrbXMycjA?oc=5",
-      "date": "2026-12-12T17:33:38.000Z",
+      "id": "df3ac0aa6f7a",
+      "source": "google_kite",
+      "source_name": "Google News: Kitesurfing",
+      "title": "Former Davis man dies in kiteboarding mishap - The Davis Enterprise",
+      "snippet": "Former Davis man dies in kiteboarding mishap The Davis Enterprise",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQT3JFZUNHa3Vud2ZvYk90QWlLV2taVVVmUlpZd3Vaa1RZclZwY285bDBPLThHZlllRUFvNkU2YTlTTHlsQjNpYVQydDVHNnd6NTI2Z1lxQWtqanFGVEdqS1NIcksyUkZaSkVaTEN3TEJhYjU2NE5UVTRHOEowTnN1TDl1WWdTRWZ6aHhwa2F2bjU2SWo0Szk1cGNWVm5yZzZlb2ZXRzdRdmxCUmZWVWFZRW5DMUdiUWY3dW5pUFZoQ3p0X2pJLThTUXo1Zw?oc=5",
+      "date": "2026-12-11T19:55:00.000Z",
       "tags": [
-        "surf"
+        "kite"
       ]
     },
     {
-      "id": "70287b724611",
-      "source": "google_surf",
-      "source_name": "Google News: Surfing",
-      "title": "Hainan Corona Cero Pro Delivers Full Day of Action as QS 6000 Competition Begins - World Surf League",
-      "snippet": "Hainan Corona Cero Pro Delivers Full Day of Action as QS 6000 Competition Begins World Surf League",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNellsYWNOREpwc3d2Q1Q4c1dDTHRqYWVvWEV2dUFDUTdlWGR6N2swdmNnNjFFX0NfUDhkLVYzMExGSzNFa0h3ZktrT0Rockk0RmFZZzRqLVg0YnM3ZjFmdkVqOGpCckVCT2JxQ2ptNS1SVXNQQklNS3I2bDdRTWMyUkM3dVJabEdrSVRUaUZRbXJGTVY1Yi1NeEFEVHZ5YkhxY3NObEgzUFlvMUJhVnBjSHlVWW1MRzl3V2FKd0p1dV9SNXM?oc=5",
-      "date": "2026-12-12T10:16:23.000Z",
+      "id": "ddbbf74a83a7",
+      "source": "google_kite",
+      "source_name": "Google News: Kitesurfing",
+      "title": "Kish Hosts Kiteboarding Championships - Photo news - Tasnim News Agency - Tasnim",
+      "snippet": "Kish Hosts Kiteboarding Championships - Photo news - Tasnim News Agency Tasnim",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPVjl3S3otMkxyc3JFV0VpNmRzUmxTanhUT09QZldGdnhKTVZ6VnlsaWJBaDREUGNzaEdrYks4OTAtbk9qRS0wRlVGTGs5OWt6WmxyZFRGdjd5RjR4N01LUER5dy1uZ2d3YVM5ZUpNbDB3WC03TmRUM0UxWmJTNnlzMTFrdDB1VHppdjR3R0IyeFpORGkzTHc?oc=5",
+      "date": "2026-12-11T11:56:31.000Z",
       "tags": [
-        "surf"
+        "kite"
+      ]
+    },
+    {
+      "id": "a52cc2ddbb24",
+      "source": "google_kite",
+      "source_name": "Google News: Kitesurfing",
+      "title": "In Pictures: Kish Island hosts national kiteboarding championships - PressTV",
+      "snippet": "In Pictures: Kish Island hosts national kiteboarding championships PressTV",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOMTRpMTBZaDBMa1QtdzZkSUUwSTJjVjVKLVJacThhdWdkTno2SnBqblB3SzZ3Z2lvXzU4TkpEYWptbmdjanVjOUNCRjdDcU1pZndWRHdJaERpMzJFdS1EU2FUR1o4Z0ZMZ2R4YkVuYU9SNDRVYWR3T0hfeTlQaVFDbmZPR1VDQ2t3THBmaExfOGtrWERnSm1wdUFFUTlHRENUUVhibW5mWHVXM1RaSi0tSHM5Rjd2SkhLOFI1VjEzTjFQY3VnRHU2dlhKVEFsU3Z4UWR4MQ?oc=5",
+      "date": "2026-12-10T07:14:06.000Z",
+      "tags": [
+        "kite"
+      ]
+    },
+    {
+      "id": "3056ecde6e14",
+      "source": "windsurf_uk",
+      "source_name": "Windsurf Magazine",
+      "title": "MARC PARE: SIMMER EQUIPMENT SET UP",
+      "snippet": "MARC PARE: SIMMER EQUIPMENT SET UP MARC PARE: SIMMER EQUIPMENT SET UP Ben Proffitt from Windsurfing TV caught up with two-time world champion Marc Paré in Chil…",
+      "url": "https://www.windsurf.co.uk/marc-pare-simmer-equipment-set-up/",
+      "date": "2026-12-09T17:46:59.000Z",
+      "image": "https://www.windsurf.co.uk/wp-content/uploads/2026/12/marc-pare-simmer-equipment-set-u-800x600.jpg",
+      "tags": [
+        "wind"
+      ]
+    },
+    {
+      "id": "7c748ef84ada",
+      "source": "windsurf_uk",
+      "source_name": "Windsurf Magazine",
+      "title": "TICKETS ON SALE NOW FOR THE 2027 RYA DINGHY AND WATERSPORTS SHOW!",
+      "snippet": "TICKETS ON SALE NOW FOR THE 2027 RYA DINGHY AND WATERSPORTS SHOW! TICKETS ON SALE NOW FOR THE 2027 RYA DINGHY AND WATERSPORTS SHOW! The countdown is on! The RY…",
+      "url": "https://www.windsurf.co.uk/tickets-on-sale-now-for-the-2027-rya-dinghy-and-watersports-show/",
+      "date": "2026-12-09T01:55:57.000Z",
+      "image": "https://www.windsurf.co.uk/wp-content/uploads/2025/11/494074913_1273808138080730_3276083044323021115_n-800x600.jpg",
+      "tags": [
+        "wind"
+      ]
+    },
+    {
+      "id": "a09c6076a636",
+      "source": "google_kite",
+      "source_name": "Google News: Kitesurfing",
+      "title": "Wimbledon Runner-Up Eugenie Bouchard Takes on Kitesurfing in Bikini - 조선일보",
+      "snippet": "Wimbledon Runner-Up Eugenie Bouchard Takes on Kitesurfing in Bikini 조선일보",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOYlZzWl85eFBPa0lxN2U2YlNxZkFaeDNuem9LeUtlc1ZRMkczaEFTd043eW9QQTlPazBvRHJKNWtPMlh4OVJjX0xFcFZQSkpFNEdkSHppWWMzS3NVWVM4eE56RFBobFZHNFhvX0tNSjdZbjZEUy1RT0VrY29aNXVwYWppWnlRQQ?oc=5",
+      "date": "2026-12-08T16:46:07.000Z",
+      "tags": [
+        "kite"
       ]
     }
   ]
