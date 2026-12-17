@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T05:49:23.626Z",
+  "generated_at": "2026-12-17T12:59:19.309Z",
   "source_status": {
     "iksurfmag": "ok",
     "windsurf_uk": "ok",
@@ -9,25 +9,38 @@
   },
   "items": [
     {
-      "id": "044e5b4db62b",
+      "id": "d3eb7bc5c547",
       "source": "google_surf",
       "source_name": "Google News: Surfing",
-      "title": "New breaks with less cuts on World Surf League tour - Eastern Riverina Chronicle",
-      "snippet": "New breaks with less cuts on World Surf League tour Eastern Riverina Chronicle",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPM293dXNCM1FhY1BjSm5Bb3Q1T2U0dlFWR1h4RUZ6cTU0UWVSb1RhMEh5UHF4bHlHQ2ZYb2JuRWFfMEF1aGpUVkZPdG9vY3dTd1hSdzBuSFNnd18tR2k3NUNXT3M4OVNkc2x1NkxPeExZbERTQmNWVU9tSlI4OXJ5NnZ3emhnbU9ydGgwRHkzNmNGYlMwWUZJM2hDZ2ctdV9GWEREejNHVmVzYmowbWpj?oc=5",
-      "date": "2026-12-17T04:55:10.000Z",
+      "title": "World Surf League Announces 2027 Championship Tour Schedule - Surf News Network",
+      "snippet": "World Surf League Announces 2027 Championship Tour Schedule Surf News Network",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPM25wQzBZS2ZxQWpMUS1wWjRVSXF4MkVXVGc1ckxrY2dmNUxGRURUcXF5UVJQWjBGOU5Rb1JDWnM1akpQOVV6U3UzWVdtYy1XWkU2Tlp3eW5IbGdnNGZDdWJGWTk2OWVQSU1sYnpVekRDRm1ld2hnQzg4S1dxamd3bUp5bHpaSUxkZ3dpb2Q0d09sV09SNmZ3?oc=5",
+      "date": "2026-12-17T11:40:03.000Z",
       "tags": [
         "surf"
       ]
     },
     {
-      "id": "51b02e29009a",
+      "id": "c6fc27618e6d",
+      "source": "iksurfmag",
+      "source_name": "IKSURFMAG",
+      "title": "Short-Line Megaloop on the Ozone Reflex | Jett",
+      "snippet": "Short lines bring the kite lower and the loop harder. Jett sends a megaloop on the Reflex, Ozone’s new three-strut performance freeride kite. The post Short-Li…",
+      "url": "https://www.iksurfmag.com/kitesurfing-news/2026/12/short-line-megaloop-on-the-ozone-reflex-jett/",
+      "date": "2026-12-17T09:00:00.000Z",
+      "image": "https://www.iksurfmag.com/wp-content/uploads/2026/12/maxresdefault-56.jpg",
+      "tags": [
+        "kite"
+      ]
+    },
+    {
+      "id": "0ee09f52efe4",
       "source": "google_surf",
       "source_name": "Google News: Surfing",
-      "title": "World Surf League Announces 2027 Championship Tour Schedule - Surfing Victoria",
-      "snippet": "World Surf League Announces 2027 Championship Tour Schedule Surfing Victoria",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPYWFVQm9tMGNiQ0lYUFFOSlFjRHA3X3RMYTRlMnZwZ1lsRXhjb0NaNE9VVXQ1WFBXU2xFYmh3QWJaaW05QUpkbkNZekZVZko3UDNzUHBPU0dkaFVpQ1dIbUZRakJVLUE0OC1xZW9VYmdQeVhub3AzamN4QmsyaVYzalppVEgwc0FWUktn?oc=5",
-      "date": "2026-12-17T02:43:09.000Z",
+      "title": "Council Approves San Clemente as Host of 2027 World SUP and Paddleboard Championships - picketfencemedia.com",
+      "snippet": "Council Approves San Clemente as Host of 2027 World SUP and Paddleboard Championships picketfencemedia.com",
+      "url": "https://news.google.com/rss/articles/CBMioAJBVV95cUxNNnBlY01FZndyS2FWS09hZnJMUnUyWXVBYnVaYWNUX2hJQUsxei1RdkcwVjFTQ0p4RFo4Y2NVc3VPQWhoQXk4cjdoVlBUSlpKNm8wZXZaYVRud2dQQ1RpYnZYdVN5SUhuNnBCX2pmMmpIMnpYZXVFNHhuc1dpbE9XaWhXWGtETF9RbE5NNDJrOHJfWE1rZVJaX0dhUm5KdzFhSmVTSXh3dnBNRjEyWGxia1lYNnJhOUlmeEZvREZjdWczTDlqQ0pKbi1tTTFjNi1nQ0pPelhralR1c0ltS2p1UGtTTExJTXI5NUpJcmx2X0ZSRlBqaDFPTkQ5emVxclFjLU52SlN2dGRFdUNyUzFDcEpNeGx0djVrcTlERTEtcWg?oc=5",
+      "date": "2026-12-17T08:15:00.000Z",
       "tags": [
         "surf"
       ]
@@ -42,18 +55,6 @@
       "date": "2026-12-16T20:58:39.000Z",
       "tags": [
         "surf"
-      ]
-    },
-    {
-      "id": "ed3b6cddb2f0",
-      "source": "google_kite",
-      "source_name": "Google News: Kitesurfing",
-      "title": "I do this sport for me - Karl Maeder on his Olympic ambitions - Sail-World.com",
-      "snippet": "I do this sport for me - Karl Maeder on his Olympic ambitions Sail-World.com",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9rcFlHYXdIcHVaWWd6QW4xQ2sxY09keUhYQUZnUVc3cmM5ZWQ5RFJVZ0dyb2FFOTVUdW9UczJuOXpiMDktMWlCUDZxZ04xLU9udktaTWRHNzhqYUp4MzY4MzZ1MmlqZDJ0VHY5UTl3?oc=5",
-      "date": "2026-12-16T20:55:00.000Z",
-      "tags": [
-        "kite"
       ]
     },
     {
@@ -231,18 +232,6 @@
       ]
     },
     {
-      "id": "ff6308e2ef62",
-      "source": "google_kite",
-      "source_name": "Google News: Kitesurfing",
-      "title": "- Kitesurfing Session Takes A Frightening Turn After Two Riders Collide - Yahoo",
-      "snippet": "- Kitesurfing Session Takes A Frightening Turn After Two Riders Collide Yahoo",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPNm5EUTU5UlVCcW8yTklEbXRHQ1pkMy1pWUFoQXV0U01wNDk5X3VJaWh0ZnpESWJLZlJQLVlCRlpiV2V0dUZPVmJiQVlxajRiMTJWM3pad2FKUEZoWDFGNnNnNy1LWFpDOHNneDlzVGhNZWI3Mm5vZlotQmJqRTFFeEllUVM2alZTZlJIQ2ZlRW9BTkFwNUNOc0ZpMW0?oc=5",
-      "date": "2026-12-15T16:01:13.000Z",
-      "tags": [
-        "kite"
-      ]
-    },
-    {
       "id": "355ac877bcdb",
       "source": "windsurf_uk",
       "source_name": "Windsurf Magazine",
@@ -378,6 +367,19 @@
       "image": "https://www.iksurfmag.com/wp-content/uploads/2026/12/maxresdefault-49.jpg",
       "tags": [
         "kite"
+      ]
+    },
+    {
+      "id": "f75641fe7201",
+      "source": "windsurf_uk",
+      "source_name": "Windsurf Magazine",
+      "title": "PEAHI: RIDING THE GIANTS",
+      "snippet": "PEAHI: RIDING THE GIANTS PEAHI: RIDING THE GIANTS The first monster swell of the season rolled into Maui last Monday and Tuesday, sending some serious waves in…",
+      "url": "https://www.windsurf.co.uk/peahi-riding-the-giants/",
+      "date": "2026-12-13T20:49:27.000Z",
+      "image": "https://www.windsurf.co.uk/wp-content/uploads/2026/12/peahi-riding-the-giants-800x600.jpg",
+      "tags": [
+        "wind"
       ]
     }
   ]
