@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T12:59:19.309Z",
+  "generated_at": "2026-12-17T22:02:42.177Z",
   "source_status": {
     "iksurfmag": "ok",
     "windsurf_uk": "ok",
@@ -8,6 +8,82 @@
     "google_surf": "ok"
   },
   "items": [
+    {
+      "id": "8b4526e8f87d",
+      "source": "google_surf",
+      "source_name": "Google News: Surfing",
+      "title": "World Surf League Sets 13 Stops for 2027 Championship Tour - Peradaban.id",
+      "snippet": "World Surf League Sets 13 Stops for 2027 Championship Tour Peradaban.id",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5HekZBUGdEVkJvYl9DTlNseGpGQ3pfalI5ZmVDN1hZX2hmcnBzWllwT2MwWWlrWkxPUW8yLXpzaUFnSnEzdDhCd3hYN3ZrX3ltS3l4M2dGc3Y3d0RLR1ZvVA?oc=5",
+      "date": "2026-12-17T18:45:00.000Z",
+      "tags": [
+        "surf"
+      ]
+    },
+    {
+      "id": "21db64a1ab6f",
+      "source": "google_kite",
+      "source_name": "Google News: Kitesurfing",
+      "title": "GKA launches new Freestyle format for 2027 and announces new season calendar - Sail-World.com",
+      "snippet": "GKA launches new Freestyle format for 2027 and announces new season calendar Sail-World.com",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNSTd0Tkdsd000MURoNFR1SEJucGNzZnVCSm51anc2al9UNms4bnc5dVBtYVhHMGdFUkJGdW1QYjNSd08yYkptTEt2QzNQRWlVdUFNajY1cF9QZVk1Zk5RMmM4WDFKVXVkcl9NS1JReHRGOFBQMThfSVRaUUdkNmEwb0JBVXY4RnozM2szSG5MbEY1QQ?oc=5",
+      "date": "2026-12-17T18:37:00.000Z",
+      "tags": [
+        "kite"
+      ]
+    },
+    {
+      "id": "a6a1df114681",
+      "source": "iksurfmag",
+      "source_name": "IKSURFMAG",
+      "title": "Front 1080 tindy grab",
+      "snippet": "Mountain freestyle mode, bluebird days never looked so good! The post Front 1080 tindy grab first appeared on IKSURF.",
+      "url": "https://www.iksurfmag.com/kitesurfing-news/2026/12/front-1080-tindy-grab/",
+      "date": "2026-12-17T18:00:00.000Z",
+      "image": "https://www.iksurfmag.com/wp-content/uploads/2026/12/maxresdefault-59.jpg",
+      "tags": [
+        "kite"
+      ]
+    },
+    {
+      "id": "9690181256c8",
+      "source": "iksurfmag",
+      "source_name": "IKSURFMAG",
+      "title": "There is always time to go fly",
+      "snippet": "Spending the holidays in aeroplane mode? Paula is! The post There is always time to go fly first appeared on IKSURF.",
+      "url": "https://www.iksurfmag.com/kitesurfing-news/2026/12/there-is-always-time-to-go-fly/",
+      "date": "2026-12-17T15:00:00.000Z",
+      "image": "https://www.iksurfmag.com/wp-content/uploads/2026/12/maxresdefault-58.jpg",
+      "tags": [
+        "kite"
+      ]
+    },
+    {
+      "id": "dbba66ef8c22",
+      "source": "windsurf_uk",
+      "source_name": "Windsurf Magazine",
+      "title": "ONE OF THOSE DAYS!",
+      "snippet": "ONE OF THOSE DAYS! ONE OF THOSE DAYS! Every now and then the stars line up for a mega session. Boards get strapped down late at night. Riders make the drive. (…",
+      "url": "https://www.windsurf.co.uk/one-of-those-days/",
+      "date": "2026-12-17T13:06:00.000Z",
+      "image": "https://www.windsurf.co.uk/wp-content/uploads/2026/04/D3A3741-800x600.jpg",
+      "tags": [
+        "wind"
+      ]
+    },
+    {
+      "id": "abd67e730d18",
+      "source": "iksurfmag",
+      "source_name": "IKSURFMAG",
+      "title": "Dancing, but make it kiteboarding.",
+      "snippet": "The beauty of kiteboarding The post Dancing, but make it kiteboarding. first appeared on IKSURF.",
+      "url": "https://www.iksurfmag.com/kitesurfing-news/2026/12/dancing-but-make-it-kiteboarding/",
+      "date": "2026-12-17T12:00:00.000Z",
+      "image": "https://www.iksurfmag.com/wp-content/uploads/2026/12/maxresdefault-57.jpg",
+      "tags": [
+        "kite"
+      ]
+    },
     {
       "id": "d3eb7bc5c547",
       "source": "google_surf",
@@ -223,7 +299,7 @@
       "source": "iksurfmag",
       "source_name": "IKSURFMAG",
       "title": "Railey to blind",
-      "snippet": "Fresh snow in the mountains calls for some freestyle! The post Railey to blind first appeared on IKSURFMAG.",
+      "snippet": "Fresh snow in the mountains calls for some freestyle! The post Railey to blind first appeared on IKSURF.",
       "url": "https://www.iksurfmag.com/kitesurfing-news/2026/12/railey-to-blind/",
       "date": "2026-12-15T18:00:00.000Z",
       "image": "https://www.iksurfmag.com/wp-content/uploads/2026/12/maxresdefault-53.jpg",
@@ -253,19 +329,6 @@
       "url": "https://www.iksurfmag.com/kitesurfing-news/2026/12/why-jett-travels-with-one-kite-model-ozone-reflex/",
       "date": "2026-12-15T15:00:00.000Z",
       "image": "https://www.iksurfmag.com/wp-content/uploads/2026/12/maxresdefault-52.jpg",
-      "tags": [
-        "kite"
-      ]
-    },
-    {
-      "id": "0066825450ab",
-      "source": "iksurfmag",
-      "source_name": "IKSURFMAG",
-      "title": "BTS from the girls kite trip",
-      "snippet": "This girls trip looks like so much fun! The post BTS from the girls kite trip first appeared on IKSURFMAG.",
-      "url": "https://www.iksurfmag.com/kitesurfing-news/2026/12/bts-from-the-girls-kite-trip/",
-      "date": "2026-12-15T12:00:00.000Z",
-      "image": "https://www.iksurfmag.com/wp-content/uploads/2026/12/maxresdefault-51.jpg",
       "tags": [
         "kite"
       ]
@@ -308,19 +371,6 @@
       ]
     },
     {
-      "id": "55377a8a03ee",
-      "source": "iksurfmag",
-      "source_name": "IKSURFMAG",
-      "title": "Driven by the Escape | The Story of Claire Lasserre",
-      "snippet": "Claire Lasserre works as an AI engineer in New York. She is also a new mum, and she is learning to kitesurf. She went to Ilha do Guajiru, Ceará, Brazil, to get…",
-      "url": "https://www.iksurfmag.com/kitesurfing-news/2026/12/driven-by-the-escape-the-story-of-claire-lasserre/",
-      "date": "2026-12-15T09:00:00.000Z",
-      "image": "https://www.iksurfmag.com/wp-content/uploads/2026/12/maxresdefault-50.jpg",
-      "tags": [
-        "kite"
-      ]
-    },
-    {
       "id": "d7e8c6e52096",
       "source": "google_wing",
       "source_name": "Google News: Wing Foil",
@@ -330,56 +380,6 @@
       "date": "2026-12-15T01:08:51.000Z",
       "tags": [
         "wing"
-      ]
-    },
-    {
-      "id": "1472c9a1f633",
-      "source": "google_kite",
-      "source_name": "Google News: Kitesurfing",
-      "title": "Club Med to Debut First-Ever Kitesurfing School at New Morocco Resort - Travel Market Report",
-      "snippet": "Club Med to Debut First-Ever Kitesurfing School at New Morocco Resort Travel Market Report",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOM3pjdmdURFhBM1hfN1NtWGZfSHU4aDRvOVhoR1V1U3I4NVVISmx3cnc4TE1GenM2Nkxqb20xYndSVFE1RkZ3SDYtMi1WWlVuMGxmbEluc2dSVmV5X1B2UnB0RTBaa25UcjR6MHgyYzdrLXdXUDRFUV9fV19fak16OXhUQ2Ftbm04Z19SSzJqNjFTbUZmRXN1aEF5MDM5LU9vLVlhSXYxdS1XMThfaDFmcmN3cjFGdi1YWHB5UUxVU1h6VUdJQ3V1Vk9kcUZCdw?oc=5",
-      "date": "2026-12-15T00:22:43.000Z",
-      "tags": [
-        "kite"
-      ]
-    },
-    {
-      "id": "0d4a449cdfc5",
-      "source": "google_kite",
-      "source_name": "Google News: Kitesurfing",
-      "title": "Youth Sailing World Championships Day 1 - Sailweb",
-      "snippet": "Youth Sailing World Championships Day 1 Sailweb",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQNzlXb2Y5dGRhd2xYLUI4RElSYzlfcktpTFppdFYteER6eUVjWVdxdXRKSE05VDF0X01nb3V0QzM1ZEpZQ1pfLUptMDNhazhSOWlsanBOeGRnZ1ozMFl4ZEhXQVM5dXRSVzViaVVCM0hlNHVjT0pPUDhWVm1YVVM3V29PWQ?oc=5",
-      "date": "2026-12-14T23:36:26.000Z",
-      "tags": [
-        "kite"
-      ]
-    },
-    {
-      "id": "9ab66b65592c",
-      "source": "iksurfmag",
-      "source_name": "IKSURFMAG",
-      "title": "This trip was something else ‍",
-      "snippet": "Blue water, sunny skies and all your friends in one place The post This trip was something else ‍ first appeared on IKSURFMAG.",
-      "url": "https://www.iksurfmag.com/kitesurfing-news/2026/12/this-trip-was-something-else/",
-      "date": "2026-12-14T18:00:00.000Z",
-      "image": "https://www.iksurfmag.com/wp-content/uploads/2026/12/maxresdefault-49.jpg",
-      "tags": [
-        "kite"
-      ]
-    },
-    {
-      "id": "f75641fe7201",
-      "source": "windsurf_uk",
-      "source_name": "Windsurf Magazine",
-      "title": "PEAHI: RIDING THE GIANTS",
-      "snippet": "PEAHI: RIDING THE GIANTS PEAHI: RIDING THE GIANTS The first monster swell of the season rolled into Maui last Monday and Tuesday, sending some serious waves in…",
-      "url": "https://www.windsurf.co.uk/peahi-riding-the-giants/",
-      "date": "2026-12-13T20:49:27.000Z",
-      "image": "https://www.windsurf.co.uk/wp-content/uploads/2026/12/peahi-riding-the-giants-800x600.jpg",
-      "tags": [
-        "wind"
       ]
     }
   ]
