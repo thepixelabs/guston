@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T22:02:42.177Z",
+  "generated_at": "2026-12-18T05:18:57.869Z",
   "source_status": {
     "iksurfmag": "ok",
     "windsurf_uk": "ok",
@@ -9,13 +9,37 @@
   },
   "items": [
     {
-      "id": "8b4526e8f87d",
+      "id": "4c743315ba75",
       "source": "google_surf",
       "source_name": "Google News: Surfing",
-      "title": "World Surf League Sets 13 Stops for 2027 Championship Tour - Peradaban.id",
-      "snippet": "World Surf League Sets 13 Stops for 2027 Championship Tour Peradaban.id",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5HekZBUGdEVkJvYl9DTlNseGpGQ3pfalI5ZmVDN1hZX2hmcnBzWllwT2MwWWlrWkxPUW8yLXpzaUFnSnEzdDhCd3hYN3ZrX3ltS3l4M2dGc3Y3d0RLR1ZvVA?oc=5",
-      "date": "2026-12-17T18:45:00.000Z",
+      "title": "The Eddie: Hawaii's Rare Surf Competition Held Only 11 Times Requires 40-Foot Waves - Yahoo Sports",
+      "snippet": "The Eddie: Hawaii's Rare Surf Competition Held Only 11 Times Requires 40-Foot Waves Yahoo Sports",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNMndRdFZqSUxhaXdudy1QQWJiN0ZRbUI1RTQ4cnQ3ZndSYkF4Y2tfN0tMT0Nxa1kwT284NGlsNHpIQ1JrMWpGaFB2U29HbFJMZnRZa2lsMmkxb2dkYXBXZWx1aGV3Q3RBOG13aUZXUVFIY0xCQjFQOTdSTGFXRnlLblI1RVFMamliM2NJcW8zdGszRlhMeVVj?oc=5",
+      "date": "2026-12-18T01:58:00.000Z",
+      "tags": [
+        "surf"
+      ]
+    },
+    {
+      "id": "107875c5527f",
+      "source": "google_kite",
+      "source_name": "Google News: Kitesurfing",
+      "title": "GKA launches new Freestyle format - Mysailing",
+      "snippet": "GKA launches new Freestyle format Mysailing",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9kVWpaRUgwR0gxSDF1WVZhSDNHYWs1RTNCVUdMZ2ZUZjYxNVVuTUNlX2VDRzQ0alRiUlNSSm53cEZqM2ZVTmhkNHNXV1RjcGI2WFEtaHBrWS1BQlBPTU4tZkJVd3BhWnRaUEMtc3JXVzQ?oc=5",
+      "date": "2026-12-18T00:18:03.000Z",
+      "tags": [
+        "kite"
+      ]
+    },
+    {
+      "id": "a3f279a1d126",
+      "source": "google_surf",
+      "source_name": "Google News: Surfing",
+      "title": "World Surf League Snuffs J-Bay Again, But the Challenger Series Could Fill the Void - The Inertia",
+      "snippet": "World Surf League Snuffs J-Bay Again, But the Challenger Series Could Fill the Void The Inertia",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOM1V1cktUc200RkpyUWxWY3NpVENzQkl4Ti1PVGpUS1Z1Z3RlUU1Rd1pzQS1UTkpXZ042SXhiVFNIWkZKVllxdi03MWltR2kyYkZ0YXFYN0I0OGd1aEZvOWV4MHhiVlpBU3d0R2s1MC1tYUdxTDdMOFhaTXdpWGxSNGN1MWZqY0xMSEFMbC10TkJrNm54cWc?oc=5",
+      "date": "2026-12-17T23:07:28.000Z",
       "tags": [
         "surf"
       ]
@@ -122,6 +146,18 @@
       ]
     },
     {
+      "id": "d74ed8803dd9",
+      "source": "google_surf",
+      "source_name": "Google News: Surfing",
+      "title": "‘Most iconic world title in history’: Aussie vs legend in perfect finale - Nine.com.au",
+      "snippet": "‘Most iconic world title in history’: Aussie vs legend in perfect finale Nine.com.au",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPSVhHY2RsT1NEV0hOTXpTSnR5QWFWU0R2Z0NGM1RPbGN1Qy1GZlBFZVFrck5hVVJ0SGZ3M0dTYS1Tell0MWtNanJCQXVRUGNtMWRPa20xQmJMQ3RMdmliWHZmdmg4VnJGbWp0enBibE16UGZGQ2ZMRWlhdWY2ck9aWHEzYWRlYjFYcTNsbmJORzVuaDJqSWFESkhid0xoSlpBVTZUNWxKSmdoMEZFYm9Jb0Z6UHliQmk4Q1A1Y3VQUEh1c0tnRlZPREFDM1c?oc=5",
+      "date": "2026-12-17T03:51:29.000Z",
+      "tags": [
+        "surf"
+      ]
+    },
+    {
       "id": "526e548f7800",
       "source": "google_surf",
       "source_name": "Google News: Surfing",
@@ -131,18 +167,6 @@
       "date": "2026-12-16T20:58:39.000Z",
       "tags": [
         "surf"
-      ]
-    },
-    {
-      "id": "0fe6c20b94d4",
-      "source": "google_kite",
-      "source_name": "Google News: Kitesurfing",
-      "title": "Karl Maeder: Swiss Formula Kite hope at Youth Worlds - Live Sail Die",
-      "snippet": "Karl Maeder: Swiss Formula Kite hope at Youth Worlds Live Sail Die",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNVkd6Qjl5bHp6UXVTckRzN3RNMkJHWWJJenllWDJsX1p0QnRTUzBteFE4UWczaHhtNlFDbWFITmpVTGVTMXdWMGVFV2h1VW5qSUVwdW9oOFNvZ0s0SlpqZnhtLTRSN1J0LVF6X2RyaGhoeU1lOWt5X1JiTUUxQlZHYktyYUpIbS1SY0E?oc=5",
-      "date": "2026-12-16T19:10:56.000Z",
-      "tags": [
-        "kite"
       ]
     },
     {
@@ -334,18 +358,6 @@
       ]
     },
     {
-      "id": "597adb96ad2a",
-      "source": "google_kite",
-      "source_name": "Google News: Kitesurfing",
-      "title": "Club Med unveils plans for 350-room Moroccan kitesurfing resort - Travel Gossip",
-      "snippet": "Club Med unveils plans for 350-room Moroccan kitesurfing resort Travel Gossip",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOZWJvS3o0TEZFY1UyWXI1eU1tV1pfamdCUWdfeG01V0hjSXY3RHYtTVhzRWVsbkVEbVNORWlfVW1mU2NPa2J1WmY1RllJcGdGWjQwUGE2Yi1KbWNXTEtXR0dHc2VrY2RkOXNmVWRCalJzOEtmeTk4UWFCTGlYZC1xUjNwTEFMLV9xbmw4ZkUxejZmTmk3TXl2R3k5S2JsWDctRnNvdQ?oc=5",
-      "date": "2026-12-15T11:54:19.000Z",
-      "tags": [
-        "kite"
-      ]
-    },
-    {
       "id": "0654a415e34f",
       "source": "google_surf",
       "source_name": "Google News: Surfing",
@@ -368,18 +380,6 @@
       "image": "https://www.windsurf.co.uk/wp-content/uploads/2026/09/neilpryde-rigmorale-1990-800x600.jpg",
       "tags": [
         "wind"
-      ]
-    },
-    {
-      "id": "d7e8c6e52096",
-      "source": "google_wing",
-      "source_name": "Google News: Wing Foil",
-      "title": "2026 Wingfoil Racing World Cup - Yachts and Yachting Online",
-      "snippet": "2026 Wingfoil Racing World Cup Yachts and Yachting Online",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBlaXRPc3A1VDNuU2FoSGpDMjZBRGhyNjliWWRNa3h1dUp5cTlqYWNjUnVLMFV6Y1g4QnNYb2FmbWJGR3ZXOXd5NXlTcFpmQWw4b0JJVHRwQlZiUQ?oc=5",
-      "date": "2026-12-15T01:08:51.000Z",
-      "tags": [
-        "wing"
       ]
     }
   ]
