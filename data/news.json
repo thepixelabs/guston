@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T12:42:05.114Z",
+  "generated_at": "2026-12-18T21:57:26.809Z",
   "source_status": {
     "iksurfmag": "ok",
     "windsurf_uk": "ok",
@@ -8,6 +8,106 @@
     "google_surf": "ok"
   },
   "items": [
+    {
+      "id": "99a52793b774",
+      "source": "google_surf",
+      "source_name": "Google News: Surfing",
+      "title": "Young European Surfing Champions Secure 2027 Challenger Series Places - Sportzhub",
+      "snippet": "Young European Surfing Champions Secure 2027 Challenger Series Places Sportzhub",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNb1hJYU0tY3BNMzhMaGcyZE93ZEdFbU5NcVA2UEpUem9nOWxJQnZnUWNJc2ZIUU1fUndaSi1SdE9TejVDTVEyNHV0bmtsVllEQ1hjUHlZNmFXeHc3YW5keTFkcURzdFVQR0NqMEZtMmNJZUx3czd3R2xrakJFQi1jZEhOMUdPZV9KYmdJZU1IMUQ3UVRMQTc1NDVJWkhkYzBUOF8xMWdFcWpYaTRq?oc=5",
+      "date": "2026-12-18T21:07:27.000Z",
+      "tags": [
+        "surf"
+      ]
+    },
+    {
+      "id": "36e65145d957",
+      "source": "google_kite",
+      "source_name": "Google News: Kitesurfing",
+      "title": "Charles Owen Kylo Dial-Fit Watersports Helmet With Removable Peak - For Kayak, Canoe, Kitesurf & Sailing - umlconnector.com",
+      "snippet": "Charles Owen Kylo Dial-Fit Watersports Helmet With Removable Peak - For Kayak, Canoe, Kitesurf & Sailing umlconnector.com",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPd3NWRmFQcXdyQ1NtMmNBdzNWaG5GUVZvQkZCNmk1X0g1ZXJXcGtVWXNnZlo0dk9qSWVVZHdaaDRuaU82UEFmOGR2aTRRNFRxTlpHU3BTN0s0bUNMX2w0Z3U3ODhFQ1F6eUxmRUFxdUZ2OThneXh6bVNURmVKQWVXUldaTTlrWHVHMXFqZzFpcl96LWUwZTJ4RllGZzU2RzQ?oc=5",
+      "date": "2026-12-18T19:40:25.000Z",
+      "tags": [
+        "kite"
+      ]
+    },
+    {
+      "id": "7928277019eb",
+      "source": "iksurfmag",
+      "source_name": "IKSURFMAG",
+      "title": "Front to blind",
+      "snippet": "Who already has their flights booked for some snow time this Europe season? The post Front to blind first appeared on IKSURF.",
+      "url": "https://www.iksurfmag.com/kitesurfing-news/2026/12/front-to-blind/",
+      "date": "2026-12-18T18:00:00.000Z",
+      "image": "https://www.iksurfmag.com/wp-content/uploads/2026/12/maxresdefault-63.jpg",
+      "tags": [
+        "kite"
+      ]
+    },
+    {
+      "id": "b8b54328aa6f",
+      "source": "google_surf",
+      "source_name": "Google News: Surfing",
+      "title": "ISA World SUP and Paddleboard Championships slated for San Clemente in 2027 - Orange County Register",
+      "snippet": "ISA World SUP and Paddleboard Championships slated for San Clemente in 2027 Orange County Register",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQRmVvbHYtZ3R5QXRMejY5Vm90X1NWand3VFV1YnpXT1llVml2SDIyZzg1UTFYVVVnS0FQc1lncUhtNkFxbUd5U1FObEROU3pXNFJnQnJPZ1paMXA0U05PMzdUaG11UWFTY1FKeUMyQnhTRTNmb2I3b2ZGd3VOZDJ3OWl5QnpUbzBka3JmTDZuT1JTQWVHWjZidEVkdldCY3FaSDRxYnR1VDRWak96TnNxdWFycXQ?oc=5",
+      "date": "2026-12-18T15:46:42.000Z",
+      "tags": [
+        "surf"
+      ]
+    },
+    {
+      "id": "e0d52b917115",
+      "source": "google_surf",
+      "source_name": "Google News: Surfing",
+      "title": "Tahoe surfers wait for the perfect storm for first lake surf competition - KRXI2",
+      "snippet": "Tahoe surfers wait for the perfect storm for first lake surf competition KRXI2",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQMXVvLWhaRzJvUmU0eXpmcExQSlR6U0syVHNUd1lNLUpGQ0F1QWFtX1pELUpKc3pCMGlMN0RPNjE2bUNGMjRTZ2xTa3Y0bXpFa1I0cXdzUkVRdF82WHJhUExOblZiNWhyLV9TaC10Ui1DNDh1RTQ0VlNBRU9FQXAtSlI0MllBalJReEpHRUNJdFRlRy11UkpfanlvNFlwdHJFZFh5bFVR?oc=5",
+      "date": "2026-12-18T15:03:21.000Z",
+      "tags": [
+        "surf"
+      ]
+    },
+    {
+      "id": "7776f30ae324",
+      "source": "iksurfmag",
+      "source_name": "IKSURFMAG",
+      "title": "Ride Engine: Great Gifts. Even Better Deals.",
+      "snippet": "Give More. Spend Less. Finding the perfect gift for the waterman or waterwoman in your life just got a whole lot easier. From premium kiteboarding harnesses en…",
+      "url": "https://www.iksurfmag.com/kitesurfing-news/2026/12/ride-engine-great-gifts-even-better-deals/",
+      "date": "2026-12-18T15:00:00.000Z",
+      "image": "https://www.iksurfmag.com/wp-content/uploads/2026/12/05-ride-engine-gifts.jpg",
+      "tags": [
+        "kite"
+      ]
+    },
+    {
+      "id": "5007051b9a9e",
+      "source": "iksurfmag",
+      "source_name": "IKSURFMAG",
+      "title": "Kiting in turquoise waters",
+      "snippet": "When the shade of blue in the water is more beautiful than the sky you know you’re in for a good ride. The post Kiting in turquoise waters first appeared on IK…",
+      "url": "https://www.iksurfmag.com/kitesurfing-news/2026/12/kiting-in-turquoise-waters/",
+      "date": "2026-12-18T12:00:00.000Z",
+      "image": "https://www.iksurfmag.com/wp-content/uploads/2026/12/maxresdefault-62.jpg",
+      "tags": [
+        "kite"
+      ]
+    },
+    {
+      "id": "b013f5e865a2",
+      "source": "iksurfmag",
+      "source_name": "IKSURFMAG",
+      "title": "Ozone Reflex on the Foil | Three-Strut Freeride Kite",
+      "snippet": "Twin-tip DNA, foil-friendly feel. The Reflex takes three-strut Vortex shaping and softens it just enough for sessions like this one. Big air, kite loops, waves…",
+      "url": "https://www.iksurfmag.com/kitesurfing-news/2026/12/ozone-reflex-on-the-foil-three-strut-freeride-kite/",
+      "date": "2026-12-18T12:00:00.000Z",
+      "image": "https://www.iksurfmag.com/wp-content/uploads/2026/12/maxresdefault-61.jpg",
+      "tags": [
+        "kite"
+      ]
+    },
     {
       "id": "48343446e71e",
       "source": "iksurfmag",
@@ -31,18 +131,6 @@
       "date": "2026-12-18T07:57:00.000Z",
       "tags": [
         "surf"
-      ]
-    },
-    {
-      "id": "a92e116017d2",
-      "source": "google_kite",
-      "source_name": "Google News: Kitesurfing",
-      "title": "Belgian kitesurfer Koen Darras wants to cross the Atlantic Ocean - Watersport-TV",
-      "snippet": "Belgian kitesurfer Koen Darras wants to cross the Atlantic Ocean Watersport-TV",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQMlJoN1VWQ2t6ZkJtaDljRTR4dXdSYmN3aDNVcHJydlpQa3hnSkdMRFJ0a1cyamwzMEM5bExGWlozUHgtQU96MTBiSFF3MFhWQV9KUDRUV0kyVk1HNGJJeEVYdTExYlQyNXBCOGhYVVpQTXloTktQbU85eEluSWtLZDlFX25Ha2U2RVF6ay1oWDViWGFmWEdWTGEwWVZsanRVeWdZag?oc=5",
-      "date": "2026-12-18T07:27:57.000Z",
-      "tags": [
-        "kite"
       ]
     },
     {
@@ -268,32 +356,6 @@
       ]
     },
     {
-      "id": "14eb472138e6",
-      "source": "iksurfmag",
-      "source_name": "IKSURFMAG",
-      "title": "ION: The Gift Guide",
-      "snippet": "The best moments don’t come wrapped – they are found out there. We just provide the gear to go outside & make it happen. Explore our handpicked ideas for every…",
-      "url": "https://www.iksurfmag.com/kitesurfing-news/2026/12/ion-the-gift-guide/",
-      "date": "2026-12-16T15:00:00.000Z",
-      "image": "https://www.iksurfmag.com/wp-content/uploads/2026/12/04-ion-gift-guide.png",
-      "tags": [
-        "kite"
-      ]
-    },
-    {
-      "id": "1651ba51b34a",
-      "source": "iksurfmag",
-      "source_name": "IKSURFMAG",
-      "title": "Multiple Downloops on Short Lines | Ozone Reflex First Impressions",
-      "snippet": "Short lines normally mean short hang time. Not on the Reflex. Jett took Ozone’s new three-strut kite out and went from one downloop to several. The post Multip…",
-      "url": "https://www.iksurfmag.com/kitesurfing-news/2026/12/multiple-downloops-on-short-lines-ozone-reflex-first-impressions/",
-      "date": "2026-12-16T12:00:00.000Z",
-      "image": "https://www.iksurfmag.com/wp-content/uploads/2026/12/maxresdefault-55.jpg",
-      "tags": [
-        "kite"
-      ]
-    },
-    {
       "id": "690e038ac99c",
       "source": "google_surf",
       "source_name": "Google News: Surfing",
@@ -306,19 +368,6 @@
       ]
     },
     {
-      "id": "6e0433dac646",
-      "source": "iksurfmag",
-      "source_name": "IKSURFMAG",
-      "title": "From AI engineer to kitesurfer | Driven by the Escape",
-      "snippet": "Claire Lasserre works as an AI engineer in New York. She is also a new mum, and she is learning to kitesurf. She went to Ilha do Guajiru, Ceará, Brazil, to get…",
-      "url": "https://www.iksurfmag.com/kitesurfing-news/2026/12/from-ai-engineer-to-kitesurfer-driven-by-the-escape/",
-      "date": "2026-12-16T09:00:00.000Z",
-      "image": "https://www.iksurfmag.com/wp-content/uploads/2026/12/maxresdefault-54.jpg",
-      "tags": [
-        "kite"
-      ]
-    },
-    {
       "id": "44c0adcdfdcb",
       "source": "windsurf_uk",
       "source_name": "Windsurf Magazine",
@@ -327,56 +376,6 @@
       "url": "https://www.windsurf.co.uk/volume-2-windsurfer-magazine-out-soon/",
       "date": "2026-12-16T06:09:48.000Z",
       "image": "https://www.windsurf.co.uk/wp-content/uploads/2026/12/JC-Magazine-Stack-Mockup-copy-800x600.jpg",
-      "tags": [
-        "wind"
-      ]
-    },
-    {
-      "id": "7b0a2bb53290",
-      "source": "google_surf",
-      "source_name": "Google News: Surfing",
-      "title": "Picklum, Moore to battle for world title at Pipeline final - The Straits Times",
-      "snippet": "Picklum, Moore to battle for world title at Pipeline final The Straits Times",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPT1hNV2RnMG96M19lNndMS3Y3Q0RDaWJWVmxYeFZHVFBkbU5OcVRqYjFyMkFPMkdGMEg0cm5jWWpzUU5SUHF0OVBUWmhGNWFKWm95aEJidlBxUFpxRjF4OW1RUndtU0FweC1wRFJlLVZybjVsRm5ZbFA5OWc0d0F4YmQtUjRORTVRUHR3YmJmazJxLVRKVUdj?oc=5",
-      "date": "2026-12-16T04:45:00.000Z",
-      "tags": [
-        "surf"
-      ]
-    },
-    {
-      "id": "082e7ee0ac43",
-      "source": "google_surf",
-      "source_name": "Google News: Surfing",
-      "title": "Lexus Pipe Masters Gets Underway as World Title Battle Heats Up at Pipeline - Sportzhub",
-      "snippet": "Lexus Pipe Masters Gets Underway as World Title Battle Heats Up at Pipeline Sportzhub",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNTjNwSC0zSDRfX1c5Vkc4ZVdHMHVFa21qZlJJcWhSS1RkLWNfaEtKbWNUSDBjNHIyQXZRLUwtRG1HTUdhWkk2TUpZcmZLOFF2ejQ2RS1YaG5SOVRpYjlJUTMzUDl3OWpMSkozcVB4Z2RZRFpWbXQ1TEhac2dNRFNyQ216VmtFQXRWM1hGLUdLMS1MQXB1cnFraFpaSUhSUjZQRlJNaUZOcTQ1NC1TeC12M3RXdlA?oc=5",
-      "date": "2026-12-15T21:56:34.000Z",
-      "tags": [
-        "surf"
-      ]
-    },
-    {
-      "id": "b63577c9b12b",
-      "source": "iksurfmag",
-      "source_name": "IKSURFMAG",
-      "title": "Railey to blind",
-      "snippet": "Fresh snow in the mountains calls for some freestyle! The post Railey to blind first appeared on IKSURF.",
-      "url": "https://www.iksurfmag.com/kitesurfing-news/2026/12/railey-to-blind/",
-      "date": "2026-12-15T18:00:00.000Z",
-      "image": "https://www.iksurfmag.com/wp-content/uploads/2026/12/maxresdefault-53.jpg",
-      "tags": [
-        "kite"
-      ]
-    },
-    {
-      "id": "355ac877bcdb",
-      "source": "windsurf_uk",
-      "source_name": "Windsurf Magazine",
-      "title": "NEXT ON TOUR: YOUTH WINDSURFING CAMPS",
-      "snippet": "NEXT ON TOUR: YOUTH WINDSURFING CAMPS NEXT ON TOUR: YOUTH WINDSURFING CAMPS Pauline Katz the organizer behind the incredibly successful Girls on Tour Windsurfi…",
-      "url": "https://www.windsurf.co.uk/next-on-tour-youth-windsurfing-camps/",
-      "date": "2026-12-15T15:02:32.000Z",
-      "image": "https://www.windsurf.co.uk/wp-content/uploads/2026/12/thumbnail-1-copy-2-800x600.jpg",
       "tags": [
         "wind"
       ]
