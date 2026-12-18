@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T05:18:57.869Z",
+  "generated_at": "2026-12-18T12:42:05.114Z",
   "source_status": {
     "iksurfmag": "ok",
     "windsurf_uk": "ok",
@@ -8,6 +8,80 @@
     "google_surf": "ok"
   },
   "items": [
+    {
+      "id": "48343446e71e",
+      "source": "iksurfmag",
+      "source_name": "IKSURFMAG",
+      "title": "Meet the Soar SLS 2027!",
+      "snippet": "Light wind summer days never looked so good, you’ll be Soar-ing around! The post Meet the Soar SLS 2027! first appeared on IKSURF.",
+      "url": "https://www.iksurfmag.com/kitesurfing-news/2026/12/meet-the-soar-sls-2027/",
+      "date": "2026-12-18T09:00:00.000Z",
+      "image": "https://www.iksurfmag.com/wp-content/uploads/2026/12/maxresdefault-60.jpg",
+      "tags": [
+        "kite"
+      ]
+    },
+    {
+      "id": "362fe9511319",
+      "source": "google_surf",
+      "source_name": "Google News: Surfing",
+      "title": "'Ocean Princess’ at birth, on a surfboard at two days old, world champion at 14: Leihani Zoric is manifesting her surfing destiny – “The ocean is where I belong” - Olympics",
+      "snippet": "'Ocean Princess’ at birth, on a surfboard at two days old, world champion at 14: Leihani Zoric is manifesting her surfing destiny – “The ocean is where I belon…",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPejRhRHJRRjM5RXJjbDFzRlFwX1lQS2RHT0NGWkNwSDFrenN6cFdidUNqMnMzQU1DRjlXVkx2YV9udUJ2XzBWV1hYazl3MUJWTFk4d1c0bGZ2dTdZUndKbHlhM1hqWTNDZjdUaGVfVnVScTdqSzN3VzdMUjlOS1RQRm1oYlgzanpENTkwRldJSU1feHo0ckxJdm9RUWNyVnFlME9DUEdzTzlfZVJEaFFfY0xGd2FHXy1COVNQdg?oc=5",
+      "date": "2026-12-18T07:57:00.000Z",
+      "tags": [
+        "surf"
+      ]
+    },
+    {
+      "id": "a92e116017d2",
+      "source": "google_kite",
+      "source_name": "Google News: Kitesurfing",
+      "title": "Belgian kitesurfer Koen Darras wants to cross the Atlantic Ocean - Watersport-TV",
+      "snippet": "Belgian kitesurfer Koen Darras wants to cross the Atlantic Ocean Watersport-TV",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQMlJoN1VWQ2t6ZkJtaDljRTR4dXdSYmN3aDNVcHJydlpQa3hnSkdMRFJ0a1cyamwzMEM5bExGWlozUHgtQU96MTBiSFF3MFhWQV9KUDRUV0kyVk1HNGJJeEVYdTExYlQyNXBCOGhYVVpQTXloTktQbU85eEluSWtLZDlFX25Ha2U2RVF6ay1oWDViWGFmWEdWTGEwWVZsanRVeWdZag?oc=5",
+      "date": "2026-12-18T07:27:57.000Z",
+      "tags": [
+        "kite"
+      ]
+    },
+    {
+      "id": "b36590419eb7",
+      "source": "windsurf_uk",
+      "source_name": "Windsurf Magazine",
+      "title": "WINDSURFING DIVAS: THE GIRLS OF CLUB VASS",
+      "snippet": "WINDSURFING DIVAS: THE GIRLS OF CLUB VASS WINDSURFING DIVAS: THE GIRLS OF CLUB VASS We caught up with Rachel Pyke, Phoebe Pyke, Caitlin Boothroyd and Olivia Ro…",
+      "url": "https://www.windsurf.co.uk/windsurfing-divas-the-girls-of-club-vass/",
+      "date": "2026-12-18T07:17:14.000Z",
+      "image": "https://www.windsurf.co.uk/wp-content/uploads/2026/11/IMG_8971-800x600.jpg",
+      "tags": [
+        "wind"
+      ]
+    },
+    {
+      "id": "7cb5bc06248e",
+      "source": "google_surf",
+      "source_name": "Google News: Surfing",
+      "title": "Watch: Pipeline delivers for pivotal day of World Title and CT requalification stakes I 805 Post Show Day 3 - Yardbarker",
+      "snippet": "Watch: Pipeline delivers for pivotal day of World Title and CT requalification stakes I 805 Post Show Day 3 Yardbarker",
+      "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQR3NSbVFpSVhkcE5PRTVyaWpmRFg5cTVvXy1KT2xaak5tX0lIb1I4TlMxVGJuVHM5RVVzYXJPOVZ2dWNHeDJPREd4UkR4TS1veVlUMHYtMmU0Rnd5WWF4aS1FWE5waXZZN1g4Vk5YR0I3MVg0ZHdoQWtFcVpUS0RMdGVyNmxqc3RMcnF4M0o2QWF2US00RXR0dElSZDJfSFVSYjN5amFZNU9SdmxoZENIRE1EaXhoT3pieVI2cHpKWHhnMGI3a3lLbl9zcm1aQVhUY0lYbkwyWkp1SmZncUY3aVR0VDE4TGpuaXhUZWpXZzVOMUo4ZmUweDJMdVg?oc=5",
+      "date": "2026-12-18T06:09:11.000Z",
+      "tags": [
+        "surf"
+      ]
+    },
+    {
+      "id": "377bf3784cd6",
+      "source": "google_kite",
+      "source_name": "Google News: Kitesurfing",
+      "title": "Kiteboarding photo gallery - Charleston Magazine",
+      "snippet": "Kiteboarding photo gallery Charleston Magazine",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5Ia1JFbDZMOWo4MEhqZFA0OXVNMXZhSnprM1R2MHRKTGY2ekpmRzBrMnpuT3Q3WWZKRXZFOGtzc3hwMzdIeDRuU0pwWk9BQUJVMERURGl2VTdibmJGNGRwcnlmY0x2TTJFN19yUWQxX0NBYzNGSTliempPQk0?oc=5",
+      "date": "2026-12-18T04:28:17.000Z",
+      "tags": [
+        "kite"
+      ]
+    },
     {
       "id": "4c743315ba75",
       "source": "google_surf",
@@ -27,7 +101,7 @@
       "title": "GKA launches new Freestyle format - Mysailing",
       "snippet": "GKA launches new Freestyle format Mysailing",
       "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9kVWpaRUgwR0gxSDF1WVZhSDNHYWs1RTNCVUdMZ2ZUZjYxNVVuTUNlX2VDRzQ0alRiUlNSSm53cEZqM2ZVTmhkNHNXV1RjcGI2WFEtaHBrWS1BQlBPTU4tZkJVd3BhWnRaUEMtc3JXVzQ?oc=5",
-      "date": "2026-12-18T00:18:03.000Z",
+      "date": "2026-12-18T00:20:48.000Z",
       "tags": [
         "kite"
       ]
@@ -83,19 +157,6 @@
       ]
     },
     {
-      "id": "dbba66ef8c22",
-      "source": "windsurf_uk",
-      "source_name": "Windsurf Magazine",
-      "title": "ONE OF THOSE DAYS!",
-      "snippet": "ONE OF THOSE DAYS! ONE OF THOSE DAYS! Every now and then the stars line up for a mega session. Boards get strapped down late at night. Riders make the drive. (…",
-      "url": "https://www.windsurf.co.uk/one-of-those-days/",
-      "date": "2026-12-17T13:06:00.000Z",
-      "image": "https://www.windsurf.co.uk/wp-content/uploads/2026/04/D3A3741-800x600.jpg",
-      "tags": [
-        "wind"
-      ]
-    },
-    {
       "id": "abd67e730d18",
       "source": "iksurfmag",
       "source_name": "IKSURFMAG",
@@ -106,18 +167,6 @@
       "image": "https://www.iksurfmag.com/wp-content/uploads/2026/12/maxresdefault-57.jpg",
       "tags": [
         "kite"
-      ]
-    },
-    {
-      "id": "d3eb7bc5c547",
-      "source": "google_surf",
-      "source_name": "Google News: Surfing",
-      "title": "World Surf League Announces 2027 Championship Tour Schedule - Surf News Network",
-      "snippet": "World Surf League Announces 2027 Championship Tour Schedule Surf News Network",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPM25wQzBZS2ZxQWpMUS1wWjRVSXF4MkVXVGc1ckxrY2dmNUxGRURUcXF5UVJQWjBGOU5Rb1JDWnM1akpQOVV6U3UzWVdtYy1XWkU2Tlp3eW5IbGdnNGZDdWJGWTk2OWVQSU1sYnpVekRDRm1ld2hnQzg4S1dxamd3bUp5bHpaSUxkZ3dpb2Q0d09sV09SNmZ3?oc=5",
-      "date": "2026-12-17T11:40:03.000Z",
-      "tags": [
-        "surf"
       ]
     },
     {
@@ -153,6 +202,18 @@
       "snippet": "‘Most iconic world title in history’: Aussie vs legend in perfect finale Nine.com.au",
       "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPSVhHY2RsT1NEV0hOTXpTSnR5QWFWU0R2Z0NGM1RPbGN1Qy1GZlBFZVFrck5hVVJ0SGZ3M0dTYS1Tell0MWtNanJCQXVRUGNtMWRPa20xQmJMQ3RMdmliWHZmdmg4VnJGbWp0enBibE16UGZGQ2ZMRWlhdWY2ck9aWHEzYWRlYjFYcTNsbmJORzVuaDJqSWFESkhid0xoSlpBVTZUNWxKSmdoMEZFYm9Jb0Z6UHliQmk4Q1A1Y3VQUEh1c0tnRlZPREFDM1c?oc=5",
       "date": "2026-12-17T03:51:29.000Z",
+      "tags": [
+        "surf"
+      ]
+    },
+    {
+      "id": "5310e00da0bd",
+      "source": "google_surf",
+      "source_name": "Google News: Surfing",
+      "title": "World Surf League Announces 2027 Championship Tour Schedule - World Surf League",
+      "snippet": "World Surf League Announces 2027 Championship Tour Schedule World Surf League",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOVy1kVlpacHJQNnMwTjVFR084a19yZHZDZEdyQnV3Yk9mUFhjSDZ2Qk9aSDRXSGFSc3kyRVY3OWUyU1RGUTBtaklOaVg0Tk5ud1FuckYwS3JwY0h4QThUdXVwU2hiRWl1MkpBX0Q4UEFRMXlJRlpKczFzNjVJQm5Pbk52eHprSHRVZHN1RHlUUW8wcnVLUFJRYk5ydWE5ZWZwNFIweGtKQQ?oc=5",
+      "date": "2026-12-17T01:55:36.000Z",
       "tags": [
         "surf"
       ]
@@ -258,30 +319,6 @@
       ]
     },
     {
-      "id": "6f2f7e09132c",
-      "source": "google_surf",
-      "source_name": "Google News: Surfing",
-      "title": "Watch: Insane day takes women’s World Title showdown to the Final at Pipeline I 805 Post Show Day 2 - Yardbarker",
-      "snippet": "Watch: Insane day takes women’s World Title showdown to the Final at Pipeline I 805 Post Show Day 2 Yardbarker",
-      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOMlVMY3p0WmMyUHdyenJJY3hRMzRzdWhGMU1ITzM0UXNiNlZ5bzVodVRwMWNLLUx3ZzNjYVdNVDk5cF96NjFlbzZKc3JTaDhvRUtKbDhiM3hWeU0wYmhaRE5GMDd0c1I2NTljMjFYWVpoR1VBcmt5aE95dlk1T19GSk16VldfU2xma3JWRWVNZl9WUGlHWlNsZ0VBVm5VV3hlVjVNRnppN01OQllXUlFYX21zR3ZNTWhZaThwU2JpMG9MRTQ3aDJWcHBoMEFsTU5LRmdjTExHWmhVRm9Id2dVYTA0Y3lmMWNmdWV4RW1LNzg?oc=5",
-      "date": "2026-12-16T06:16:56.000Z",
-      "tags": [
-        "surf"
-      ]
-    },
-    {
-      "id": "2cceb8317023",
-      "source": "google_surf",
-      "source_name": "Google News: Surfing",
-      "title": "Watch: Highlights: Lexus Pipe Masters 2026 - Day 2 - Yardbarker",
-      "snippet": "Watch: Highlights: Lexus Pipe Masters 2026 - Day 2 Yardbarker",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOWU1Zcy03ZVp0S2tEVGZxV0I1QlN0VkFPeWhjOHJtUHZ4ZHlfWm84QXJNSVBSbVdUakRiS1FRVW42ckZDdC1ZTVFZQzhRZlp4M3BFR0R2M2hLcWhvMlMwak5CbE8yczgyWWlNeXdxVXdyd3lDaFcxOEh2SmVxSXZFeXJONFRLSDlXSm9LV2UwQ2U1SmJ3b3FTSVdJZW84RmNxYlgwN0pZd3F4aVd5?oc=5",
-      "date": "2026-12-16T06:16:55.000Z",
-      "tags": [
-        "surf"
-      ]
-    },
-    {
       "id": "44c0adcdfdcb",
       "source": "windsurf_uk",
       "source_name": "Windsurf Magazine",
@@ -295,13 +332,13 @@
       ]
     },
     {
-      "id": "b66d5afcb9bc",
+      "id": "7b0a2bb53290",
       "source": "google_surf",
       "source_name": "Google News: Surfing",
-      "title": "Surfing-Picklum, Moore to battle for world title at Pipeline final - SRN News",
-      "snippet": "Surfing-Picklum, Moore to battle for world title at Pipeline final SRN News",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNTENsWFN0Y1JMZDAwMVJoYjJsUnN2QnZfZk1jeDBSeE95Vy1weTlWQ2V1ZUJSSEJURUNTY21TNjM4R3dmcVVZN2x5dlVRWmduSmxNelBxUEltNkpRLVNiSERkYkR0a0l6aGNNQ19URHlVSUxpOFp0T1ZXSHc5bERKaDhNMVM5cWNKUHM3cEVlbw?oc=5",
-      "date": "2026-12-16T05:09:10.000Z",
+      "title": "Picklum, Moore to battle for world title at Pipeline final - The Straits Times",
+      "snippet": "Picklum, Moore to battle for world title at Pipeline final The Straits Times",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPT1hNV2RnMG96M19lNndMS3Y3Q0RDaWJWVmxYeFZHVFBkbU5OcVRqYjFyMkFPMkdGMEg0cm5jWWpzUU5SUHF0OVBUWmhGNWFKWm95aEJidlBxUFpxRjF4OW1RUndtU0FweC1wRFJlLVZybjVsRm5ZbFA5OWc0d0F4YmQtUjRORTVRUHR3YmJmazJxLVRKVUdj?oc=5",
+      "date": "2026-12-16T04:45:00.000Z",
       "tags": [
         "surf"
       ]
@@ -340,44 +377,6 @@
       "url": "https://www.windsurf.co.uk/next-on-tour-youth-windsurfing-camps/",
       "date": "2026-12-15T15:02:32.000Z",
       "image": "https://www.windsurf.co.uk/wp-content/uploads/2026/12/thumbnail-1-copy-2-800x600.jpg",
-      "tags": [
-        "wind"
-      ]
-    },
-    {
-      "id": "fde758bc90b0",
-      "source": "iksurfmag",
-      "source_name": "IKSURFMAG",
-      "title": "Why Jett Travels With One Kite Model | Ozone Reflex",
-      "snippet": "Big air, kite loops, wave riding, and the foil is next. Jett’s case for travelling with one board bag and three sizes of the same kite instead of a full quiver…",
-      "url": "https://www.iksurfmag.com/kitesurfing-news/2026/12/why-jett-travels-with-one-kite-model-ozone-reflex/",
-      "date": "2026-12-15T15:00:00.000Z",
-      "image": "https://www.iksurfmag.com/wp-content/uploads/2026/12/maxresdefault-52.jpg",
-      "tags": [
-        "kite"
-      ]
-    },
-    {
-      "id": "0654a415e34f",
-      "source": "google_surf",
-      "source_name": "Google News: Surfing",
-      "title": "Japan's Next Generation Takes Centre Stage as Hainan Pro Junior Finals Are Set - World Surf League",
-      "snippet": "Japan's Next Generation Takes Centre Stage as Hainan Pro Junior Finals Are Set World Surf League",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNWUs4cDJReW54dlNNZGxzR0ctOFdKSzE3NUZUTTdxQWU1OGJMQlBXVlk2eTQwQVgtN3pDSzdtX201MTFvTUVzQUJxeEN6U3FsUGZNcTVjT2ZHaW5NdG9OODhQZzRhN3dKZ0VSWDl5S1FjcWFSN1pHcXFMeVJuanl2T0ZybHNSRmh3eDlLamxGTUZzTkdGMTNuMW1JSDRrek5Ocm9OY3BLUDBROGEyMkNqaklIYkxJQ0pPT0VIbVg4UFU?oc=5",
-      "date": "2026-12-15T11:41:50.000Z",
-      "tags": [
-        "surf"
-      ]
-    },
-    {
-      "id": "b6d09c7a4e67",
-      "source": "windsurf_uk",
-      "source_name": "Windsurf Magazine",
-      "title": "NEILPRYDE: RIGMORALE 1990",
-      "snippet": "NEILPRYDE: RIGMORALE 1990 NEILPRYDE: RIGMORALE 1990 Let’s rewind to 1990 and the days of the classic NeilPryde videos. Rigmorale was a Robert Masters Productio…",
-      "url": "https://www.windsurf.co.uk/neilpryde-rigmorale-1990/",
-      "date": "2026-12-15T10:26:00.000Z",
-      "image": "https://www.windsurf.co.uk/wp-content/uploads/2026/09/neilpryde-rigmorale-1990-800x600.jpg",
       "tags": [
         "wind"
       ]
