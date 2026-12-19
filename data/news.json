@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T21:57:26.809Z",
+  "generated_at": "2026-12-19T05:08:14.799Z",
   "source_status": {
     "iksurfmag": "ok",
     "windsurf_uk": "ok",
@@ -131,6 +131,18 @@
       "date": "2026-12-18T07:57:00.000Z",
       "tags": [
         "surf"
+      ]
+    },
+    {
+      "id": "a92e116017d2",
+      "source": "google_kite",
+      "source_name": "Google News: Kitesurfing",
+      "title": "Belgian kitesurfer Koen Darras wants to cross the Atlantic Ocean - Watersport-TV",
+      "snippet": "Belgian kitesurfer Koen Darras wants to cross the Atlantic Ocean Watersport-TV",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQMlJoN1VWQ2t6ZkJtaDljRTR4dXdSYmN3aDNVcHJydlpQa3hnSkdMRFJ0a1cyamwzMEM5bExGWlozUHgtQU96MTBiSFF3MFhWQV9KUDRUV0kyVk1HNGJJeEVYdTExYlQyNXBCOGhYVVpQTXloTktQbU85eEluSWtLZDlFX25Ha2U2RVF6ay1oWDViWGFmWEdWTGEwWVZsanRVeWdZag?oc=5",
+      "date": "2026-12-18T07:27:57.000Z",
+      "tags": [
+        "kite"
       ]
     },
     {
@@ -314,18 +326,6 @@
       "snippet": "Massive Surf Halts Lexus Pipe Masters as Picklum and Moore Await World Title Showdown Sportzhub",
       "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPdlhXODVVUHdwci1KRlA0YldwUE1LSlNCVzRic09IYUkzYVRwejVuRTNyd3FBQzVSd0FzdGRhUXVySlNOb1BKVDJ2Y216NjcybXNST0I4VkJjb2ZENEpSZUtZNEFMSE5MTGpTOGJ6SkxkNm0wcWNvLVUtdHJLMkJZYlRCSF9iZktLRnN0MjA2c1U2cFMwN05xb2dPWDFmZVZUVWNyOFlrN3ZxbTNZREpNRWxpQW5nS1RXN3hkTVRDdU9oZw?oc=5",
       "date": "2026-12-16T20:58:39.000Z",
-      "tags": [
-        "surf"
-      ]
-    },
-    {
-      "id": "b5a78d3e81cb",
-      "source": "google_surf",
-      "source_name": "Google News: Surfing",
-      "title": "The World Surf League’s New Format Has Produced Exactly What Everyone Wanted - The Inertia",
-      "snippet": "The World Surf League’s New Format Has Produced Exactly What Everyone Wanted The Inertia",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNY0o5c003M3Z1aWFPVlVoZFU3SFhMWFkxZzNYNEdvcVE0ZkdEUERuYTJZSElxQ0tod3gtSjk1N3dhOG1KQWZUXzNYaEFPd1hudUdyRl81dXZ2c0tNaWR2akhQZUowbWozVXYteVI4dlhmRDE5dzdicTVyc1hyRE5HektuSHZ5WWtuY3JxZ1RUTC1XUVd3c3BzQWtVaEFab2Ft?oc=5",
-      "date": "2026-12-16T18:40:43.000Z",
       "tags": [
         "surf"
       ]
