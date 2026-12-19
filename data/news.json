@@ -1,13 +1,49 @@
 {
-  "generated_at": "2026-12-19T17:01:24.883Z",
+  "generated_at": "2026-12-19T21:15:25.250Z",
   "source_status": {
     "iksurfmag": "ok",
     "windsurf_uk": "ok",
     "google_wing": "ok",
     "google_kite": "ok",
-    "google_surf": "failed"
+    "google_surf": "ok"
   },
   "items": [
+    {
+      "id": "768edebba57d",
+      "source": "google_surf",
+      "source_name": "Google News: Surfing",
+      "title": "Gabriel Medina wins his fourth world surfing title - KarloBag.eu",
+      "snippet": "Gabriel Medina wins his fourth world surfing title KarloBag.eu",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPeXktR2NFcnhYWkw4Zk5RcnlmaFB6Q1VpQ2JBZjBjQnJQT0pWMmdsQmZ4ZFVRUE9LdEM4RnJsb1ZjdWFRaWp0emZoN1huTzBzbmcwR1FjalUtY0liWHpsZkNyNjJvVmtEQVdNVTFSRU4yclY1dDJoejhzY2ZoZWFKa3I1LTRYM1FKYklibU9YZE56U2VrUkhOVFBHb2l6Q2pQQW5kOHZjM2twczRmMnpjbklLSlhnQ0k?oc=5",
+      "date": "2026-12-19T19:18:25.000Z",
+      "tags": [
+        "surf"
+      ]
+    },
+    {
+      "id": "95abf34c0201",
+      "source": "google_kite",
+      "source_name": "Google News: Kitesurfing",
+      "title": "Corky: Kitesurfing the big waves at Mavericks - Orange County Register",
+      "snippet": "Corky: Kitesurfing the big waves at Mavericks Orange County Register",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNSEluX0dvUVlCamE0c0tLWlBzM1c0VnM3dDltZ0F4dmNhRnNhQXZUWjI2MXRmUlJqbGZpdWlzZVhCM19YLXdiU0JRdjlUNVZzRHFRNU53Q0FvckVDS0pHa2RVekFDSUdGWUpaVDVDb1EyelZ6V1FJV21RM2JqZnhoaUdLVnZSQ3ZXSlAw?oc=5",
+      "date": "2026-12-19T16:25:05.000Z",
+      "tags": [
+        "kite"
+      ]
+    },
+    {
+      "id": "8b92667d84a0",
+      "source": "google_surf",
+      "source_name": "Google News: Surfing",
+      "title": "Tahoe surf competition to take over Sand Harbor this weekend - SierraSun.com",
+      "snippet": "Tahoe surf competition to take over Sand Harbor this weekend SierraSun.com",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQOHlUMjFDYTFaTDlnUm9DNjlEeF9yRkl0R0d5WExVc0lNRWhKcjRhR3hXZnhWdnBIdzVfNUZEcDRfdGpqQlJzblNEazJ5d2FHdC0xY1I2eXNNVUllLWltMmRKdF9QQU1PcllqSjRiSndraVc3VkdfNkhlZW12WmlKZ0o5c1o2MEdSWldEaEZBcUJBODdhX09z?oc=5",
+      "date": "2026-12-19T16:22:28.000Z",
+      "tags": [
+        "surf"
+      ]
+    },
     {
       "id": "4a787508671f",
       "source": "iksurfmag",
@@ -19,6 +55,18 @@
       "image": "https://www.iksurfmag.com/wp-content/uploads/2026/12/maxresdefault-65.jpg",
       "tags": [
         "kite"
+      ]
+    },
+    {
+      "id": "cfdcc5f6c529",
+      "source": "google_surf",
+      "source_name": "Google News: Surfing",
+      "title": "Malaysian Women Surfers Ride Waves In Pursuit Of Sporting Dreams - ETV Bharat",
+      "snippet": "Malaysian Women Surfers Ride Waves In Pursuit Of Sporting Dreams ETV Bharat",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNM2o3UlBPVW9Od3BoNlkxWUFwTlRnZHh5cjgwOWM0RHp1YlRxSFloWmJaMTVBWGdYV1ZvNWlQM3lsYzR1WkVtQ1NUMHVaOVF3R3VHc1hLU2xzMVlvTzZ3TlQ4cTNSSkNEXzdSWmJlaVpRdXJlYlB0NUtscWVBUlcxTFlSdXg3MDZBYkU1UnRNYl9KdzR5VVhtM1hFeXlGRzR2b2lpMnh6bFZ0Uks4eE8xa0VzUm14UdIBuwFBVV95cUxNa2x6Ujc5bi12TkI5c3JsLVhoWE5OOEZNN2k1enljYWd0X2NHQlNHX0pSbklWTkktVTU1cGdMNnlZd1FRS19KR0ZHdG5sX3I3eHdLdGxRc0hNYy1oNU5Zd3JvSjlhanRvSmpqc3E5eGp5UGVvRlpRVzNNRnlLVERBa0FZbzRSUk12RWRVaDVzakhBVkozNW1PaXlfMUpkMU1VNE9lR2VNcnRLM1NsMlRlZVhYemhKQW81LV9v?oc=5",
+      "date": "2026-12-19T09:13:50.000Z",
+      "tags": [
+        "surf"
       ]
     },
     {
@@ -48,6 +96,42 @@
       ]
     },
     {
+      "id": "28d5b018ca2e",
+      "source": "google_surf",
+      "source_name": "Google News: Surfing",
+      "title": "World Surf League announces 2027 Championship Tour schedule, ending at Pipeline - KHON2",
+      "snippet": "World Surf League announces 2027 Championship Tour schedule, ending at Pipeline KHON2",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNMFRUOTFiMGNSNlNma3lWTGllV0tsc0tVcTIxYVozOUhfMW13OEpjS1lDdC1DaGdFWkx0Tk5tbk4yVGREX2hvS3VtYmhpb2FoSkctVEIwdk1vVmY2R1lQNU9mNVlCOWxqcmlMclZBSV9HTkxtSFNPNy1lYWNqdUtOMjhacjlrVEJmaFNiem9UYXg5YzhkMEdUUXpRS2FTc0xKNmN6cHh6VjdzNmVU0gGyAUFVX3lxTE1ScGs3dEszaWpMTjFqR08tYzdsOVozei1pc1FjcnZfeXZrQ1B2N0pXVDhzY0JIUDBNR003NkJhQ1JCUlVfTGoxbWVLcUtIQmpEUVBDcmdFOXJwMEhWekdUbmJ2WWo3SXFLZG9Cdk96WHc1T1NMTTIySm4yNmt5eW90ck0zQTRKeFFjN1N6SVpDWDdRcjdTUk9DVVk0ZzY1M3VTRnYxZzU1dVFZWTlQVWQ1WEE?oc=5",
+      "date": "2026-12-19T05:42:10.000Z",
+      "tags": [
+        "surf"
+      ]
+    },
+    {
+      "id": "99a52793b774",
+      "source": "google_surf",
+      "source_name": "Google News: Surfing",
+      "title": "Young European Surfing Champions Secure 2027 Challenger Series Places - Sportzhub",
+      "snippet": "Young European Surfing Champions Secure 2027 Challenger Series Places Sportzhub",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNb1hJYU0tY3BNMzhMaGcyZE93ZEdFbU5NcVA2UEpUem9nOWxJQnZnUWNJc2ZIUU1fUndaSi1SdE9TejVDTVEyNHV0bmtsVllEQ1hjUHlZNmFXeHc3YW5keTFkcURzdFVQR0NqMEZtMmNJZUx3czd3R2xrakJFQi1jZEhOMUdPZV9KYmdJZU1IMUQ3UVRMQTc1NDVJWkhkYzBUOF8xMWdFcWpYaTRq?oc=5",
+      "date": "2026-12-18T21:07:27.000Z",
+      "tags": [
+        "surf"
+      ]
+    },
+    {
+      "id": "36e65145d957",
+      "source": "google_kite",
+      "source_name": "Google News: Kitesurfing",
+      "title": "Charles Owen Kylo Dial-Fit Watersports Helmet With Removable Peak - For Kayak, Canoe, Kitesurf & Sailing - umlconnector.com",
+      "snippet": "Charles Owen Kylo Dial-Fit Watersports Helmet With Removable Peak - For Kayak, Canoe, Kitesurf & Sailing umlconnector.com",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPd3NWRmFQcXdyQ1NtMmNBdzNWaG5GUVZvQkZCNmk1X0g1ZXJXcGtVWXNnZlo0dk9qSWVVZHdaaDRuaU82UEFmOGR2aTRRNFRxTlpHU3BTN0s0bUNMX2w0Z3U3ODhFQ1F6eUxmRUFxdUZ2OThneXh6bVNURmVKQWVXUldaTTlrWHVHMXFqZzFpcl96LWUwZTJ4RllGZzU2RzQ?oc=5",
+      "date": "2026-12-18T19:40:25.000Z",
+      "tags": [
+        "kite"
+      ]
+    },
+    {
       "id": "7928277019eb",
       "source": "iksurfmag",
       "source_name": "IKSURFMAG",
@@ -58,6 +142,30 @@
       "image": "https://www.iksurfmag.com/wp-content/uploads/2026/12/maxresdefault-63.jpg",
       "tags": [
         "kite"
+      ]
+    },
+    {
+      "id": "b8b54328aa6f",
+      "source": "google_surf",
+      "source_name": "Google News: Surfing",
+      "title": "ISA World SUP and Paddleboard Championships slated for San Clemente in 2027 - Orange County Register",
+      "snippet": "ISA World SUP and Paddleboard Championships slated for San Clemente in 2027 Orange County Register",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQRmVvbHYtZ3R5QXRMejY5Vm90X1NWand3VFV1YnpXT1llVml2SDIyZzg1UTFYVVVnS0FQc1lncUhtNkFxbUd5U1FObEROU3pXNFJnQnJPZ1paMXA0U05PMzdUaG11UWFTY1FKeUMyQnhTRTNmb2I3b2ZGd3VOZDJ3OWl5QnpUbzBka3JmTDZuT1JTQWVHWjZidEVkdldCY3FaSDRxYnR1VDRWak96TnNxdWFycXQ?oc=5",
+      "date": "2026-12-18T15:46:42.000Z",
+      "tags": [
+        "surf"
+      ]
+    },
+    {
+      "id": "e0d52b917115",
+      "source": "google_surf",
+      "source_name": "Google News: Surfing",
+      "title": "Tahoe surfers wait for the perfect storm for first lake surf competition - KRXI2",
+      "snippet": "Tahoe surfers wait for the perfect storm for first lake surf competition KRXI2",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQMXVvLWhaRzJvUmU0eXpmcExQSlR6U0syVHNUd1lNLUpGQ0F1QWFtX1pELUpKc3pCMGlMN0RPNjE2bUNGMjRTZ2xTa3Y0bXpFa1I0cXdzUkVRdF82WHJhUExOblZiNWhyLV9TaC10Ui1DNDh1RTQ0VlNBRU9FQXAtSlI0MllBalJReEpHRUNJdFRlRy11UkpfanlvNFlwdHJFZFh5bFVR?oc=5",
+      "date": "2026-12-18T15:03:21.000Z",
+      "tags": [
+        "surf"
       ]
     },
     {
@@ -113,6 +221,30 @@
       ]
     },
     {
+      "id": "362fe9511319",
+      "source": "google_surf",
+      "source_name": "Google News: Surfing",
+      "title": "'Ocean Princess’ at birth, on a surfboard at two days old, world champion at 14: Leihani Zoric is manifesting her surfing destiny – “The ocean is where I belong” - Olympics",
+      "snippet": "'Ocean Princess’ at birth, on a surfboard at two days old, world champion at 14: Leihani Zoric is manifesting her surfing destiny – “The ocean is where I belon…",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPejRhRHJRRjM5RXJjbDFzRlFwX1lQS2RHT0NGWkNwSDFrenN6cFdidUNqMnMzQU1DRjlXVkx2YV9udUJ2XzBWV1hYazl3MUJWTFk4d1c0bGZ2dTdZUndKbHlhM1hqWTNDZjdUaGVfVnVScTdqSzN3VzdMUjlOS1RQRm1oYlgzanpENTkwRldJSU1feHo0ckxJdm9RUWNyVnFlME9DUEdzTzlfZVJEaFFfY0xGd2FHXy1COVNQdg?oc=5",
+      "date": "2026-12-18T07:57:00.000Z",
+      "tags": [
+        "surf"
+      ]
+    },
+    {
+      "id": "a92e116017d2",
+      "source": "google_kite",
+      "source_name": "Google News: Kitesurfing",
+      "title": "Belgian kitesurfer Koen Darras wants to cross the Atlantic Ocean - Watersport-TV",
+      "snippet": "Belgian kitesurfer Koen Darras wants to cross the Atlantic Ocean Watersport-TV",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQMlJoN1VWQ2t6ZkJtaDljRTR4dXdSYmN3aDNVcHJydlpQa3hnSkdMRFJ0a1cyamwzMEM5bExGWlozUHgtQU96MTBiSFF3MFhWQV9KUDRUV0kyVk1HNGJJeEVYdTExYlQyNXBCOGhYVVpQTXloTktQbU85eEluSWtLZDlFX25Ha2U2RVF6ay1oWDViWGFmWEdWTGEwWVZsanRVeWdZag?oc=5",
+      "date": "2026-12-18T07:27:57.000Z",
+      "tags": [
+        "kite"
+      ]
+    },
+    {
       "id": "b36590419eb7",
       "source": "windsurf_uk",
       "source_name": "Windsurf Magazine",
@@ -133,6 +265,54 @@
       "snippet": "Kiteboarding photo gallery Charleston Magazine",
       "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5Ia1JFbDZMOWo4MEhqZFA0OXVNMXZhSnprM1R2MHRKTGY2ekpmRzBrMnpuT3Q3WWZKRXZFOGtzc3hwMzdIeDRuU0pwWk9BQUJVMERURGl2VTdibmJGNGRwcnlmY0x2TTJFN19yUWQxX0NBYzNGSTliempPQk0?oc=5",
       "date": "2026-12-18T04:28:17.000Z",
+      "tags": [
+        "kite"
+      ]
+    },
+    {
+      "id": "487dfd679c0f",
+      "source": "google_surf",
+      "source_name": "Google News: Surfing",
+      "title": "What Is The Eddie? The Legendary Hawaii Surf Competition That Only Takes Place When Waves Reach 40 Feet Has Been Held Just 11 Times - Parade Magazine",
+      "snippet": "What Is The Eddie? The Legendary Hawaii Surf Competition That Only Takes Place When Waves Reach 40 Feet Has Been Held Just 11 Times Parade Magazine",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9aMFF2U1VaMHZfRTBnbXg2SVdielFMTGg5Q2NtTEEwaGtwUldZa2pOMlhZMkU2dnJnRy1JMjZCUnUxZGNVcVQ5ZC1OTGU4emQ5RmhabWs2UVBCejFnMTkxeUE5OHE4TVRCZE95MkNRanlpUEU?oc=5",
+      "date": "2026-12-18T02:00:25.000Z",
+      "tags": [
+        "surf"
+      ]
+    },
+    {
+      "id": "107875c5527f",
+      "source": "google_kite",
+      "source_name": "Google News: Kitesurfing",
+      "title": "GKA launches new Freestyle format - Mysailing",
+      "snippet": "GKA launches new Freestyle format Mysailing",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9kVWpaRUgwR0gxSDF1WVZhSDNHYWs1RTNCVUdMZ2ZUZjYxNVVuTUNlX2VDRzQ0alRiUlNSSm53cEZqM2ZVTmhkNHNXV1RjcGI2WFEtaHBrWS1BQlBPTU4tZkJVd3BhWnRaUEMtc3JXVzQ?oc=5",
+      "date": "2026-12-18T00:20:48.000Z",
+      "tags": [
+        "kite"
+      ]
+    },
+    {
+      "id": "a3f279a1d126",
+      "source": "google_surf",
+      "source_name": "Google News: Surfing",
+      "title": "World Surf League Snuffs J-Bay Again, But the Challenger Series Could Fill the Void - The Inertia",
+      "snippet": "World Surf League Snuffs J-Bay Again, But the Challenger Series Could Fill the Void The Inertia",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOM1V1cktUc200RkpyUWxWY3NpVENzQkl4Ti1PVGpUS1Z1Z3RlUU1Rd1pzQS1UTkpXZ042SXhiVFNIWkZKVllxdi03MWltR2kyYkZ0YXFYN0I0OGd1aEZvOWV4MHhiVlpBU3d0R2s1MC1tYUdxTDdMOFhaTXdpWGxSNGN1MWZqY0xMSEFMbC10TkJrNm54cWc?oc=5",
+      "date": "2026-12-17T23:07:28.000Z",
+      "tags": [
+        "surf"
+      ]
+    },
+    {
+      "id": "21db64a1ab6f",
+      "source": "google_kite",
+      "source_name": "Google News: Kitesurfing",
+      "title": "GKA launches new Freestyle format for 2027 and announces new season calendar - Sail-World.com",
+      "snippet": "GKA launches new Freestyle format for 2027 and announces new season calendar Sail-World.com",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNSTd0Tkdsd000MURoNFR1SEJucGNzZnVCSm51anc2al9UNms4bnc5dVBtYVhHMGdFUkJGdW1QYjNSd08yYkptTEt2QzNQRWlVdUFNajY1cF9QZVk1Zk5RMmM4WDFKVXVkcl9NS1JReHRGOFBQMThfSVRaUUdkNmEwb0JBVXY4RnozM2szSG5MbEY1QQ?oc=5",
+      "date": "2026-12-17T18:37:00.000Z",
       "tags": [
         "kite"
       ]
@@ -177,215 +357,27 @@
       ]
     },
     {
-      "id": "44c0adcdfdcb",
-      "source": "windsurf_uk",
-      "source_name": "Windsurf Magazine",
-      "title": "VOLUME 2 WINDSURFER MAGAZINE OUT SOON!",
-      "snippet": "VOLUME 2 WINDSURFER MAGAZINE OUT SOON! VOLUME 2 WINDSURFER MAGAZINE OUT SOON! The team at Windsurfer Magazine are excited to share the news that Volume 2 of Wi…",
-      "url": "https://www.windsurf.co.uk/volume-2-windsurfer-magazine-out-soon/",
-      "date": "2026-12-16T06:09:48.000Z",
-      "image": "https://www.windsurf.co.uk/wp-content/uploads/2026/12/JC-Magazine-Stack-Mockup-copy-800x600.jpg",
+      "id": "0ee09f52efe4",
+      "source": "google_surf",
+      "source_name": "Google News: Surfing",
+      "title": "Council Approves San Clemente as Host of 2027 World SUP and Paddleboard Championships - picketfencemedia.com",
+      "snippet": "Council Approves San Clemente as Host of 2027 World SUP and Paddleboard Championships picketfencemedia.com",
+      "url": "https://news.google.com/rss/articles/CBMioAJBVV95cUxNNnBlY01FZndyS2FWS09hZnJMUnUyWXVBYnVaYWNUX2hJQUsxei1RdkcwVjFTQ0p4RFo4Y2NVc3VPQWhoQXk4cjdoVlBUSlpKNm8wZXZaYVRud2dQQ1RpYnZYdVN5SUhuNnBCX2pmMmpIMnpYZXVFNHhuc1dpbE9XaWhXWGtETF9RbE5NNDJrOHJfWE1rZVJaX0dhUm5KdzFhSmVTSXh3dnBNRjEyWGxia1lYNnJhOUlmeEZvREZjdWczTDlqQ0pKbi1tTTFjNi1nQ0pPelhralR1c0ltS2p1UGtTTExJTXI5NUpJcmx2X0ZSRlBqaDFPTkQ5emVxclFjLU52SlN2dGRFdUNyUzFDcEpNeGx0djVrcTlERTEtcWg?oc=5",
+      "date": "2026-12-17T08:15:00.000Z",
       "tags": [
-        "wind"
+        "surf"
       ]
     },
     {
-      "id": "355ac877bcdb",
-      "source": "windsurf_uk",
-      "source_name": "Windsurf Magazine",
-      "title": "NEXT ON TOUR: YOUTH WINDSURFING CAMPS",
-      "snippet": "NEXT ON TOUR: YOUTH WINDSURFING CAMPS NEXT ON TOUR: YOUTH WINDSURFING CAMPS Pauline Katz the organizer behind the incredibly successful Girls on Tour Windsurfi…",
-      "url": "https://www.windsurf.co.uk/next-on-tour-youth-windsurfing-camps/",
-      "date": "2026-12-15T15:02:32.000Z",
-      "image": "https://www.windsurf.co.uk/wp-content/uploads/2026/12/thumbnail-1-copy-2-800x600.jpg",
+      "id": "5310e00da0bd",
+      "source": "google_surf",
+      "source_name": "Google News: Surfing",
+      "title": "World Surf League Announces 2027 Championship Tour Schedule - World Surf League",
+      "snippet": "World Surf League Announces 2027 Championship Tour Schedule World Surf League",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOVy1kVlpacHJQNnMwTjVFR084a19yZHZDZEdyQnV3Yk9mUFhjSDZ2Qk9aSDRXSGFSc3kyRVY3OWUyU1RGUTBtaklOaVg0Tk5ud1FuckYwS3JwY0h4QThUdXVwU2hiRWl1MkpBX0Q4UEFRMXlJRlpKczFzNjVJQm5Pbk52eHprSHRVZHN1RHlUUW8wcnVLUFJRYk5ydWE5ZWZwNFIweGtKQQ?oc=5",
+      "date": "2026-12-17T01:55:36.000Z",
       "tags": [
-        "wind"
-      ]
-    },
-    {
-      "id": "b6d09c7a4e67",
-      "source": "windsurf_uk",
-      "source_name": "Windsurf Magazine",
-      "title": "NEILPRYDE: RIGMORALE 1990",
-      "snippet": "NEILPRYDE: RIGMORALE 1990 NEILPRYDE: RIGMORALE 1990 Let’s rewind to 1990 and the days of the classic NeilPryde videos. Rigmorale was a Robert Masters Productio…",
-      "url": "https://www.windsurf.co.uk/neilpryde-rigmorale-1990/",
-      "date": "2026-12-15T10:26:00.000Z",
-      "image": "https://www.windsurf.co.uk/wp-content/uploads/2026/09/neilpryde-rigmorale-1990-800x600.jpg",
-      "tags": [
-        "wind"
-      ]
-    },
-    {
-      "id": "d7e8c6e52096",
-      "source": "google_wing",
-      "source_name": "Google News: Wing Foil",
-      "title": "2026 Wingfoil Racing World Cup - Yachts and Yachting Online",
-      "snippet": "2026 Wingfoil Racing World Cup Yachts and Yachting Online",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBlaXRPc3A1VDNuU2FoSGpDMjZBRGhyNjliWWRNa3h1dUp5cTlqYWNjUnVLMFV6Y1g4QnNYb2FmbWJGR3ZXOXd5NXlTcFpmQWw4b0JJVHRwQlZiUQ?oc=5",
-      "date": "2026-12-15T01:08:51.000Z",
-      "tags": [
-        "wing"
-      ]
-    },
-    {
-      "id": "1472c9a1f633",
-      "source": "google_kite",
-      "source_name": "Google News: Kitesurfing",
-      "title": "Club Med to Debut First-Ever Kitesurfing School at New Morocco Resort - Travel Market Report",
-      "snippet": "Club Med to Debut First-Ever Kitesurfing School at New Morocco Resort Travel Market Report",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOM3pjdmdURFhBM1hfN1NtWGZfSHU4aDRvOVhoR1V1U3I4NVVISmx3cnc4TE1GenM2Nkxqb20xYndSVFE1RkZ3SDYtMi1WWlVuMGxmbEluc2dSVmV5X1B2UnB0RTBaa25UcjR6MHgyYzdrLXdXUDRFUV9fV19fak16OXhUQ2Ftbm04Z19SSzJqNjFTbUZmRXN1aEF5MDM5LU9vLVlhSXYxdS1XMThfaDFmcmN3cjFGdi1YWHB5UUxVU1h6VUdJQ3V1Vk9kcUZCdw?oc=5",
-      "date": "2026-12-15T00:22:43.000Z",
-      "tags": [
-        "kite"
-      ]
-    },
-    {
-      "id": "f75641fe7201",
-      "source": "windsurf_uk",
-      "source_name": "Windsurf Magazine",
-      "title": "PEAHI: RIDING THE GIANTS",
-      "snippet": "PEAHI: RIDING THE GIANTS PEAHI: RIDING THE GIANTS The first monster swell of the season rolled into Maui last Monday and Tuesday, sending some serious waves in…",
-      "url": "https://www.windsurf.co.uk/peahi-riding-the-giants/",
-      "date": "2026-12-13T20:49:27.000Z",
-      "image": "https://www.windsurf.co.uk/wp-content/uploads/2026/12/peahi-riding-the-giants-800x600.jpg",
-      "tags": [
-        "wind"
-      ]
-    },
-    {
-      "id": "9cd49c97a6b9",
-      "source": "windsurf_uk",
-      "source_name": "Windsurf Magazine",
-      "title": "FRESH TRACKS: ROBBY SWIFT GOES SOLO AT HO’OKIPA",
-      "snippet": "FRESH TRACKS: ROBBY SWIFT GOES SOLO AT HO'OKIPA FRESH TRACKS: ROBBY SWIFT GOES SOLO AT HO’OKIPA Ho’okipa all to yourself…well that is almost unheard of…Althoug…",
-      "url": "https://www.windsurf.co.uk/fresh-tracks-robby-swift-goes-solo-at-hookipa/",
-      "date": "2026-12-13T06:01:34.000Z",
-      "image": "https://www.windsurf.co.uk/wp-content/uploads/2026/12/DJI_20261210031552_0396_D-800x600.jpg",
-      "tags": [
-        "wind"
-      ]
-    },
-    {
-      "id": "1d8470d6f93b",
-      "source": "windsurf_uk",
-      "source_name": "Windsurf Magazine",
-      "title": "GEORGE GRISLEY: ULTIMATE GUIDE TO JERICOACOARA",
-      "snippet": "GEORGE GRISLEY: ULTIMATE GUIDE TO JERICOACOARA GEORGE GRISLEY: ULTIMATE GUIDE TO JERICOACOARA George Grisley has put together a comprehensive guide to one of h…",
-      "url": "https://www.windsurf.co.uk/george-grisley-ultimate-guide-to-jericoacoara/",
-      "date": "2026-12-13T04:42:27.000Z",
-      "image": "https://www.windsurf.co.uk/wp-content/uploads/2026/12/george-grisley-ultimate-guide-to-800x600.jpg",
-      "tags": [
-        "wind"
-      ]
-    },
-    {
-      "id": "df3ac0aa6f7a",
-      "source": "google_kite",
-      "source_name": "Google News: Kitesurfing",
-      "title": "Former Davis man dies in kiteboarding mishap - The Davis Enterprise",
-      "snippet": "Former Davis man dies in kiteboarding mishap The Davis Enterprise",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQT3JFZUNHa3Vud2ZvYk90QWlLV2taVVVmUlpZd3Vaa1RZclZwY285bDBPLThHZlllRUFvNkU2YTlTTHlsQjNpYVQydDVHNnd6NTI2Z1lxQWtqanFGVEdqS1NIcksyUkZaSkVaTEN3TEJhYjU2NE5UVTRHOEowTnN1TDl1WWdTRWZ6aHhwa2F2bjU2SWo0Szk1cGNWVm5yZzZlb2ZXRzdRdmxCUmZWVWFZRW5DMUdiUWY3dW5pUFZoQ3p0X2pJLThTUXo1Zw?oc=5",
-      "date": "2026-12-11T19:55:00.000Z",
-      "tags": [
-        "kite"
-      ]
-    },
-    {
-      "id": "ddbbf74a83a7",
-      "source": "google_kite",
-      "source_name": "Google News: Kitesurfing",
-      "title": "Kish Hosts Kiteboarding Championships - Photo news - Tasnim News Agency - Tasnim",
-      "snippet": "Kish Hosts Kiteboarding Championships - Photo news - Tasnim News Agency Tasnim",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPVjl3S3otMkxyc3JFV0VpNmRzUmxTanhUT09QZldGdnhKTVZ6VnlsaWJBaDREUGNzaEdrYks4OTAtbk9qRS0wRlVGTGs5OWt6WmxyZFRGdjd5RjR4N01LUER5dy1uZ2d3YVM5ZUpNbDB3WC03TmRUM0UxWmJTNnlzMTFrdDB1VHppdjR3R0IyeFpORGkzTHc?oc=5",
-      "date": "2026-12-11T11:56:31.000Z",
-      "tags": [
-        "kite"
-      ]
-    },
-    {
-      "id": "3056ecde6e14",
-      "source": "windsurf_uk",
-      "source_name": "Windsurf Magazine",
-      "title": "MARC PARE: SIMMER EQUIPMENT SET UP",
-      "snippet": "MARC PARE: SIMMER EQUIPMENT SET UP MARC PARE: SIMMER EQUIPMENT SET UP Ben Proffitt from Windsurfing TV caught up with two-time world champion Marc Paré in Chil…",
-      "url": "https://www.windsurf.co.uk/marc-pare-simmer-equipment-set-up/",
-      "date": "2026-12-09T17:46:59.000Z",
-      "image": "https://www.windsurf.co.uk/wp-content/uploads/2026/12/marc-pare-simmer-equipment-set-u-800x600.jpg",
-      "tags": [
-        "wind"
-      ]
-    },
-    {
-      "id": "e9627f212f4b",
-      "source": "google_kite",
-      "source_name": "Google News: Kitesurfing",
-      "title": "Retired tennis star Eugenie Bouchard takes on kiteboarding during Caribbean getaway - Chosunbiz",
-      "snippet": "Retired tennis star Eugenie Bouchard takes on kiteboarding during Caribbean getaway Chosunbiz",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9ubC1ETWdPajdhR1VRTzU3NVBodG9vSW0zZ2FtcnlHeTJhWmI1Sk5TSmN2Q3ItWUJ1VFlXclRqUmIwcmFWbTFNeVN1SDRZNHBuUTM2dEw5ak02QjVYQWpGaEEyVzdDUnBzS3JZeXNLdnFFSDZoWGJTM1dFMjMxOHfSAZMBQVVfeXFMTUdVak9aTHFtY09jdzAwZl9XQlk4SEhOX2dQdEtEZFVvVHdvN0xraDR6VXNDQzZNMHF6elVOWXEyQ1pwOVZhM01Dc3I5a3owbk5GMEVVR0hZbnRhQjJ2Tmh1UmluMnBXZlc0NFpfVXFqejJnMGJaTlRnMXdCYWFvYWVlMzcwRGtSa2JuS3owYld1YmVZ?oc=5",
-      "date": "2026-12-09T08:00:00.000Z",
-      "tags": [
-        "kite"
-      ]
-    },
-    {
-      "id": "7c748ef84ada",
-      "source": "windsurf_uk",
-      "source_name": "Windsurf Magazine",
-      "title": "TICKETS ON SALE NOW FOR THE 2027 RYA DINGHY AND WATERSPORTS SHOW!",
-      "snippet": "TICKETS ON SALE NOW FOR THE 2027 RYA DINGHY AND WATERSPORTS SHOW! TICKETS ON SALE NOW FOR THE 2027 RYA DINGHY AND WATERSPORTS SHOW! The countdown is on! The RY…",
-      "url": "https://www.windsurf.co.uk/tickets-on-sale-now-for-the-2027-rya-dinghy-and-watersports-show/",
-      "date": "2026-12-09T01:55:57.000Z",
-      "image": "https://www.windsurf.co.uk/wp-content/uploads/2025/11/494074913_1273808138080730_3276083044323021115_n-800x600.jpg",
-      "tags": [
-        "wind"
-      ]
-    },
-    {
-      "id": "37fd1180db84",
-      "source": "google_kite",
-      "source_name": "Google News: Kitesurfing",
-      "title": "Wimbledon finalist stuns in tiny bikini as she's seen 'draped over' kitesurfer - The Irish Sun",
-      "snippet": "Wimbledon finalist stuns in tiny bikini as she's seen 'draped over' kitesurfer The Irish Sun",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNWkJPekRiekNHSTBhaDNTT0pOa3cyTDZ0RlgwNzJzQ1MxOHlmbnlpNFVVU1M5ZE95NzhpOVRlWk5yTEVhcDd3WFZ1NnpVRTg1Q3RzLTFzUmxRMDQ1Q0Vvem5KWHBUdURTcXozNlZYdHNPLTlKbVB3aUdVY1BtaE1OR0lLWnVNSldab3NhbGNidUFnTmtGMHJaa0ZB?oc=5",
-      "date": "2026-12-08T08:00:00.000Z",
-      "tags": [
-        "kite"
-      ]
-    },
-    {
-      "id": "ae5ce6bb67ef",
-      "source": "google_kite",
-      "source_name": "Google News: Kitesurfing",
-      "title": "Retired Cal Fire chief dies kiteboarding in Brazil, colleague says - KRON4",
-      "snippet": "Retired Cal Fire chief dies kiteboarding in Brazil, colleague says KRON4",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQVWNQSkVUdXk2c1hvSmdIYnIyc3lqYVpLc0JxSVU3dm5kY0VxNGRXb0F2aEF3TVN5emV3TzUyUU80WU50Q1htYzZrenNaUG5BdGl1MGNacHJpY1U4WHZlQk9JSHVaR2xuTXlBOWdCRlZyb2h5TG41bEtGTEtoSzVMbl9uNXJkaXN1VGNqYjVndkdCenM0NlZPZS1pUEhjUHZyaGtlUtIBqgFBVV95cUxQeFZ4NVFObVU1X2NZanRGQkpqSmlrdmk0MmhEMUh4S1ZZQkk0WmxzZW9lbHNGZkRUNG5qVlRNWHB3ZlIwdG5xUFNjSWJZZHRxN09mRmItMzM5NThHSFlfV2ZqeHhHMTdmSWcycU5tZWtsekdmQTc3bm5ZYzdCajJFNUdiX2N1UGswcHAwZjZfZjNwcFNTTF9OZEhCeXdmUGluVHpLLUsxTXYyZw?oc=5",
-      "date": "2026-12-07T08:00:00.000Z",
-      "tags": [
-        "kite"
-      ]
-    },
-    {
-      "id": "c72aa8f3b428",
-      "source": "google_kite",
-      "source_name": "Google News: Kitesurfing",
-      "title": "Retired Cal Fire chief from Bay Area dies while kiteboarding in Brazil - San Francisco Chronicle",
-      "snippet": "Retired Cal Fire chief from Bay Area dies while kiteboarding in Brazil San Francisco Chronicle",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOdWVvbkI0M2Q3LWdrWU9rWlF4bXNSdUE5WUdtQWtQbnN4ZXJRc1JuYmR2Z0VkMmk1Y1dpbXhrX25aUDB1ZFZITlZ3aW85RG9XYjlDRE16MkRRcWN2ekp5OS0yeV90M2hKWVdEX3c3R0JEYm82NUtPN1YwU3lTcXlCQ2s0SDhya3lKMHIzag?oc=5",
-      "date": "2026-12-07T08:00:00.000Z",
-      "tags": [
-        "kite"
-      ]
-    },
-    {
-      "id": "395749e8cf2e",
-      "source": "google_kite",
-      "source_name": "Google News: Kitesurfing",
-      "title": "Retired Cal Fire chief dies kiteboarding in Brazil, colleague says - AOL.com",
-      "snippet": "Retired Cal Fire chief dies kiteboarding in Brazil, colleague says AOL.com",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1YY0VXYlVQOVRYd2JleFJzSUNneFBNV0dlNkR1bzVnWmE2dDV0UWNJWEJqVURiTF9nSDdmMW12MlBzQUVIY2ZxVktQaGNJTFdrRE9WWFRDYTl6dlNkV2xyVExTaWNSVVhOUUZkelNqSmV2V3oteWF5eDk2WQ?oc=5",
-      "date": "2026-12-07T08:00:00.000Z",
-      "tags": [
-        "kite"
+        "surf"
       ]
     }
   ]
