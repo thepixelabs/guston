@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-18T11:56:51.430Z",
+  "generated_at": "2026-12-19T11:27:47.668Z",
   "source_status": {
     "gka": "ok",
     "wsl": "ok",
-    "pwa": "ok",
+    "pwa": "failed",
     "gwa": "ok"
   },
   "items": [
