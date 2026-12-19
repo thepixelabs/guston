@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T05:08:14.799Z",
+  "generated_at": "2026-12-19T12:00:26.873Z",
   "source_status": {
     "iksurfmag": "ok",
     "windsurf_uk": "ok",
@@ -8,6 +8,56 @@
     "google_surf": "ok"
   },
   "items": [
+    {
+      "id": "cfdcc5f6c529",
+      "source": "google_surf",
+      "source_name": "Google News: Surfing",
+      "title": "Malaysian Women Surfers Ride Waves In Pursuit Of Sporting Dreams - ETV Bharat",
+      "snippet": "Malaysian Women Surfers Ride Waves In Pursuit Of Sporting Dreams ETV Bharat",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNM2o3UlBPVW9Od3BoNlkxWUFwTlRnZHh5cjgwOWM0RHp1YlRxSFloWmJaMTVBWGdYV1ZvNWlQM3lsYzR1WkVtQ1NUMHVaOVF3R3VHc1hLU2xzMVlvTzZ3TlQ4cTNSSkNEXzdSWmJlaVpRdXJlYlB0NUtscWVBUlcxTFlSdXg3MDZBYkU1UnRNYl9KdzR5VVhtM1hFeXlGRzR2b2lpMnh6bFZ0Uks4eE8xa0VzUm14UdIBuwFBVV95cUxNa2x6Ujc5bi12TkI5c3JsLVhoWE5OOEZNN2k1enljYWd0X2NHQlNHX0pSbklWTkktVTU1cGdMNnlZd1FRS19KR0ZHdG5sX3I3eHdLdGxRc0hNYy1oNU5Zd3JvSjlhanRvSmpqc3E5eGp5UGVvRlpRVzNNRnlLVERBa0FZbzRSUk12RWRVaDVzakhBVkozNW1PaXlfMUpkMU1VNE9lR2VNcnRLM1NsMlRlZVhYemhKQW81LV9v?oc=5",
+      "date": "2026-12-19T09:13:50.000Z",
+      "tags": [
+        "surf"
+      ]
+    },
+    {
+      "id": "9a73f49bf911",
+      "source": "iksurfmag",
+      "source_name": "IKSURFMAG",
+      "title": "Slow-mo send over Table Mountain #kitesurfing #capetown",
+      "snippet": "The iconic shot jumping over table mountain. The post Slow-mo send over Table Mountain #kitesurfing #capetown first appeared on IKSURF.",
+      "url": "https://www.iksurfmag.com/kitesurfing-news/2026/12/slow-mo-send-over-table-mountain-kitesurfing-capetown/",
+      "date": "2026-12-19T09:00:00.000Z",
+      "image": "https://www.iksurfmag.com/wp-content/uploads/2026/12/maxresdefault-64.jpg",
+      "tags": [
+        "kite"
+      ]
+    },
+    {
+      "id": "6ea5d1238476",
+      "source": "windsurf_uk",
+      "source_name": "Windsurf Magazine",
+      "title": "A LIFE OF GIVING: BRIAN TALMA",
+      "snippet": "A LIFE OF GIVING: BRIAN TALMA A LIFE OF GIVING: BRIAN TALMA More than just a windsurfer, Brian Talma has spent a lifetime giving back to his community and shar…",
+      "url": "https://www.windsurf.co.uk/a-life-of-giving-brian-talma/",
+      "date": "2026-12-19T08:41:10.000Z",
+      "image": "https://www.windsurf.co.uk/wp-content/uploads/2026/12/a-life-of-giving-brian-talma-800x600.jpg",
+      "tags": [
+        "wind"
+      ]
+    },
+    {
+      "id": "28d5b018ca2e",
+      "source": "google_surf",
+      "source_name": "Google News: Surfing",
+      "title": "World Surf League announces 2027 Championship Tour schedule, ending at Pipeline - KHON2",
+      "snippet": "World Surf League announces 2027 Championship Tour schedule, ending at Pipeline KHON2",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNMFRUOTFiMGNSNlNma3lWTGllV0tsc0tVcTIxYVozOUhfMW13OEpjS1lDdC1DaGdFWkx0Tk5tbk4yVGREX2hvS3VtYmhpb2FoSkctVEIwdk1vVmY2R1lQNU9mNVlCOWxqcmlMclZBSV9HTkxtSFNPNy1lYWNqdUtOMjhacjlrVEJmaFNiem9UYXg5YzhkMEdUUXpRS2FTc0xKNmN6cHh6VjdzNmVU0gGyAUFVX3lxTE1ScGs3dEszaWpMTjFqR08tYzdsOVozei1pc1FjcnZfeXZrQ1B2N0pXVDhzY0JIUDBNR003NkJhQ1JCUlVfTGoxbWVLcUtIQmpEUVBDcmdFOXJwMEhWekdUbmJ2WWo3SXFLZG9Cdk96WHc1T1NMTTIySm4yNmt5eW90ck0zQTRKeFFjN1N6SVpDWDdRcjdTUk9DVVk0ZzY1M3VTRnYxZzU1dVFZWTlQVWQ1WEE?oc=5",
+      "date": "2026-12-19T05:42:10.000Z",
+      "tags": [
+        "surf"
+      ]
+    },
     {
       "id": "99a52793b774",
       "source": "google_surf",
@@ -283,18 +333,6 @@
       ]
     },
     {
-      "id": "0ee09f52efe4",
-      "source": "google_surf",
-      "source_name": "Google News: Surfing",
-      "title": "Council Approves San Clemente as Host of 2027 World SUP and Paddleboard Championships - picketfencemedia.com",
-      "snippet": "Council Approves San Clemente as Host of 2027 World SUP and Paddleboard Championships picketfencemedia.com",
-      "url": "https://news.google.com/rss/articles/CBMioAJBVV95cUxNNnBlY01FZndyS2FWS09hZnJMUnUyWXVBYnVaYWNUX2hJQUsxei1RdkcwVjFTQ0p4RFo4Y2NVc3VPQWhoQXk4cjdoVlBUSlpKNm8wZXZaYVRud2dQQ1RpYnZYdVN5SUhuNnBCX2pmMmpIMnpYZXVFNHhuc1dpbE9XaWhXWGtETF9RbE5NNDJrOHJfWE1rZVJaX0dhUm5KdzFhSmVTSXh3dnBNRjEyWGxia1lYNnJhOUlmeEZvREZjdWczTDlqQ0pKbi1tTTFjNi1nQ0pPelhralR1c0ltS2p1UGtTTExJTXI5NUpJcmx2X0ZSRlBqaDFPTkQ5emVxclFjLU52SlN2dGRFdUNyUzFDcEpNeGx0djVrcTlERTEtcWg?oc=5",
-      "date": "2026-12-17T08:15:00.000Z",
-      "tags": [
-        "surf"
-      ]
-    },
-    {
       "id": "d74ed8803dd9",
       "source": "google_surf",
       "source_name": "Google News: Surfing",
@@ -331,19 +369,6 @@
       ]
     },
     {
-      "id": "8d5612db24b5",
-      "source": "iksurfmag",
-      "source_name": "IKSURFMAG",
-      "title": "Mystic: Don’t Forget to Buy Your Presents!",
-      "snippet": "Still have a few gifts left to sort? We’ve got you covered. Explore the Mystic Gift Guide and find something they’ll love, whether it’s for their next session…",
-      "url": "https://www.iksurfmag.com/kitesurfing-news/2026/12/mystic-dont-forget-to-buy-your-presents/",
-      "date": "2026-12-16T18:00:00.000Z",
-      "image": "https://www.iksurfmag.com/wp-content/uploads/2026/12/02-mystic-gift-guide.jpg",
-      "tags": [
-        "kite"
-      ]
-    },
-    {
       "id": "0b4a0814f1c2",
       "source": "google_surf",
       "source_name": "Google News: Surfing",
@@ -353,31 +378,6 @@
       "date": "2026-12-16T16:00:00.000Z",
       "tags": [
         "surf"
-      ]
-    },
-    {
-      "id": "690e038ac99c",
-      "source": "google_surf",
-      "source_name": "Google News: Surfing",
-      "title": "Strong Performances and Major Upsets Shape Day 6 of the Hainan Corona Cero Pro - World Surf League",
-      "snippet": "Strong Performances and Major Upsets Shape Day 6 of the Hainan Corona Cero Pro World Surf League",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNNWlxTDVDNjQzbmtwRFFmTW0xZGdVSFdXMXMzeXVHWnZIYzVhMVBWUWFWX2RNV25DbkpRVjlfVlRtWElhekhlS19sMnZ1LVBxUl96Y1FraC1ma0pyTzU2QlJVOWN2dk5QYzF6eHlqZXhJZ3VPVzRCc0Zma1hHaXNLandDcTZZZmV4WDBXd016VDBhdUp6OFE3MFk0RTQ5U0RrVE9za1ktd1NoSGpLYi0wQXRBc2R1UlNjX0tRbEtKNGU?oc=5",
-      "date": "2026-12-16T11:02:32.000Z",
-      "tags": [
-        "surf"
-      ]
-    },
-    {
-      "id": "44c0adcdfdcb",
-      "source": "windsurf_uk",
-      "source_name": "Windsurf Magazine",
-      "title": "VOLUME 2 WINDSURFER MAGAZINE OUT SOON!",
-      "snippet": "VOLUME 2 WINDSURFER MAGAZINE OUT SOON! VOLUME 2 WINDSURFER MAGAZINE OUT SOON! The team at Windsurfer Magazine are excited to share the news that Volume 2 of Wi…",
-      "url": "https://www.windsurf.co.uk/volume-2-windsurfer-magazine-out-soon/",
-      "date": "2026-12-16T06:09:48.000Z",
-      "image": "https://www.windsurf.co.uk/wp-content/uploads/2026/12/JC-Magazine-Stack-Mockup-copy-800x600.jpg",
-      "tags": [
-        "wind"
       ]
     }
   ]
