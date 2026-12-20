@@ -1,13 +1,61 @@
 {
-  "generated_at": "2026-12-19T21:15:25.250Z",
+  "generated_at": "2026-12-20T04:57:10.292Z",
   "source_status": {
     "iksurfmag": "ok",
-    "windsurf_uk": "ok",
+    "windsurf_uk": "failed",
     "google_wing": "ok",
     "google_kite": "ok",
     "google_surf": "ok"
   },
   "items": [
+    {
+      "id": "fc8b75503371",
+      "source": "google_surf",
+      "source_name": "Google News: Surfing",
+      "title": "Aussie Molly Picklum wins back-to-back surfing world titles - ABC News & Headlines – Australian Broadcasting Corporation",
+      "snippet": "Aussie Molly Picklum wins back-to-back surfing world titles ABC News & Headlines – Australian Broadcasting Corporation",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPYUluRDJMM2hYcW9NOTBXYUVWTVhKYkhZUUVIZWJ5QVpuVF9aQXBwak9IT0F6NGtpTXJudGJXS2pBcmxEMkI4cFM0UWMyMDBnVmJfbzZPOW1vMXE1VmNVaXFEZl9xRTM5NnFWN0cwS3pKdENPbmVocnR5dWdxaDBVdnRTVWNWQ3pmZk9QSU1qSjFSTUdYNWZwYVZn?oc=5",
+      "date": "2026-12-20T02:53:47.000Z",
+      "tags": [
+        "surf"
+      ]
+    },
+    {
+      "id": "245a76875b4c",
+      "source": "google_surf",
+      "source_name": "Google News: Surfing",
+      "title": "Tears of Pipeline joy: Aussie wins another world title - The Standard | Warrnambool, VIC",
+      "snippet": "Tears of Pipeline joy: Aussie wins another world title The Standard | Warrnambool, VIC",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxONHBwSEc4cFpIcks4S1ZDV2FpblVjMm1YSzctT3R0QVdhM1JKNjFBeHdKZml5UEotNWd4OGRua3k1NUJkc1hyQzhFT2VxSV9aQVRXeHJJNTFJZG5MTGJjX1AxSk1COWZ6TmVua1pHZi02ckxZeWQ1RTI3UXBzTzhPYnQ1NkMwY3dTRUszSW9QYldUM3dPTFp2RTM5RjY?oc=5",
+      "date": "2026-12-20T01:54:38.000Z",
+      "tags": [
+        "surf"
+      ]
+    },
+    {
+      "id": "28cb50926762",
+      "source": "google_surf",
+      "source_name": "Google News: Surfing",
+      "title": "Molly Picklum wins back-to-back world surfing titles as Medina claims his fourth - The Guardian",
+      "snippet": "Molly Picklum wins back-to-back world surfing titles as Medina claims his fourth The Guardian",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxON0pNbFJibmZuNHQzRlp6SW5KLUlLQ2g0dzRfdEp1RDZFeEszWWRRelJjTXc0R21hb0ozaHZkZVdwbTNhQ2pqR0FYanZIRnJVaEQwUl9FSFdCVGhIUm8yUFNYbFVGc2tib3drc1NNZWxaakdxUUswRjA4RzBabkN6MkxudHpxdlFNUUZNZEZWZnhKYlVHNFp0cWdleFZ6cVYzcnJYeHZRQ2htbk1VU0RyQjdUMGppUVVRelVLZUQ1elBJUjhW?oc=5",
+      "date": "2026-12-20T00:50:00.000Z",
+      "tags": [
+        "surf"
+      ]
+    },
+    {
+      "id": "133864961692",
+      "source": "google_surf",
+      "source_name": "Google News: Surfing",
+      "title": "Brazil's Medina wins fourth world surfing title - KMVU FOX 26 Medford",
+      "snippet": "Brazil's Medina wins fourth world surfing title KMVU FOX 26 Medford",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOYUxUXzFGa0hqV1Z2dFpjeXhuOFpfeDB6eUhicGpBTHd2REEtaUdiamNsMnp3YmgtMXZPN0luWVQwNE9haHpGY3ZZYU1wRHFjRFhIUmE4N29mZ3kwMkxkbG5EQ3RFVnFLSWsxcjFmeFgtcDBOR01mYW5Ib3dvbnBtRTIzR0YxWW1rUHFaWTBNbjZkYUlrQW56a2VLczdUWUNTWDM0dGNSXzZEVld1YTM0dEV2MWJjNnNPTVVXMm16VmQtSGtWUkFaWmtNQkdJY1pGRVNnNHlR?oc=5",
+      "date": "2026-12-19T20:58:34.000Z",
+      "tags": [
+        "surf"
+      ]
+    },
     {
       "id": "768edebba57d",
       "source": "google_surf",
@@ -18,6 +66,19 @@
       "date": "2026-12-19T19:18:25.000Z",
       "tags": [
         "surf"
+      ]
+    },
+    {
+      "id": "a917af24a80f",
+      "source": "iksurfmag",
+      "source_name": "IKSURFMAG",
+      "title": "40 knots in Capetown || Did we beat the world record",
+      "snippet": "The boys rocked up to play, who is ready? When the Cape Doctor shows up this strong, there’s only one thing to do: pump up the small kites and send it. Marijn,…",
+      "url": "https://www.iksurfmag.com/kitesurfing-news/2026/12/40-knots-in-capetown-did-we-beat-the-world-record/",
+      "date": "2026-12-19T18:00:00.000Z",
+      "image": "https://www.iksurfmag.com/wp-content/uploads/2026/12/maxresdefault-66.jpg",
+      "tags": [
+        "kite"
       ]
     },
     {
@@ -83,19 +144,6 @@
       ]
     },
     {
-      "id": "6ea5d1238476",
-      "source": "windsurf_uk",
-      "source_name": "Windsurf Magazine",
-      "title": "A LIFE OF GIVING: BRIAN TALMA",
-      "snippet": "A LIFE OF GIVING: BRIAN TALMA A LIFE OF GIVING: BRIAN TALMA More than just a windsurfer, Brian Talma has spent a lifetime giving back to his community and shar…",
-      "url": "https://www.windsurf.co.uk/a-life-of-giving-brian-talma/",
-      "date": "2026-12-19T08:41:10.000Z",
-      "image": "https://www.windsurf.co.uk/wp-content/uploads/2026/12/a-life-of-giving-brian-talma-800x600.jpg",
-      "tags": [
-        "wind"
-      ]
-    },
-    {
       "id": "28d5b018ca2e",
       "source": "google_surf",
       "source_name": "Google News: Surfing",
@@ -117,18 +165,6 @@
       "date": "2026-12-18T21:07:27.000Z",
       "tags": [
         "surf"
-      ]
-    },
-    {
-      "id": "36e65145d957",
-      "source": "google_kite",
-      "source_name": "Google News: Kitesurfing",
-      "title": "Charles Owen Kylo Dial-Fit Watersports Helmet With Removable Peak - For Kayak, Canoe, Kitesurf & Sailing - umlconnector.com",
-      "snippet": "Charles Owen Kylo Dial-Fit Watersports Helmet With Removable Peak - For Kayak, Canoe, Kitesurf & Sailing umlconnector.com",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPd3NWRmFQcXdyQ1NtMmNBdzNWaG5GUVZvQkZCNmk1X0g1ZXJXcGtVWXNnZlo0dk9qSWVVZHdaaDRuaU82UEFmOGR2aTRRNFRxTlpHU3BTN0s0bUNMX2w0Z3U3ODhFQ1F6eUxmRUFxdUZ2OThneXh6bVNURmVKQWVXUldaTTlrWHVHMXFqZzFpcl96LWUwZTJ4RllGZzU2RzQ?oc=5",
-      "date": "2026-12-18T19:40:25.000Z",
-      "tags": [
-        "kite"
       ]
     },
     {
@@ -233,28 +269,15 @@
       ]
     },
     {
-      "id": "a92e116017d2",
+      "id": "222458c65b41",
       "source": "google_kite",
       "source_name": "Google News: Kitesurfing",
       "title": "Belgian kitesurfer Koen Darras wants to cross the Atlantic Ocean - Watersport-TV",
       "snippet": "Belgian kitesurfer Koen Darras wants to cross the Atlantic Ocean Watersport-TV",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQMlJoN1VWQ2t6ZkJtaDljRTR4dXdSYmN3aDNVcHJydlpQa3hnSkdMRFJ0a1cyamwzMEM5bExGWlozUHgtQU96MTBiSFF3MFhWQV9KUDRUV0kyVk1HNGJJeEVYdTExYlQyNXBCOGhYVVpQTXloTktQbU85eEluSWtLZDlFX25Ha2U2RVF6ay1oWDViWGFmWEdWTGEwWVZsanRVeWdZag?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPbmdEd0pDM004QjNFV2dMUVMycUFQa1A1TFFjNXpHQmd4dnJucTZ0U184UERxaUVyQ213SG1OZnI0RzZRb0p1aWJGNHdEeWFxYmtneFY5eWJwSnVTRUpwSG9pb1FkcjFtem9tdEU5LW56RUVaY0Z2T19qWHZEVmJ1OGJicml0N1lCd2lTNXAwU2laVVktZ3FxMnVhZEd2QUk?oc=5",
       "date": "2026-12-18T07:27:57.000Z",
       "tags": [
         "kite"
-      ]
-    },
-    {
-      "id": "b36590419eb7",
-      "source": "windsurf_uk",
-      "source_name": "Windsurf Magazine",
-      "title": "WINDSURFING DIVAS: THE GIRLS OF CLUB VASS",
-      "snippet": "WINDSURFING DIVAS: THE GIRLS OF CLUB VASS WINDSURFING DIVAS: THE GIRLS OF CLUB VASS We caught up with Rachel Pyke, Phoebe Pyke, Caitlin Boothroyd and Olivia Ro…",
-      "url": "https://www.windsurf.co.uk/windsurfing-divas-the-girls-of-club-vass/",
-      "date": "2026-12-18T07:17:14.000Z",
-      "image": "https://www.windsurf.co.uk/wp-content/uploads/2026/11/IMG_8971-800x600.jpg",
-      "tags": [
-        "wind"
       ]
     },
     {
@@ -276,31 +299,7 @@
       "title": "What Is The Eddie? The Legendary Hawaii Surf Competition That Only Takes Place When Waves Reach 40 Feet Has Been Held Just 11 Times - Parade Magazine",
       "snippet": "What Is The Eddie? The Legendary Hawaii Surf Competition That Only Takes Place When Waves Reach 40 Feet Has Been Held Just 11 Times Parade Magazine",
       "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9aMFF2U1VaMHZfRTBnbXg2SVdielFMTGg5Q2NtTEEwaGtwUldZa2pOMlhZMkU2dnJnRy1JMjZCUnUxZGNVcVQ5ZC1OTGU4emQ5RmhabWs2UVBCejFnMTkxeUE5OHE4TVRCZE95MkNRanlpUEU?oc=5",
-      "date": "2026-12-18T02:00:25.000Z",
-      "tags": [
-        "surf"
-      ]
-    },
-    {
-      "id": "107875c5527f",
-      "source": "google_kite",
-      "source_name": "Google News: Kitesurfing",
-      "title": "GKA launches new Freestyle format - Mysailing",
-      "snippet": "GKA launches new Freestyle format Mysailing",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9kVWpaRUgwR0gxSDF1WVZhSDNHYWs1RTNCVUdMZ2ZUZjYxNVVuTUNlX2VDRzQ0alRiUlNSSm53cEZqM2ZVTmhkNHNXV1RjcGI2WFEtaHBrWS1BQlBPTU4tZkJVd3BhWnRaUEMtc3JXVzQ?oc=5",
-      "date": "2026-12-18T00:20:48.000Z",
-      "tags": [
-        "kite"
-      ]
-    },
-    {
-      "id": "a3f279a1d126",
-      "source": "google_surf",
-      "source_name": "Google News: Surfing",
-      "title": "World Surf League Snuffs J-Bay Again, But the Challenger Series Could Fill the Void - The Inertia",
-      "snippet": "World Surf League Snuffs J-Bay Again, But the Challenger Series Could Fill the Void The Inertia",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOM1V1cktUc200RkpyUWxWY3NpVENzQkl4Ti1PVGpUS1Z1Z3RlUU1Rd1pzQS1UTkpXZ042SXhiVFNIWkZKVllxdi03MWltR2kyYkZ0YXFYN0I0OGd1aEZvOWV4MHhiVlpBU3d0R2s1MC1tYUdxTDdMOFhaTXdpWGxSNGN1MWZqY0xMSEFMbC10TkJrNm54cWc?oc=5",
-      "date": "2026-12-17T23:07:28.000Z",
+      "date": "2026-12-18T01:58:00.000Z",
       "tags": [
         "surf"
       ]
@@ -344,19 +343,6 @@
       ]
     },
     {
-      "id": "abd67e730d18",
-      "source": "iksurfmag",
-      "source_name": "IKSURFMAG",
-      "title": "Dancing, but make it kiteboarding.",
-      "snippet": "The beauty of kiteboarding The post Dancing, but make it kiteboarding. first appeared on IKSURF.",
-      "url": "https://www.iksurfmag.com/kitesurfing-news/2026/12/dancing-but-make-it-kiteboarding/",
-      "date": "2026-12-17T12:00:00.000Z",
-      "image": "https://www.iksurfmag.com/wp-content/uploads/2026/12/maxresdefault-57.jpg",
-      "tags": [
-        "kite"
-      ]
-    },
-    {
       "id": "0ee09f52efe4",
       "source": "google_surf",
       "source_name": "Google News: Surfing",
@@ -376,6 +362,18 @@
       "snippet": "World Surf League Announces 2027 Championship Tour Schedule World Surf League",
       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOVy1kVlpacHJQNnMwTjVFR084a19yZHZDZEdyQnV3Yk9mUFhjSDZ2Qk9aSDRXSGFSc3kyRVY3OWUyU1RGUTBtaklOaVg0Tk5ud1FuckYwS3JwY0h4QThUdXVwU2hiRWl1MkpBX0Q4UEFRMXlJRlpKczFzNjVJQm5Pbk52eHprSHRVZHN1RHlUUW8wcnVLUFJRYk5ydWE5ZWZwNFIweGtKQQ?oc=5",
       "date": "2026-12-17T01:55:36.000Z",
+      "tags": [
+        "surf"
+      ]
+    },
+    {
+      "id": "526e548f7800",
+      "source": "google_surf",
+      "source_name": "Google News: Surfing",
+      "title": "Massive Surf Halts Lexus Pipe Masters as Picklum and Moore Await World Title Showdown - Sportzhub",
+      "snippet": "Massive Surf Halts Lexus Pipe Masters as Picklum and Moore Await World Title Showdown Sportzhub",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPdlhXODVVUHdwci1KRlA0YldwUE1LSlNCVzRic09IYUkzYVRwejVuRTNyd3FBQzVSd0FzdGRhUXVySlNOb1BKVDJ2Y216NjcybXNST0I4VkJjb2ZENEpSZUtZNEFMSE5MTGpTOGJ6SkxkNm0wcWNvLVUtdHJLMkJZYlRCSF9iZktLRnN0MjA2c1U2cFMwN05xb2dPWDFmZVZUVWNyOFlrN3ZxbTNZREpNRWxpQW5nS1RXN3hkTVRDdU9oZw?oc=5",
+      "date": "2026-12-16T20:58:39.000Z",
       "tags": [
         "surf"
       ]
