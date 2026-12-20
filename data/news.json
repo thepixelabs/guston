@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T12:10:49.633Z",
+  "generated_at": "2026-12-20T17:19:27.045Z",
   "source_status": {
     "iksurfmag": "ok",
     "windsurf_uk": "ok",
@@ -8,6 +8,19 @@
     "google_surf": "ok"
   },
   "items": [
+    {
+      "id": "f42c53847131",
+      "source": "iksurfmag",
+      "source_name": "IKSURFMAG",
+      "title": "Out in the crowds! Sketchy landings means its Cape Town #courtintheact @DUOTONEKiteboarding",
+      "snippet": "Peak times in Cape Town calls for some slightly sketchy landings! The post Out in the crowds! Sketchy landings means its Cape Town #courtintheact @DUOTONEKiteb…",
+      "url": "https://www.iksurfmag.com/kitesurfing-news/2026/12/out-in-the-crowds-sketchy-landings-means-its-cape-town-courtintheact-duotonekiteboarding/",
+      "date": "2026-12-20T12:00:00.000Z",
+      "image": "https://www.iksurfmag.com/wp-content/uploads/2026/12/maxresdefault-68.jpg",
+      "tags": [
+        "kite"
+      ]
+    },
     {
       "id": "995218ab85e9",
       "source": "windsurf_uk",
@@ -41,7 +54,7 @@
       "title": "Pipeline Delivers the Ultimate Showdown as Picklum and Medina Claim World Titles - Adventure Magazine",
       "snippet": "Pipeline Delivers the Ultimate Showdown as Picklum and Medina Claim World Titles Adventure Magazine",
       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOZlVacWxraTE4aE5Tbk4zNXA2RFBBUURCRWI0V1l0VmtJNkZvTGtFcDRtRHBqT2EzN1RNSngtTThxV3lOU29xMVVjc3M1R0R6Q3hnLURFWDQ2Z1BrSWZLUmQxcEFYZEs2NFFMUlRiUnA5djVqOVdFcjY3U0psV1p4RjBNbWNrOTU2M3F0dUctU3FVM2pnME1NSVNYNHRXOU9rcWgzZ1pXZG1RbGMyTnFiekVMOA?oc=5",
-      "date": "2026-12-20T08:19:50.000Z",
+      "date": "2026-12-20T08:22:50.000Z",
       "tags": [
         "surf"
       ]
@@ -367,18 +380,6 @@
       "date": "2026-12-18T01:58:00.000Z",
       "tags": [
         "surf"
-      ]
-    },
-    {
-      "id": "21db64a1ab6f",
-      "source": "google_kite",
-      "source_name": "Google News: Kitesurfing",
-      "title": "GKA launches new Freestyle format for 2027 and announces new season calendar - Sail-World.com",
-      "snippet": "GKA launches new Freestyle format for 2027 and announces new season calendar Sail-World.com",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNSTd0Tkdsd000MURoNFR1SEJucGNzZnVCSm51anc2al9UNms4bnc5dVBtYVhHMGdFUkJGdW1QYjNSd08yYkptTEt2QzNQRWlVdUFNajY1cF9QZVk1Zk5RMmM4WDFKVXVkcl9NS1JReHRGOFBQMThfSVRaUUdkNmEwb0JBVXY4RnozM2szSG5MbEY1QQ?oc=5",
-      "date": "2026-12-17T18:37:00.000Z",
-      "tags": [
-        "kite"
       ]
     }
   ]
