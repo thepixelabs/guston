@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T17:19:27.045Z",
+  "generated_at": "2026-12-20T21:34:33.648Z",
   "source_status": {
     "iksurfmag": "ok",
     "windsurf_uk": "ok",
@@ -8,6 +8,31 @@
     "google_surf": "ok"
   },
   "items": [
+    {
+      "id": "6cd5f2162851",
+      "source": "google_surf",
+      "source_name": "Google News: Surfing",
+      "title": "Surfing World Champions crowned, no Southern California winners - Yahoo Sports",
+      "snippet": "Surfing World Champions crowned, no Southern California winners Yahoo Sports",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNblAxUmFCRjgyVGdPajVWZno3OUF0M1h6Q0VudTdIaUNlNGJzMmZnTEZ5d01UWUFGenVQbHo2ZzdaaVlvZjNCMXYwbl9VS3dFS2NGdUE2aWVRckRCTklrTXdVOU9YTWlEY2xGX3A0aGJET3c2QTh6czJvdmZZWnMwUWNfQ01hRFN4UG9BbDJlOTZuMHBuM3c?oc=5",
+      "date": "2026-12-20T17:22:29.000Z",
+      "tags": [
+        "surf"
+      ]
+    },
+    {
+      "id": "93b9acbc8465",
+      "source": "iksurfmag",
+      "source_name": "IKSURFMAG",
+      "title": "The Reindeer Called in Sick… So Santa Went Kitesurfing #shorts",
+      "snippet": "Santa goes kiteboarding 🎅 The post The Reindeer Called in Sick… So Santa Went Kitesurfing #shorts first appeared on IKSURF.",
+      "url": "https://www.iksurfmag.com/kitesurfing-news/2026/12/the-reindeer-called-in-sick-so-santa-went-kitesurfing-shorts/",
+      "date": "2026-12-20T15:00:00.000Z",
+      "image": "https://www.iksurfmag.com/wp-content/uploads/2026/12/maxresdefault-69.jpg",
+      "tags": [
+        "kite"
+      ]
+    },
     {
       "id": "f42c53847131",
       "source": "iksurfmag",
@@ -54,7 +79,7 @@
       "title": "Pipeline Delivers the Ultimate Showdown as Picklum and Medina Claim World Titles - Adventure Magazine",
       "snippet": "Pipeline Delivers the Ultimate Showdown as Picklum and Medina Claim World Titles Adventure Magazine",
       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOZlVacWxraTE4aE5Tbk4zNXA2RFBBUURCRWI0V1l0VmtJNkZvTGtFcDRtRHBqT2EzN1RNSngtTThxV3lOU29xMVVjc3M1R0R6Q3hnLURFWDQ2Z1BrSWZLUmQxcEFYZEs2NFFMUlRiUnA5djVqOVdFcjY3U0psV1p4RjBNbWNrOTU2M3F0dUctU3FVM2pnME1NSVNYNHRXOU9rcWgzZ1pXZG1RbGMyTnFiekVMOA?oc=5",
-      "date": "2026-12-20T08:22:50.000Z",
+      "date": "2026-12-20T08:22:51.000Z",
       "tags": [
         "surf"
       ]
@@ -130,6 +155,18 @@
       "date": "2026-12-19T22:20:37.000Z",
       "tags": [
         "surf"
+      ]
+    },
+    {
+      "id": "fc05d6cc5221",
+      "source": "google_kite",
+      "source_name": "Google News: Kitesurfing",
+      "title": "Start - Male Kiteboard - Youth Sailing World Championships - Vilamoura, Portugal - December 2026 - Sail-World.com",
+      "snippet": "Start - Male Kiteboard - Youth Sailing World Championships - Vilamoura, Portugal - December 2026 Sail-World.com",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9yS2gzY3pKY3ZhT2xQOXpKQ1JqUjN6QWNLNlA3YjN1blAxUkNjaWlZZXNidTJ4cHd5NUZfRDNXbGhLaTJRaFVTLXcwSDZPc0tq?oc=5",
+      "date": "2026-12-19T19:38:50.000Z",
+      "tags": [
+        "kite"
       ]
     },
     {
@@ -309,19 +346,6 @@
       ]
     },
     {
-      "id": "48343446e71e",
-      "source": "iksurfmag",
-      "source_name": "IKSURFMAG",
-      "title": "Meet the Soar SLS 2027!",
-      "snippet": "Light wind summer days never looked so good, you’ll be Soar-ing around! The post Meet the Soar SLS 2027! first appeared on IKSURF.",
-      "url": "https://www.iksurfmag.com/kitesurfing-news/2026/12/meet-the-soar-sls-2027/",
-      "date": "2026-12-18T09:00:00.000Z",
-      "image": "https://www.iksurfmag.com/wp-content/uploads/2026/12/maxresdefault-60.jpg",
-      "tags": [
-        "kite"
-      ]
-    },
-    {
       "id": "362fe9511319",
       "source": "google_surf",
       "source_name": "Google News: Surfing",
@@ -356,30 +380,6 @@
       "image": "https://www.windsurf.co.uk/wp-content/uploads/2026/11/IMG_8971-800x600.jpg",
       "tags": [
         "wind"
-      ]
-    },
-    {
-      "id": "377bf3784cd6",
-      "source": "google_kite",
-      "source_name": "Google News: Kitesurfing",
-      "title": "Kiteboarding photo gallery - Charleston Magazine",
-      "snippet": "Kiteboarding photo gallery Charleston Magazine",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5Ia1JFbDZMOWo4MEhqZFA0OXVNMXZhSnprM1R2MHRKTGY2ekpmRzBrMnpuT3Q3WWZKRXZFOGtzc3hwMzdIeDRuU0pwWk9BQUJVMERURGl2VTdibmJGNGRwcnlmY0x2TTJFN19yUWQxX0NBYzNGSTliempPQk0?oc=5",
-      "date": "2026-12-18T04:28:17.000Z",
-      "tags": [
-        "kite"
-      ]
-    },
-    {
-      "id": "487dfd679c0f",
-      "source": "google_surf",
-      "source_name": "Google News: Surfing",
-      "title": "What Is The Eddie? The Legendary Hawaii Surf Competition That Only Takes Place When Waves Reach 40 Feet Has Been Held Just 11 Times - Parade Magazine",
-      "snippet": "What Is The Eddie? The Legendary Hawaii Surf Competition That Only Takes Place When Waves Reach 40 Feet Has Been Held Just 11 Times Parade Magazine",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9aMFF2U1VaMHZfRTBnbXg2SVdielFMTGg5Q2NtTEEwaGtwUldZa2pOMlhZMkU2dnJnRy1JMjZCUnUxZGNVcVQ5ZC1OTGU4emQ5RmhabWs2UVBCejFnMTkxeUE5OHE4TVRCZE95MkNRanlpUEU?oc=5",
-      "date": "2026-12-18T01:58:00.000Z",
-      "tags": [
-        "surf"
       ]
     }
   ]
