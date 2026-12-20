@@ -1,13 +1,88 @@
 {
-  "generated_at": "2026-12-20T04:57:10.292Z",
+  "generated_at": "2026-12-20T12:10:49.633Z",
   "source_status": {
     "iksurfmag": "ok",
-    "windsurf_uk": "failed",
+    "windsurf_uk": "ok",
     "google_wing": "ok",
     "google_kite": "ok",
     "google_surf": "ok"
   },
   "items": [
+    {
+      "id": "995218ab85e9",
+      "source": "windsurf_uk",
+      "source_name": "Windsurf Magazine",
+      "title": "TIMO MULLEN: LIFE OF A WINDSURFER",
+      "snippet": "TIMO MULLEN: LIFE OF A WINDSURFER TIMO MULLEN: LIFE OF A WINDSURFER Timo Mullen has never really separated normal life from windsurfing…the two have always bee…",
+      "url": "https://www.windsurf.co.uk/timo-mullen-life-of-a-windsurfer/",
+      "date": "2026-12-20T11:24:00.000Z",
+      "image": "https://www.windsurf.co.uk/wp-content/uploads/2026/01/Magheroarty_2025_01056-32-800x600.jpg",
+      "tags": [
+        "wind"
+      ]
+    },
+    {
+      "id": "86e05e187b1d",
+      "source": "iksurfmag",
+      "source_name": "IKSURFMAG",
+      "title": "Best way to start you kitesession? #kiteboarding #kitesurfing #surf",
+      "snippet": "Grab a buddy and start your session like this! The post Best way to start you kitesession? #kiteboarding #kitesurfing #surf first appeared on IKSURF.",
+      "url": "https://www.iksurfmag.com/kitesurfing-news/2026/12/best-way-to-start-you-kitesession-kiteboarding-kitesurfing-surf/",
+      "date": "2026-12-20T09:00:00.000Z",
+      "image": "https://www.iksurfmag.com/wp-content/uploads/2026/12/maxresdefault-67.jpg",
+      "tags": [
+        "kite"
+      ]
+    },
+    {
+      "id": "caa26aab8538",
+      "source": "google_surf",
+      "source_name": "Google News: Surfing",
+      "title": "Pipeline Delivers the Ultimate Showdown as Picklum and Medina Claim World Titles - Adventure Magazine",
+      "snippet": "Pipeline Delivers the Ultimate Showdown as Picklum and Medina Claim World Titles Adventure Magazine",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOZlVacWxraTE4aE5Tbk4zNXA2RFBBUURCRWI0V1l0VmtJNkZvTGtFcDRtRHBqT2EzN1RNSngtTThxV3lOU29xMVVjc3M1R0R6Q3hnLURFWDQ2Z1BrSWZLUmQxcEFYZEs2NFFMUlRiUnA5djVqOVdFcjY3U0psV1p4RjBNbWNrOTU2M3F0dUctU3FVM2pnME1NSVNYNHRXOU9rcWgzZ1pXZG1RbGMyTnFiekVMOA?oc=5",
+      "date": "2026-12-20T08:19:50.000Z",
+      "tags": [
+        "surf"
+      ]
+    },
+    {
+      "id": "34949aadf21f",
+      "source": "windsurf_uk",
+      "source_name": "Windsurf Magazine",
+      "title": "MIKE BYFIELD: HOOKED ON THE EXTREME",
+      "snippet": "MIKE BYFIELD: HOOKED ON THE EXTREME MIKE BYFIELD: HOOKED ON THE EXTREME Some people look at a forecast showing 60-knot gusts and mast-high waves and start maki…",
+      "url": "https://www.windsurf.co.uk/mike-byfield-hooked-on-the-extreme/",
+      "date": "2026-12-20T07:00:14.000Z",
+      "image": "https://www.windsurf.co.uk/wp-content/uploads/2026/10/D2A6943-800x600.jpg",
+      "tags": [
+        "wind"
+      ]
+    },
+    {
+      "id": "cc9e346f5f58",
+      "source": "google_surf",
+      "source_name": "Google News: Surfing",
+      "title": "Picklum goes back-to-back, Medina claims fourth world title at Pipeline - The Sporting Tribune",
+      "snippet": "Picklum goes back-to-back, Medina claims fourth world title at Pipeline The Sporting Tribune",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQX25YQk9YMmpaTGlNVm54RWc2a1VwTUx2RjhVblJ5OXBlYUVncGdvSF9rTDVFUHBWdTg0cjNRRTVQYzViOHJxU2lsX2hEa05GU05CMmdPTW1MUDdodlQwMjVvRTAzWnUyX1VRV2FyWnhIQzVZbmNtNG1Ocy1KZ2JpZVVaVnFwVmV6NWI5WTlxckJVNzd2OU5EUFFScnRYVG5rWWdyT2dROGVQZEVBVW1tMWctT1JfTkE?oc=5",
+      "date": "2026-12-20T06:02:14.000Z",
+      "tags": [
+        "surf"
+      ]
+    },
+    {
+      "id": "9f03074c7a65",
+      "source": "google_kite",
+      "source_name": "Google News: Kitesurfing",
+      "title": "Jobe Base Watersports Helmet – For Kayaking, Canoeing, Kitesurf, Windsurf, Size XL (60-61cm) - umlconnector.com",
+      "snippet": "Jobe Base Watersports Helmet – For Kayaking, Canoeing, Kitesurf, Windsurf, Size XL (60-61cm) umlconnector.com",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNRS1uMk5paEt4ZlJtWnpMMjZ0MTF0NEVKaVNhbnhuR0FTODh2M3B0OXg4NWItZVp0dWR6dGZWUmhWUG15dnJFanNnWG9ITXdPU0dTVjFnR21yYks3MEVNLTFtTHJwMXJuSHNlZHd5MUNPZkpMeXZ5M1lDLTB2QkdYSHgyaHExb2dULWlRNGZB?oc=5",
+      "date": "2026-12-20T05:20:40.000Z",
+      "tags": [
+        "kite"
+      ]
+    },
     {
       "id": "fc8b75503371",
       "source": "google_surf",
@@ -16,18 +91,6 @@
       "snippet": "Aussie Molly Picklum wins back-to-back surfing world titles ABC News & Headlines – Australian Broadcasting Corporation",
       "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPYUluRDJMM2hYcW9NOTBXYUVWTVhKYkhZUUVIZWJ5QVpuVF9aQXBwak9IT0F6NGtpTXJudGJXS2pBcmxEMkI4cFM0UWMyMDBnVmJfbzZPOW1vMXE1VmNVaXFEZl9xRTM5NnFWN0cwS3pKdENPbmVocnR5dWdxaDBVdnRTVWNWQ3pmZk9QSU1qSjFSTUdYNWZwYVZn?oc=5",
       "date": "2026-12-20T02:53:47.000Z",
-      "tags": [
-        "surf"
-      ]
-    },
-    {
-      "id": "245a76875b4c",
-      "source": "google_surf",
-      "source_name": "Google News: Surfing",
-      "title": "Tears of Pipeline joy: Aussie wins another world title - The Standard | Warrnambool, VIC",
-      "snippet": "Tears of Pipeline joy: Aussie wins another world title The Standard | Warrnambool, VIC",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxONHBwSEc4cFpIcks4S1ZDV2FpblVjMm1YSzctT3R0QVdhM1JKNjFBeHdKZml5UEotNWd4OGRua3k1NUJkc1hyQzhFT2VxSV9aQVRXeHJJNTFJZG5MTGJjX1AxSk1COWZ6TmVua1pHZi02ckxZeWQ1RTI3UXBzTzhPYnQ1NkMwY3dTRUszSW9QYldUM3dPTFp2RTM5RjY?oc=5",
-      "date": "2026-12-20T01:54:38.000Z",
       "tags": [
         "surf"
       ]
@@ -51,7 +114,7 @@
       "title": "Brazil's Medina wins fourth world surfing title - KMVU FOX 26 Medford",
       "snippet": "Brazil's Medina wins fourth world surfing title KMVU FOX 26 Medford",
       "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOYUxUXzFGa0hqV1Z2dFpjeXhuOFpfeDB6eUhicGpBTHd2REEtaUdiamNsMnp3YmgtMXZPN0luWVQwNE9haHpGY3ZZYU1wRHFjRFhIUmE4N29mZ3kwMkxkbG5EQ3RFVnFLSWsxcjFmeFgtcDBOR01mYW5Ib3dvbnBtRTIzR0YxWW1rUHFaWTBNbjZkYUlrQW56a2VLczdUWUNTWDM0dGNSXzZEVld1YTM0dEV2MWJjNnNPTVVXMm16VmQtSGtWUkFaWmtNQkdJY1pGRVNnNHlR?oc=5",
-      "date": "2026-12-19T20:58:34.000Z",
+      "date": "2026-12-19T22:20:37.000Z",
       "tags": [
         "surf"
       ]
@@ -119,18 +182,6 @@
       ]
     },
     {
-      "id": "cfdcc5f6c529",
-      "source": "google_surf",
-      "source_name": "Google News: Surfing",
-      "title": "Malaysian Women Surfers Ride Waves In Pursuit Of Sporting Dreams - ETV Bharat",
-      "snippet": "Malaysian Women Surfers Ride Waves In Pursuit Of Sporting Dreams ETV Bharat",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNM2o3UlBPVW9Od3BoNlkxWUFwTlRnZHh5cjgwOWM0RHp1YlRxSFloWmJaMTVBWGdYV1ZvNWlQM3lsYzR1WkVtQ1NUMHVaOVF3R3VHc1hLU2xzMVlvTzZ3TlQ4cTNSSkNEXzdSWmJlaVpRdXJlYlB0NUtscWVBUlcxTFlSdXg3MDZBYkU1UnRNYl9KdzR5VVhtM1hFeXlGRzR2b2lpMnh6bFZ0Uks4eE8xa0VzUm14UdIBuwFBVV95cUxNa2x6Ujc5bi12TkI5c3JsLVhoWE5OOEZNN2k1enljYWd0X2NHQlNHX0pSbklWTkktVTU1cGdMNnlZd1FRS19KR0ZHdG5sX3I3eHdLdGxRc0hNYy1oNU5Zd3JvSjlhanRvSmpqc3E5eGp5UGVvRlpRVzNNRnlLVERBa0FZbzRSUk12RWRVaDVzakhBVkozNW1PaXlfMUpkMU1VNE9lR2VNcnRLM1NsMlRlZVhYemhKQW81LV9v?oc=5",
-      "date": "2026-12-19T09:13:50.000Z",
-      "tags": [
-        "surf"
-      ]
-    },
-    {
       "id": "9a73f49bf911",
       "source": "iksurfmag",
       "source_name": "IKSURFMAG",
@@ -144,6 +195,19 @@
       ]
     },
     {
+      "id": "6ea5d1238476",
+      "source": "windsurf_uk",
+      "source_name": "Windsurf Magazine",
+      "title": "A LIFE OF GIVING: BRIAN TALMA",
+      "snippet": "A LIFE OF GIVING: BRIAN TALMA A LIFE OF GIVING: BRIAN TALMA More than just a windsurfer, Brian Talma has spent a lifetime giving back to his community and shar…",
+      "url": "https://www.windsurf.co.uk/a-life-of-giving-brian-talma/",
+      "date": "2026-12-19T08:41:10.000Z",
+      "image": "https://www.windsurf.co.uk/wp-content/uploads/2026/12/a-life-of-giving-brian-talma-800x600.jpg",
+      "tags": [
+        "wind"
+      ]
+    },
+    {
       "id": "28d5b018ca2e",
       "source": "google_surf",
       "source_name": "Google News: Surfing",
@@ -151,18 +215,6 @@
       "snippet": "World Surf League announces 2027 Championship Tour schedule, ending at Pipeline KHON2",
       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNMFRUOTFiMGNSNlNma3lWTGllV0tsc0tVcTIxYVozOUhfMW13OEpjS1lDdC1DaGdFWkx0Tk5tbk4yVGREX2hvS3VtYmhpb2FoSkctVEIwdk1vVmY2R1lQNU9mNVlCOWxqcmlMclZBSV9HTkxtSFNPNy1lYWNqdUtOMjhacjlrVEJmaFNiem9UYXg5YzhkMEdUUXpRS2FTc0xKNmN6cHh6VjdzNmVU0gGyAUFVX3lxTE1ScGs3dEszaWpMTjFqR08tYzdsOVozei1pc1FjcnZfeXZrQ1B2N0pXVDhzY0JIUDBNR003NkJhQ1JCUlVfTGoxbWVLcUtIQmpEUVBDcmdFOXJwMEhWekdUbmJ2WWo3SXFLZG9Cdk96WHc1T1NMTTIySm4yNmt5eW90ck0zQTRKeFFjN1N6SVpDWDdRcjdTUk9DVVk0ZzY1M3VTRnYxZzU1dVFZWTlQVWQ1WEE?oc=5",
       "date": "2026-12-19T05:42:10.000Z",
-      "tags": [
-        "surf"
-      ]
-    },
-    {
-      "id": "99a52793b774",
-      "source": "google_surf",
-      "source_name": "Google News: Surfing",
-      "title": "Young European Surfing Champions Secure 2027 Challenger Series Places - Sportzhub",
-      "snippet": "Young European Surfing Champions Secure 2027 Challenger Series Places Sportzhub",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNb1hJYU0tY3BNMzhMaGcyZE93ZEdFbU5NcVA2UEpUem9nOWxJQnZnUWNJc2ZIUU1fUndaSi1SdE9TejVDTVEyNHV0bmtsVllEQ1hjUHlZNmFXeHc3YW5keTFkcURzdFVQR0NqMEZtMmNJZUx3czd3R2xrakJFQi1jZEhOMUdPZV9KYmdJZU1IMUQ3UVRMQTc1NDVJWkhkYzBUOF8xMWdFcWpYaTRq?oc=5",
-      "date": "2026-12-18T21:07:27.000Z",
       "tags": [
         "surf"
       ]
@@ -281,6 +333,19 @@
       ]
     },
     {
+      "id": "b36590419eb7",
+      "source": "windsurf_uk",
+      "source_name": "Windsurf Magazine",
+      "title": "WINDSURFING DIVAS: THE GIRLS OF CLUB VASS",
+      "snippet": "WINDSURFING DIVAS: THE GIRLS OF CLUB VASS WINDSURFING DIVAS: THE GIRLS OF CLUB VASS We caught up with Rachel Pyke, Phoebe Pyke, Caitlin Boothroyd and Olivia Ro…",
+      "url": "https://www.windsurf.co.uk/windsurfing-divas-the-girls-of-club-vass/",
+      "date": "2026-12-18T07:17:14.000Z",
+      "image": "https://www.windsurf.co.uk/wp-content/uploads/2026/11/IMG_8971-800x600.jpg",
+      "tags": [
+        "wind"
+      ]
+    },
+    {
       "id": "377bf3784cd6",
       "source": "google_kite",
       "source_name": "Google News: Kitesurfing",
@@ -314,68 +379,6 @@
       "date": "2026-12-17T18:37:00.000Z",
       "tags": [
         "kite"
-      ]
-    },
-    {
-      "id": "a6a1df114681",
-      "source": "iksurfmag",
-      "source_name": "IKSURFMAG",
-      "title": "Front 1080 tindy grab",
-      "snippet": "Mountain freestyle mode, bluebird days never looked so good! The post Front 1080 tindy grab first appeared on IKSURF.",
-      "url": "https://www.iksurfmag.com/kitesurfing-news/2026/12/front-1080-tindy-grab/",
-      "date": "2026-12-17T18:00:00.000Z",
-      "image": "https://www.iksurfmag.com/wp-content/uploads/2026/12/maxresdefault-59.jpg",
-      "tags": [
-        "kite"
-      ]
-    },
-    {
-      "id": "9690181256c8",
-      "source": "iksurfmag",
-      "source_name": "IKSURFMAG",
-      "title": "There is always time to go fly",
-      "snippet": "Spending the holidays in aeroplane mode? Paula is! The post There is always time to go fly first appeared on IKSURF.",
-      "url": "https://www.iksurfmag.com/kitesurfing-news/2026/12/there-is-always-time-to-go-fly/",
-      "date": "2026-12-17T15:00:00.000Z",
-      "image": "https://www.iksurfmag.com/wp-content/uploads/2026/12/maxresdefault-58.jpg",
-      "tags": [
-        "kite"
-      ]
-    },
-    {
-      "id": "0ee09f52efe4",
-      "source": "google_surf",
-      "source_name": "Google News: Surfing",
-      "title": "Council Approves San Clemente as Host of 2027 World SUP and Paddleboard Championships - picketfencemedia.com",
-      "snippet": "Council Approves San Clemente as Host of 2027 World SUP and Paddleboard Championships picketfencemedia.com",
-      "url": "https://news.google.com/rss/articles/CBMioAJBVV95cUxNNnBlY01FZndyS2FWS09hZnJMUnUyWXVBYnVaYWNUX2hJQUsxei1RdkcwVjFTQ0p4RFo4Y2NVc3VPQWhoQXk4cjdoVlBUSlpKNm8wZXZaYVRud2dQQ1RpYnZYdVN5SUhuNnBCX2pmMmpIMnpYZXVFNHhuc1dpbE9XaWhXWGtETF9RbE5NNDJrOHJfWE1rZVJaX0dhUm5KdzFhSmVTSXh3dnBNRjEyWGxia1lYNnJhOUlmeEZvREZjdWczTDlqQ0pKbi1tTTFjNi1nQ0pPelhralR1c0ltS2p1UGtTTExJTXI5NUpJcmx2X0ZSRlBqaDFPTkQ5emVxclFjLU52SlN2dGRFdUNyUzFDcEpNeGx0djVrcTlERTEtcWg?oc=5",
-      "date": "2026-12-17T08:15:00.000Z",
-      "tags": [
-        "surf"
-      ]
-    },
-    {
-      "id": "5310e00da0bd",
-      "source": "google_surf",
-      "source_name": "Google News: Surfing",
-      "title": "World Surf League Announces 2027 Championship Tour Schedule - World Surf League",
-      "snippet": "World Surf League Announces 2027 Championship Tour Schedule World Surf League",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOVy1kVlpacHJQNnMwTjVFR084a19yZHZDZEdyQnV3Yk9mUFhjSDZ2Qk9aSDRXSGFSc3kyRVY3OWUyU1RGUTBtaklOaVg0Tk5ud1FuckYwS3JwY0h4QThUdXVwU2hiRWl1MkpBX0Q4UEFRMXlJRlpKczFzNjVJQm5Pbk52eHprSHRVZHN1RHlUUW8wcnVLUFJRYk5ydWE5ZWZwNFIweGtKQQ?oc=5",
-      "date": "2026-12-17T01:55:36.000Z",
-      "tags": [
-        "surf"
-      ]
-    },
-    {
-      "id": "526e548f7800",
-      "source": "google_surf",
-      "source_name": "Google News: Surfing",
-      "title": "Massive Surf Halts Lexus Pipe Masters as Picklum and Moore Await World Title Showdown - Sportzhub",
-      "snippet": "Massive Surf Halts Lexus Pipe Masters as Picklum and Moore Await World Title Showdown Sportzhub",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPdlhXODVVUHdwci1KRlA0YldwUE1LSlNCVzRic09IYUkzYVRwejVuRTNyd3FBQzVSd0FzdGRhUXVySlNOb1BKVDJ2Y216NjcybXNST0I4VkJjb2ZENEpSZUtZNEFMSE5MTGpTOGJ6SkxkNm0wcWNvLVUtdHJLMkJZYlRCSF9iZktLRnN0MjA2c1U2cFMwN05xb2dPWDFmZVZUVWNyOFlrN3ZxbTNZREpNRWxpQW5nS1RXN3hkTVRDdU9oZw?oc=5",
-      "date": "2026-12-16T20:58:39.000Z",
-      "tags": [
-        "surf"
       ]
     }
   ]
