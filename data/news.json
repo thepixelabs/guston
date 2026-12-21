@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T21:34:33.648Z",
+  "generated_at": "2026-12-21T05:36:39.303Z",
   "source_status": {
     "iksurfmag": "ok",
     "windsurf_uk": "ok",
@@ -8,6 +8,31 @@
     "google_surf": "ok"
   },
   "items": [
+    {
+      "id": "5dc68effddf4",
+      "source": "google_surf",
+      "source_name": "Google News: Surfing",
+      "title": "‘A pinch me moment’: Molly Picklum joins surfing royalty with back-to-back world titles - The Guardian",
+      "snippet": "‘A pinch me moment’: Molly Picklum joins surfing royalty with back-to-back world titles The Guardian",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPc1hsdDh0cm5KR1JlVkRDcGRyNmNUZ2c0SUprSnBpRnlqUDNfcDdRWlVGNDdNV2J3NEJjdUV4OTFETEZJbU02bEtoR2lHZFZ4ZmRULXdTOVh6UFVDTElXVXljZHZvODc4eEN1RXJ3Y0NuOHhFVTJrY2xSQjhPWUgzVzFCSXVfVFM1dHBLOEZwVHloRExSRWxCTVEyeDhuS3oxMmc?oc=5",
+      "date": "2026-12-21T05:22:00.000Z",
+      "tags": [
+        "surf"
+      ]
+    },
+    {
+      "id": "03c166155ce5",
+      "source": "iksurfmag",
+      "source_name": "IKSURFMAG",
+      "title": "Going for the world record in 40 knots #kitesurfing #capetown",
+      "snippet": "Sometimes you are just having one of those days… The post Going for the world record in 40 knots #kitesurfing #capetown first appeared on IKSURF.",
+      "url": "https://www.iksurfmag.com/kitesurfing-news/2026/12/going-for-the-world-record-in-40-knots-kitesurfing-capetown/",
+      "date": "2026-12-20T18:00:00.000Z",
+      "image": "https://www.iksurfmag.com/wp-content/uploads/2026/12/maxresdefault-70.jpg",
+      "tags": [
+        "kite"
+      ]
+    },
     {
       "id": "6cd5f2162851",
       "source": "google_surf",
@@ -128,7 +153,7 @@
       "title": "Aussie Molly Picklum wins back-to-back surfing world titles - ABC News & Headlines – Australian Broadcasting Corporation",
       "snippet": "Aussie Molly Picklum wins back-to-back surfing world titles ABC News & Headlines – Australian Broadcasting Corporation",
       "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPYUluRDJMM2hYcW9NOTBXYUVWTVhKYkhZUUVIZWJ5QVpuVF9aQXBwak9IT0F6NGtpTXJudGJXS2pBcmxEMkI4cFM0UWMyMDBnVmJfbzZPOW1vMXE1VmNVaXFEZl9xRTM5NnFWN0cwS3pKdENPbmVocnR5dWdxaDBVdnRTVWNWQ3pmZk9QSU1qSjFSTUdYNWZwYVZn?oc=5",
-      "date": "2026-12-20T02:53:47.000Z",
+      "date": "2026-12-20T01:04:41.000Z",
       "tags": [
         "surf"
       ]
@@ -158,13 +183,13 @@
       ]
     },
     {
-      "id": "fc05d6cc5221",
+      "id": "83607c4b2d2e",
       "source": "google_kite",
       "source_name": "Google News: Kitesurfing",
-      "title": "Start - Male Kiteboard - Youth Sailing World Championships - Vilamoura, Portugal - December 2026 - Sail-World.com",
-      "snippet": "Start - Male Kiteboard - Youth Sailing World Championships - Vilamoura, Portugal - December 2026 Sail-World.com",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9yS2gzY3pKY3ZhT2xQOXpKQ1JqUjN6QWNLNlA3YjN1blAxUkNjaWlZZXNidTJ4cHd5NUZfRDNXbGhLaTJRaFVTLXcwSDZPc0tq?oc=5",
-      "date": "2026-12-19T19:38:50.000Z",
+      "title": "Kiteboard - Youth Sailing World Championships - Vilamoura, Portugal - December 2026 - Sail-World.com",
+      "snippet": "Kiteboard - Youth Sailing World Championships - Vilamoura, Portugal - December 2026 Sail-World.com",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1PcGdnYWtiaXZJMlRwS0pDTEhjY0NFNG45MGFfQTFTeVVqcUdHRlpES0hMVGZ3Uy1VSnptTk1HcnUzTVNrZEZ1RlBUaWxYWHJU?oc=5",
+      "date": "2026-12-19T19:38:51.000Z",
       "tags": [
         "kite"
       ]
@@ -232,6 +257,18 @@
       ]
     },
     {
+      "id": "cfdcc5f6c529",
+      "source": "google_surf",
+      "source_name": "Google News: Surfing",
+      "title": "Malaysian Women Surfers Ride Waves In Pursuit Of Sporting Dreams - ETV Bharat",
+      "snippet": "Malaysian Women Surfers Ride Waves In Pursuit Of Sporting Dreams ETV Bharat",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNM2o3UlBPVW9Od3BoNlkxWUFwTlRnZHh5cjgwOWM0RHp1YlRxSFloWmJaMTVBWGdYV1ZvNWlQM3lsYzR1WkVtQ1NUMHVaOVF3R3VHc1hLU2xzMVlvTzZ3TlQ4cTNSSkNEXzdSWmJlaVpRdXJlYlB0NUtscWVBUlcxTFlSdXg3MDZBYkU1UnRNYl9KdzR5VVhtM1hFeXlGRzR2b2lpMnh6bFZ0Uks4eE8xa0VzUm14UdIBuwFBVV95cUxNa2x6Ujc5bi12TkI5c3JsLVhoWE5OOEZNN2k1enljYWd0X2NHQlNHX0pSbklWTkktVTU1cGdMNnlZd1FRS19KR0ZHdG5sX3I3eHdLdGxRc0hNYy1oNU5Zd3JvSjlhanRvSmpqc3E5eGp5UGVvRlpRVzNNRnlLVERBa0FZbzRSUk12RWRVaDVzakhBVkozNW1PaXlfMUpkMU1VNE9lR2VNcnRLM1NsMlRlZVhYemhKQW81LV9v?oc=5",
+      "date": "2026-12-19T09:13:50.000Z",
+      "tags": [
+        "surf"
+      ]
+    },
+    {
       "id": "9a73f49bf911",
       "source": "iksurfmag",
       "source_name": "IKSURFMAG",
@@ -267,6 +304,18 @@
       "date": "2026-12-19T05:42:10.000Z",
       "tags": [
         "surf"
+      ]
+    },
+    {
+      "id": "697869863fb7",
+      "source": "google_kite",
+      "source_name": "Google News: Kitesurfing",
+      "title": "Man, 21, Picks Up What He Thinks Is Trash in Ocean, Then Horror Unfolds - Newsweek",
+      "snippet": "Man, 21, Picks Up What He Thinks Is Trash in Ocean, Then Horror Unfolds Newsweek",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOc3JoRjhFUGdpdXhHdHI5Ulh6X2FBOHRZUlBjN0c3RFhZNGlqUHpLX1k4YTh2aHdrVkRlNFM4WTl3LWpQbEg5RlNtYzF5c0xFRDhxV2dETUgtT25iQzNST0ZhNmsyanVqQnpBeWZRVlBZeFp1RXpfaloxekkwZnNyVDYySTlqVkpLU0hoXzdXRnc4OG4xc1FLYnJjc05hdmNQTTh4Sg?oc=5",
+      "date": "2026-12-18T21:34:00.000Z",
+      "tags": [
+        "kite"
       ]
     },
     {
@@ -330,56 +379,6 @@
       "image": "https://www.iksurfmag.com/wp-content/uploads/2026/12/maxresdefault-62.jpg",
       "tags": [
         "kite"
-      ]
-    },
-    {
-      "id": "b013f5e865a2",
-      "source": "iksurfmag",
-      "source_name": "IKSURFMAG",
-      "title": "Ozone Reflex on the Foil | Three-Strut Freeride Kite",
-      "snippet": "Twin-tip DNA, foil-friendly feel. The Reflex takes three-strut Vortex shaping and softens it just enough for sessions like this one. Big air, kite loops, waves…",
-      "url": "https://www.iksurfmag.com/kitesurfing-news/2026/12/ozone-reflex-on-the-foil-three-strut-freeride-kite/",
-      "date": "2026-12-18T12:00:00.000Z",
-      "image": "https://www.iksurfmag.com/wp-content/uploads/2026/12/maxresdefault-61.jpg",
-      "tags": [
-        "kite"
-      ]
-    },
-    {
-      "id": "362fe9511319",
-      "source": "google_surf",
-      "source_name": "Google News: Surfing",
-      "title": "'Ocean Princess’ at birth, on a surfboard at two days old, world champion at 14: Leihani Zoric is manifesting her surfing destiny – “The ocean is where I belong” - Olympics",
-      "snippet": "'Ocean Princess’ at birth, on a surfboard at two days old, world champion at 14: Leihani Zoric is manifesting her surfing destiny – “The ocean is where I belon…",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPejRhRHJRRjM5RXJjbDFzRlFwX1lQS2RHT0NGWkNwSDFrenN6cFdidUNqMnMzQU1DRjlXVkx2YV9udUJ2XzBWV1hYazl3MUJWTFk4d1c0bGZ2dTdZUndKbHlhM1hqWTNDZjdUaGVfVnVScTdqSzN3VzdMUjlOS1RQRm1oYlgzanpENTkwRldJSU1feHo0ckxJdm9RUWNyVnFlME9DUEdzTzlfZVJEaFFfY0xGd2FHXy1COVNQdg?oc=5",
-      "date": "2026-12-18T07:57:00.000Z",
-      "tags": [
-        "surf"
-      ]
-    },
-    {
-      "id": "222458c65b41",
-      "source": "google_kite",
-      "source_name": "Google News: Kitesurfing",
-      "title": "Belgian kitesurfer Koen Darras wants to cross the Atlantic Ocean - Watersport-TV",
-      "snippet": "Belgian kitesurfer Koen Darras wants to cross the Atlantic Ocean Watersport-TV",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPbmdEd0pDM004QjNFV2dMUVMycUFQa1A1TFFjNXpHQmd4dnJucTZ0U184UERxaUVyQ213SG1OZnI0RzZRb0p1aWJGNHdEeWFxYmtneFY5eWJwSnVTRUpwSG9pb1FkcjFtem9tdEU5LW56RUVaY0Z2T19qWHZEVmJ1OGJicml0N1lCd2lTNXAwU2laVVktZ3FxMnVhZEd2QUk?oc=5",
-      "date": "2026-12-18T07:27:57.000Z",
-      "tags": [
-        "kite"
-      ]
-    },
-    {
-      "id": "b36590419eb7",
-      "source": "windsurf_uk",
-      "source_name": "Windsurf Magazine",
-      "title": "WINDSURFING DIVAS: THE GIRLS OF CLUB VASS",
-      "snippet": "WINDSURFING DIVAS: THE GIRLS OF CLUB VASS WINDSURFING DIVAS: THE GIRLS OF CLUB VASS We caught up with Rachel Pyke, Phoebe Pyke, Caitlin Boothroyd and Olivia Ro…",
-      "url": "https://www.windsurf.co.uk/windsurfing-divas-the-girls-of-club-vass/",
-      "date": "2026-12-18T07:17:14.000Z",
-      "image": "https://www.windsurf.co.uk/wp-content/uploads/2026/11/IMG_8971-800x600.jpg",
-      "tags": [
-        "wind"
       ]
     }
   ]
