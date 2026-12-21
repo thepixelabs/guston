@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T05:36:39.303Z",
+  "generated_at": "2026-12-21T15:13:24.763Z",
   "source_status": {
     "iksurfmag": "ok",
     "windsurf_uk": "ok",
@@ -9,13 +9,77 @@
   },
   "items": [
     {
+      "id": "1521b2b3dbf7",
+      "source": "iksurfmag",
+      "source_name": "IKSURFMAG",
+      "title": "Santa Dropped a Present While Kitesurfing #shorts",
+      "snippet": "Santa is already busy in Brasil. The post Santa Dropped a Present While Kitesurfing #shorts first appeared on IKSURF.",
+      "url": "https://www.iksurfmag.com/kitesurfing-news/2026/12/santa-dropped-a-present-while-kitesurfing-shorts/",
+      "date": "2026-12-21T15:00:00.000Z",
+      "image": "https://www.iksurfmag.com/wp-content/uploads/2026/12/maxresdefault-72.jpg",
+      "tags": [
+        "kite"
+      ]
+    },
+    {
+      "id": "3f8b010a2915",
+      "source": "iksurfmag",
+      "source_name": "IKSURFMAG",
+      "title": "Behind the scenes of our world record attempt #kitesurfing #capetown",
+      "snippet": "Some big sends happening in Cape Town this season. The post Behind the scenes of our world record attempt #kitesurfing #capetown first appeared on IKSURF.",
+      "url": "https://www.iksurfmag.com/kitesurfing-news/2026/12/behind-the-scenes-of-our-world-record-attempt-kitesurfing-capetown/",
+      "date": "2026-12-21T12:00:00.000Z",
+      "image": "https://www.iksurfmag.com/wp-content/uploads/2026/12/maxresdefault-73.jpg",
+      "tags": [
+        "kite"
+      ]
+    },
+    {
+      "id": "160daf244b43",
+      "source": "windsurf_uk",
+      "source_name": "Windsurf Magazine",
+      "title": "INSTICT: EMI GALINDO",
+      "snippet": "INSTICT: EMI GALINDO INSTICT: EMI GALINDO When he’s not judging the world’s best wave sailors on the PWA World Tour, Emi spends much of the winter chasing swel…",
+      "url": "https://www.windsurf.co.uk/instict-emi-galindo/",
+      "date": "2026-12-21T10:03:29.000Z",
+      "image": "https://www.windsurf.co.uk/wp-content/uploads/2026/12/instict-emi-galindo-800x600.jpg",
+      "tags": [
+        "wind"
+      ]
+    },
+    {
+      "id": "8b589a55927c",
+      "source": "google_surf",
+      "source_name": "Google News: Surfing",
+      "title": "L.A. 2028? Three-time surfing world champion John John Florence is sailing the world instead - The New York Times",
+      "snippet": "L.A. 2028? Three-time surfing world champion John John Florence is sailing the world instead The New York Times",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQX0U1QXhjV2d0bWpoNUFJeWdjTW41a2luMFpIM2xkSmNENUZCT2M4OXNrNTFaVHlLXzdpeW9ENXFYSWRPWEtoamQzTk1EbmR0VFd2aTBHZDk1cXFpZW0zdnBoUU5lazdnMm90SjZiQ0UzME5yR1dfOUlqdzlucFpJRWlEcXlyMWh4QWhYQWdMdjU2SFU?oc=5",
+      "date": "2026-12-21T10:00:00.000Z",
+      "tags": [
+        "surf"
+      ]
+    },
+    {
+      "id": "5ff1a69925f3",
+      "source": "iksurfmag",
+      "source_name": "IKSURFMAG",
+      "title": "How I Calm My Nervous System as an Extreme Sport Athlete (morning + evening routine & pilates)",
+      "snippet": "How do you calm your nervous system in a world that’s always on? And what if you’re a professional extreme sports athlete who chases adrenaline for a living? T…",
+      "url": "https://www.iksurfmag.com/kitesurfing-news/2026/12/how-i-calm-my-nervous-system-as-an-extreme-sport-athlete-morning-evening-routine-pilates/",
+      "date": "2026-12-21T09:00:00.000Z",
+      "image": "https://www.iksurfmag.com/wp-content/uploads/2026/12/maxresdefault-71.jpg",
+      "tags": [
+        "kite"
+      ]
+    },
+    {
       "id": "5dc68effddf4",
       "source": "google_surf",
       "source_name": "Google News: Surfing",
       "title": "‘A pinch me moment’: Molly Picklum joins surfing royalty with back-to-back world titles - The Guardian",
       "snippet": "‘A pinch me moment’: Molly Picklum joins surfing royalty with back-to-back world titles The Guardian",
       "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPc1hsdDh0cm5KR1JlVkRDcGRyNmNUZ2c0SUprSnBpRnlqUDNfcDdRWlVGNDdNV2J3NEJjdUV4OTFETEZJbU02bEtoR2lHZFZ4ZmRULXdTOVh6UFVDTElXVXljZHZvODc4eEN1RXJ3Y0NuOHhFVTJrY2xSQjhPWUgzVzFCSXVfVFM1dHBLOEZwVHloRExSRWxCTVEyeDhuS3oxMmc?oc=5",
-      "date": "2026-12-21T05:22:00.000Z",
+      "date": "2026-12-21T05:24:00.000Z",
       "tags": [
         "surf"
       ]
@@ -72,19 +136,6 @@
       ]
     },
     {
-      "id": "995218ab85e9",
-      "source": "windsurf_uk",
-      "source_name": "Windsurf Magazine",
-      "title": "TIMO MULLEN: LIFE OF A WINDSURFER",
-      "snippet": "TIMO MULLEN: LIFE OF A WINDSURFER TIMO MULLEN: LIFE OF A WINDSURFER Timo Mullen has never really separated normal life from windsurfing…the two have always bee…",
-      "url": "https://www.windsurf.co.uk/timo-mullen-life-of-a-windsurfer/",
-      "date": "2026-12-20T11:24:00.000Z",
-      "image": "https://www.windsurf.co.uk/wp-content/uploads/2026/01/Magheroarty_2025_01056-32-800x600.jpg",
-      "tags": [
-        "wind"
-      ]
-    },
-    {
       "id": "86e05e187b1d",
       "source": "iksurfmag",
       "source_name": "IKSURFMAG",
@@ -110,19 +161,6 @@
       ]
     },
     {
-      "id": "34949aadf21f",
-      "source": "windsurf_uk",
-      "source_name": "Windsurf Magazine",
-      "title": "MIKE BYFIELD: HOOKED ON THE EXTREME",
-      "snippet": "MIKE BYFIELD: HOOKED ON THE EXTREME MIKE BYFIELD: HOOKED ON THE EXTREME Some people look at a forecast showing 60-knot gusts and mast-high waves and start maki…",
-      "url": "https://www.windsurf.co.uk/mike-byfield-hooked-on-the-extreme/",
-      "date": "2026-12-20T07:00:14.000Z",
-      "image": "https://www.windsurf.co.uk/wp-content/uploads/2026/10/D2A6943-800x600.jpg",
-      "tags": [
-        "wind"
-      ]
-    },
-    {
       "id": "cc9e346f5f58",
       "source": "google_surf",
       "source_name": "Google News: Surfing",
@@ -132,18 +170,6 @@
       "date": "2026-12-20T06:02:14.000Z",
       "tags": [
         "surf"
-      ]
-    },
-    {
-      "id": "9f03074c7a65",
-      "source": "google_kite",
-      "source_name": "Google News: Kitesurfing",
-      "title": "Jobe Base Watersports Helmet – For Kayaking, Canoeing, Kitesurf, Windsurf, Size XL (60-61cm) - umlconnector.com",
-      "snippet": "Jobe Base Watersports Helmet – For Kayaking, Canoeing, Kitesurf, Windsurf, Size XL (60-61cm) umlconnector.com",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNRS1uMk5paEt4ZlJtWnpMMjZ0MTF0NEVKaVNhbnhuR0FTODh2M3B0OXg4NWItZVp0dWR6dGZWUmhWUG15dnJFanNnWG9ITXdPU0dTVjFnR21yYks3MEVNLTFtTHJwMXJuSHNlZHd5MUNPZkpMeXZ5M1lDLTB2QkdYSHgyaHExb2dULWlRNGZB?oc=5",
-      "date": "2026-12-20T05:20:40.000Z",
-      "tags": [
-        "kite"
       ]
     },
     {
@@ -183,13 +209,13 @@
       ]
     },
     {
-      "id": "83607c4b2d2e",
+      "id": "fc05d6cc5221",
       "source": "google_kite",
       "source_name": "Google News: Kitesurfing",
-      "title": "Kiteboard - Youth Sailing World Championships - Vilamoura, Portugal - December 2026 - Sail-World.com",
-      "snippet": "Kiteboard - Youth Sailing World Championships - Vilamoura, Portugal - December 2026 Sail-World.com",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1PcGdnYWtiaXZJMlRwS0pDTEhjY0NFNG45MGFfQTFTeVVqcUdHRlpES0hMVGZ3Uy1VSnptTk1HcnUzTVNrZEZ1RlBUaWxYWHJU?oc=5",
-      "date": "2026-12-19T19:38:51.000Z",
+      "title": "Start - Male Kiteboard - Youth Sailing World Championships - Vilamoura, Portugal - December 2026 - Sail-World.com",
+      "snippet": "Start - Male Kiteboard - Youth Sailing World Championships - Vilamoura, Portugal - December 2026 Sail-World.com",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9yS2gzY3pKY3ZhT2xQOXpKQ1JqUjN6QWNLNlA3YjN1blAxUkNjaWlZZXNidTJ4cHd5NUZfRDNXbGhLaTJRaFVTLXcwSDZPc0tq?oc=5",
+      "date": "2026-12-19T19:38:50.000Z",
       "tags": [
         "kite"
       ]
@@ -319,19 +345,6 @@
       ]
     },
     {
-      "id": "7928277019eb",
-      "source": "iksurfmag",
-      "source_name": "IKSURFMAG",
-      "title": "Front to blind",
-      "snippet": "Who already has their flights booked for some snow time this Europe season? The post Front to blind first appeared on IKSURF.",
-      "url": "https://www.iksurfmag.com/kitesurfing-news/2026/12/front-to-blind/",
-      "date": "2026-12-18T18:00:00.000Z",
-      "image": "https://www.iksurfmag.com/wp-content/uploads/2026/12/maxresdefault-63.jpg",
-      "tags": [
-        "kite"
-      ]
-    },
-    {
       "id": "b8b54328aa6f",
       "source": "google_surf",
       "source_name": "Google News: Surfing",
@@ -356,27 +369,13 @@
       ]
     },
     {
-      "id": "7776f30ae324",
-      "source": "iksurfmag",
-      "source_name": "IKSURFMAG",
-      "title": "Ride Engine: Great Gifts. Even Better Deals.",
-      "snippet": "Give More. Spend Less. Finding the perfect gift for the waterman or waterwoman in your life just got a whole lot easier. From premium kiteboarding harnesses en…",
-      "url": "https://www.iksurfmag.com/kitesurfing-news/2026/12/ride-engine-great-gifts-even-better-deals/",
-      "date": "2026-12-18T15:00:00.000Z",
-      "image": "https://www.iksurfmag.com/wp-content/uploads/2026/12/05-ride-engine-gifts.jpg",
-      "tags": [
-        "kite"
-      ]
-    },
-    {
-      "id": "5007051b9a9e",
-      "source": "iksurfmag",
-      "source_name": "IKSURFMAG",
-      "title": "Kiting in turquoise waters",
-      "snippet": "When the shade of blue in the water is more beautiful than the sky you know you’re in for a good ride. The post Kiting in turquoise waters first appeared on IK…",
-      "url": "https://www.iksurfmag.com/kitesurfing-news/2026/12/kiting-in-turquoise-waters/",
-      "date": "2026-12-18T12:00:00.000Z",
-      "image": "https://www.iksurfmag.com/wp-content/uploads/2026/12/maxresdefault-62.jpg",
+      "id": "222458c65b41",
+      "source": "google_kite",
+      "source_name": "Google News: Kitesurfing",
+      "title": "Belgian kitesurfer Koen Darras wants to cross the Atlantic Ocean - Watersport-TV",
+      "snippet": "Belgian kitesurfer Koen Darras wants to cross the Atlantic Ocean Watersport-TV",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPbmdEd0pDM004QjNFV2dMUVMycUFQa1A1TFFjNXpHQmd4dnJucTZ0U184UERxaUVyQ213SG1OZnI0RzZRb0p1aWJGNHdEeWFxYmtneFY5eWJwSnVTRUpwSG9pb1FkcjFtem9tdEU5LW56RUVaY0Z2T19qWHZEVmJ1OGJicml0N1lCd2lTNXAwU2laVVktZ3FxMnVhZEd2QUk?oc=5",
+      "date": "2026-12-18T07:27:57.000Z",
       "tags": [
         "kite"
       ]
