@@ -1,13 +1,75 @@
 {
-  "generated_at": "2026-12-22T13:57:41.962Z",
+  "generated_at": "2026-12-22T23:03:22.757Z",
   "source_status": {
     "iksurfmag": "ok",
     "windsurf_uk": "ok",
-    "google_wing": "ok",
+    "google_wing": "failed",
     "google_kite": "ok",
     "google_surf": "ok"
   },
   "items": [
+    {
+      "id": "c2f9b68085bb",
+      "source": "google_surf",
+      "source_name": "Google News: Surfing",
+      "title": "Russian Surfers Can Compete in Olympic Qualifiers Again - The Inertia",
+      "snippet": "Russian Surfers Can Compete in Olympic Qualifiers Again The Inertia",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPUjI0cVprQnZ1ZjNzZWNhX1hpelNCSERpalFwZ0VaRlMyc3BoOEE0dGNpTjBNd1VxUjVCM1ljLVlzTTF0MXlGVEE2NU9UZmM2VGwtbDd3VHlJSlpqdk5JdmdBZWVDS3ZVczlGajlNalRScS1JcHcxdk5rcjFMWFJwQzlIdnVxT3d6R05VZnJn?oc=5",
+      "date": "2026-12-22T22:46:25.000Z",
+      "tags": [
+        "surf"
+      ]
+    },
+    {
+      "id": "4375f73a1465",
+      "source": "google_surf",
+      "source_name": "Google News: Surfing",
+      "title": "World class surfing returns to Raglan in 2027 - Raglan Chronicle",
+      "snippet": "World class surfing returns to Raglan in 2027 Raglan Chronicle",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNeXJ2a0ZzQU9WYl8xYWRyM2t3bDFQTjN2S2xTV2NkNHRrWmctTnNmejZwTDdOTFNkTmgxTWdJTnJJREQ3Nm1hQ0Fvb0ZiNm4xQ19RcFdoM0xmeUYtWlZZQnhmczZYaHRHNWEzTjBVTWNwQ0NMa0JiMFBnbUJmR1BtR25QSzcyQWZkb2h0WmI5V01UbGFjNEVqOUZqYWpmSTV2?oc=5",
+      "date": "2026-12-22T21:09:26.000Z",
+      "tags": [
+        "surf"
+      ]
+    },
+    {
+      "id": "4073bfa3c295",
+      "source": "google_surf",
+      "source_name": "Google News: Surfing",
+      "title": "Surfing in the mountains? Storms set up a contest on Lake Tahoe. - The Washington Post",
+      "snippet": "Surfing in the mountains? Storms set up a contest on Lake Tahoe. The Washington Post",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQdkFLSTYzN2NuSmFCVFdPdzVUd3pzU0twVW1JYUFLR3JqdVFhaDF6TXVlMHhzbmhJTWY2LXF3RWxtZWNkNV9xYUUxVnh1MEdJLUlBMVloWDRJazFTNXZHTDU2TkdqT3QtMWY2Q08tMWhBMTNHTlpZYzF3NjUzMk9NUndDdmVHeHFCT0V2eVUxQmt2QUMwTnhJZ2lpXzIzSjlKZWlYTWZ3VzZ6R09sRGNNM1R0Zw?oc=5",
+      "date": "2026-12-22T18:08:11.000Z",
+      "tags": [
+        "surf"
+      ]
+    },
+    {
+      "id": "55c46cd39dc7",
+      "source": "iksurfmag",
+      "source_name": "IKSURFMAG",
+      "title": "30 meters high in 40 knots at Blouberg #kitesurfing #capetown",
+      "snippet": "Big day in Blouberg for the boys! The post 30 meters high in 40 knots at Blouberg #kitesurfing #capetown first appeared on IKSURF.",
+      "url": "https://www.iksurfmag.com/kitesurfing-news/2026/12/30-meters-high-in-40-knots-at-blouberg-kitesurfing-capetown/",
+      "date": "2026-12-22T18:00:00.000Z",
+      "image": "https://www.iksurfmag.com/wp-content/uploads/2026/12/maxresdefault-78.jpg",
+      "tags": [
+        "kite"
+      ]
+    },
+    {
+      "id": "aada9a0d51b1",
+      "source": "iksurfmag",
+      "source_name": "IKSURFMAG",
+      "title": "Santa sending greetings from Brazil ‍ #shorts",
+      "snippet": "Santa in freeride mode before the big day! The post Santa sending greetings from Brazil ‍ #shorts first appeared on IKSURF.",
+      "url": "https://www.iksurfmag.com/kitesurfing-news/2026/12/santa-sending-greetings-from-brazil-shorts/",
+      "date": "2026-12-22T15:00:00.000Z",
+      "image": "https://www.iksurfmag.com/wp-content/uploads/2026/12/maxresdefault-77.jpg",
+      "tags": [
+        "kite"
+      ]
+    },
     {
       "id": "f1828bc0a988",
       "source": "iksurfmag",
@@ -147,18 +209,6 @@
       ]
     },
     {
-      "id": "92ddd74e5052",
-      "source": "google_wing",
-      "source_name": "Google News: Wing Foil",
-      "title": "France foils suspected terror plot targeting left-wing political figures - Free Malaysia Today",
-      "snippet": "France foils suspected terror plot targeting left-wing political figures Free Malaysia Today",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQdllkYVQ0dEVZWlpNeDBIUTdjZzF2VUlNOF9YVGlrenE0STlEWVNNYVQ5YTFyRGFlWDRoT2xKUkNvRmw3eUwzaDNuY1diMEdjNkoxTDdHUkxaWTc2dTg2UGlYY3Bvcms1SXNGeDYyd05RQlRpN2JKT1Z1Z2VQZVE2SVZlUTREQzFTcEl3anVBckxSWGFNR3B0WGYyWnowT0I0U1hzaERpTkZMQXg4UUNSUnA4Qk1NV1FBV3UzUnZOR055dHlhVDVlNVNta3g?oc=5",
-      "date": "2026-12-21T10:33:10.000Z",
-      "tags": [
-        "wing"
-      ]
-    },
-    {
       "id": "160daf244b43",
       "source": "windsurf_uk",
       "source_name": "Windsurf Magazine",
@@ -247,32 +297,6 @@
       ]
     },
     {
-      "id": "f42c53847131",
-      "source": "iksurfmag",
-      "source_name": "IKSURFMAG",
-      "title": "Out in the crowds! Sketchy landings means its Cape Town #courtintheact @DUOTONEKiteboarding",
-      "snippet": "Peak times in Cape Town calls for some slightly sketchy landings! The post Out in the crowds! Sketchy landings means its Cape Town #courtintheact @DUOTONEKiteb…",
-      "url": "https://www.iksurfmag.com/kitesurfing-news/2026/12/out-in-the-crowds-sketchy-landings-means-its-cape-town-courtintheact-duotonekiteboarding/",
-      "date": "2026-12-20T12:00:00.000Z",
-      "image": "https://www.iksurfmag.com/wp-content/uploads/2026/12/maxresdefault-68.jpg",
-      "tags": [
-        "kite"
-      ]
-    },
-    {
-      "id": "86e05e187b1d",
-      "source": "iksurfmag",
-      "source_name": "IKSURFMAG",
-      "title": "Best way to start you kitesession? #kiteboarding #kitesurfing #surf",
-      "snippet": "Grab a buddy and start your session like this! The post Best way to start you kitesession? #kiteboarding #kitesurfing #surf first appeared on IKSURF.",
-      "url": "https://www.iksurfmag.com/kitesurfing-news/2026/12/best-way-to-start-you-kitesession-kiteboarding-kitesurfing-surf/",
-      "date": "2026-12-20T09:00:00.000Z",
-      "image": "https://www.iksurfmag.com/wp-content/uploads/2026/12/maxresdefault-67.jpg",
-      "tags": [
-        "kite"
-      ]
-    },
-    {
       "id": "19edc82fa61a",
       "source": "google_surf",
       "source_name": "Google News: Surfing",
@@ -352,30 +376,6 @@
       "snippet": "Start - Male Kiteboard - Youth Sailing World Championships - Vilamoura, Portugal - December 2026 Sail-World.com",
       "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9yS2gzY3pKY3ZhT2xQOXpKQ1JqUjN6QWNLNlA3YjN1blAxUkNjaWlZZXNidTJ4cHd5NUZfRDNXbGhLaTJRaFVTLXcwSDZPc0tq?oc=5",
       "date": "2026-12-19T19:38:50.000Z",
-      "tags": [
-        "kite"
-      ]
-    },
-    {
-      "id": "768edebba57d",
-      "source": "google_surf",
-      "source_name": "Google News: Surfing",
-      "title": "Gabriel Medina wins his fourth world surfing title - KarloBag.eu",
-      "snippet": "Gabriel Medina wins his fourth world surfing title KarloBag.eu",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPeXktR2NFcnhYWkw4Zk5RcnlmaFB6Q1VpQ2JBZjBjQnJQT0pWMmdsQmZ4ZFVRUE9LdEM4RnJsb1ZjdWFRaWp0emZoN1huTzBzbmcwR1FjalUtY0liWHpsZkNyNjJvVmtEQVdNVTFSRU4yclY1dDJoejhzY2ZoZWFKa3I1LTRYM1FKYklibU9YZE56U2VrUkhOVFBHb2l6Q2pQQW5kOHZjM2twczRmMnpjbklLSlhnQ0k?oc=5",
-      "date": "2026-12-19T19:18:25.000Z",
-      "tags": [
-        "surf"
-      ]
-    },
-    {
-      "id": "95abf34c0201",
-      "source": "google_kite",
-      "source_name": "Google News: Kitesurfing",
-      "title": "Corky: Kitesurfing the big waves at Mavericks - Orange County Register",
-      "snippet": "Corky: Kitesurfing the big waves at Mavericks Orange County Register",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNSEluX0dvUVlCamE0c0tLWlBzM1c0VnM3dDltZ0F4dmNhRnNhQXZUWjI2MXRmUlJqbGZpdWlzZVhCM19YLXdiU0JRdjlUNVZzRHFRNU53Q0FvckVDS0pHa2RVekFDSUdGWUpaVDVDb1EyelZ6V1FJV21RM2JqZnhoaUdLVnZSQ3ZXSlAw?oc=5",
-      "date": "2026-12-19T16:25:05.000Z",
       "tags": [
         "kite"
       ]
