@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T15:13:24.763Z",
+  "generated_at": "2026-12-22T00:32:03.750Z",
   "source_status": {
     "iksurfmag": "ok",
     "windsurf_uk": "ok",
@@ -8,6 +8,67 @@
     "google_surf": "ok"
   },
   "items": [
+    {
+      "id": "2a33712433f4",
+      "source": "google_surf",
+      "source_name": "Google News: Surfing",
+      "title": "citywave World Championships qualified riders announced - Aloha State Daily",
+      "snippet": "citywave World Championships qualified riders announced Aloha State Daily",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPX1lWa3ZQc2hnVEZ1blF6TzJQa1ppMm5Qc2NfWm01Q1NyclNHTUlPQTBFV1dVNGtoQWhLLWk1YWcxUmdXak15Wmc3blVDaG53YXRLUTl5QjQ3b0RGaXBSSU9Ea3JwZERoMVE0LS1nQXhVZGlpaUtSZDg4LWdfbEw3WjZTSWIzTzhuUTBhcE5PRC0zeUxhMXJWZlpwQQ?oc=5",
+      "date": "2026-12-22T00:24:00.000Z",
+      "tags": [
+        "surf"
+      ]
+    },
+    {
+      "id": "0e5221cb3c34",
+      "source": "google_surf",
+      "source_name": "Google News: Surfing",
+      "title": "Is The World Surf League A Sporting Competition Or A Business Preparing For Sale? - BeachGrit.com",
+      "snippet": "Is The World Surf League A Sporting Competition Or A Business Preparing For Sale? BeachGrit.com",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPaVhRb2RDNERqVU1keXlma0NqTUZlTnl6SlpPVlNrVlR0dURvTjFBbU5rWmwwNHBHdEdxS3FndmJKTjlJRzJaWjMyLTJkZWc1d2RvQzFxZXZmYlQ3Y0JlalFlSFZzS2tPWUk1VkpVRzVDcWV4QzVaTjRCYW9iVkZBVkw1NFFhOGoweXNWZ2ZVRzZqckdSeFhMbi1ZTmphRXlpWmxySXN4dEhzT2k1QVRacA?oc=5",
+      "date": "2026-12-21T23:39:02.000Z",
+      "tags": [
+        "surf"
+      ]
+    },
+    {
+      "id": "9b637a0b0d43",
+      "source": "google_kite",
+      "source_name": "Google News: Kitesurfing",
+      "title": "My Hoa Beach during kitesurfing season. - Vietnam.vn",
+      "snippet": "My Hoa Beach during kitesurfing season. Vietnam.vn",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5EZE1ZVUk1V29lWXlXb25SbjdwWldiYmY0bEVHVkN0Wm51aldTeDk4ZDhFY2Q4LVFCaUttRmNTNXEtMUpEU0NYZzVIUkZyNUlGZGI3eHMzanlkUzZEeWQwVjNiY3Y3dUlNYkhJ?oc=5",
+      "date": "2026-12-21T23:35:02.000Z",
+      "tags": [
+        "kite"
+      ]
+    },
+    {
+      "id": "8b589a55927c",
+      "source": "google_surf",
+      "source_name": "Google News: Surfing",
+      "title": "L.A. 2028? Three-time surfing world champion John John Florence is sailing the world instead - The New York Times",
+      "snippet": "L.A. 2028? Three-time surfing world champion John John Florence is sailing the world instead The New York Times",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQX0U1QXhjV2d0bWpoNUFJeWdjTW41a2luMFpIM2xkSmNENUZCT2M4OXNrNTFaVHlLXzdpeW9ENXFYSWRPWEtoamQzTk1EbmR0VFd2aTBHZDk1cXFpZW0zdnBoUU5lazdnMm90SjZiQ0UzME5yR1dfOUlqdzlucFpJRWlEcXlyMWh4QWhYQWdMdjU2SFU?oc=5",
+      "date": "2026-12-21T21:59:36.000Z",
+      "tags": [
+        "surf"
+      ]
+    },
+    {
+      "id": "b2a6fde74332",
+      "source": "iksurfmag",
+      "source_name": "IKSURFMAG",
+      "title": "Designed for riders who want to take their Big Air game to the next level. The Rebel SLS 2027!",
+      "snippet": "The Rebel SLS is the kite to carry you into the new year! The post Designed for riders who want to take their Big Air game to the next level. The Rebel SLS 202…",
+      "url": "https://www.iksurfmag.com/kitesurfing-news/2026/12/designed-for-riders-who-want-to-take-their-big-air-game-to-the-next-level-the-rebel-sls-2027/",
+      "date": "2026-12-21T18:00:00.000Z",
+      "image": "https://www.iksurfmag.com/wp-content/uploads/2026/12/maxresdefault-74.jpg",
+      "tags": [
+        "kite"
+      ]
+    },
     {
       "id": "1521b2b3dbf7",
       "source": "iksurfmag",
@@ -35,6 +96,18 @@
       ]
     },
     {
+      "id": "92ddd74e5052",
+      "source": "google_wing",
+      "source_name": "Google News: Wing Foil",
+      "title": "France foils suspected terror plot targeting left-wing political figures - Free Malaysia Today",
+      "snippet": "France foils suspected terror plot targeting left-wing political figures Free Malaysia Today",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQdllkYVQ0dEVZWlpNeDBIUTdjZzF2VUlNOF9YVGlrenE0STlEWVNNYVQ5YTFyRGFlWDRoT2xKUkNvRmw3eUwzaDNuY1diMEdjNkoxTDdHUkxaWTc2dTg2UGlYY3Bvcms1SXNGeDYyd05RQlRpN2JKT1Z1Z2VQZVE2SVZlUTREQzFTcEl3anVBckxSWGFNR3B0WGYyWnowT0I0U1hzaERpTkZMQXg4UUNSUnA4Qk1NV1FBV3UzUnZOR055dHlhVDVlNVNta3g?oc=5",
+      "date": "2026-12-21T10:33:10.000Z",
+      "tags": [
+        "wing"
+      ]
+    },
+    {
       "id": "160daf244b43",
       "source": "windsurf_uk",
       "source_name": "Windsurf Magazine",
@@ -45,18 +118,6 @@
       "image": "https://www.windsurf.co.uk/wp-content/uploads/2026/12/instict-emi-galindo-800x600.jpg",
       "tags": [
         "wind"
-      ]
-    },
-    {
-      "id": "8b589a55927c",
-      "source": "google_surf",
-      "source_name": "Google News: Surfing",
-      "title": "L.A. 2028? Three-time surfing world champion John John Florence is sailing the world instead - The New York Times",
-      "snippet": "L.A. 2028? Three-time surfing world champion John John Florence is sailing the world instead The New York Times",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQX0U1QXhjV2d0bWpoNUFJeWdjTW41a2luMFpIM2xkSmNENUZCT2M4OXNrNTFaVHlLXzdpeW9ENXFYSWRPWEtoamQzTk1EbmR0VFd2aTBHZDk1cXFpZW0zdnBoUU5lazdnMm90SjZiQ0UzME5yR1dfOUlqdzlucFpJRWlEcXlyMWh4QWhYQWdMdjU2SFU?oc=5",
-      "date": "2026-12-21T10:00:00.000Z",
-      "tags": [
-        "surf"
       ]
     },
     {
@@ -95,6 +156,18 @@
       "image": "https://www.iksurfmag.com/wp-content/uploads/2026/12/maxresdefault-70.jpg",
       "tags": [
         "kite"
+      ]
+    },
+    {
+      "id": "89341dea90a9",
+      "source": "google_surf",
+      "source_name": "Google News: Surfing",
+      "title": "Molly Picklum crowned World Champion after legendary Pipe Masters showdown - Red Bull",
+      "snippet": "Molly Picklum crowned World Champion after legendary Pipe Masters showdown Red Bull",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE14LUNMaHF3eUNETDBRbVp3SENjNGZYUFN5UWZrQ1paTFNrb3p1Wmg4ZTROY2F0SlVzdWZVdEYzWlJzTURUd2VIaWI1RVBnVzNhc3NvdkgtRzVBTFBLNVZmcFUySHFTMzh4VktCVVhxUHc?oc=5",
+      "date": "2026-12-20T17:38:34.000Z",
+      "tags": [
+        "surf"
       ]
     },
     {
@@ -283,31 +356,6 @@
       ]
     },
     {
-      "id": "cfdcc5f6c529",
-      "source": "google_surf",
-      "source_name": "Google News: Surfing",
-      "title": "Malaysian Women Surfers Ride Waves In Pursuit Of Sporting Dreams - ETV Bharat",
-      "snippet": "Malaysian Women Surfers Ride Waves In Pursuit Of Sporting Dreams ETV Bharat",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNM2o3UlBPVW9Od3BoNlkxWUFwTlRnZHh5cjgwOWM0RHp1YlRxSFloWmJaMTVBWGdYV1ZvNWlQM3lsYzR1WkVtQ1NUMHVaOVF3R3VHc1hLU2xzMVlvTzZ3TlQ4cTNSSkNEXzdSWmJlaVpRdXJlYlB0NUtscWVBUlcxTFlSdXg3MDZBYkU1UnRNYl9KdzR5VVhtM1hFeXlGRzR2b2lpMnh6bFZ0Uks4eE8xa0VzUm14UdIBuwFBVV95cUxNa2x6Ujc5bi12TkI5c3JsLVhoWE5OOEZNN2k1enljYWd0X2NHQlNHX0pSbklWTkktVTU1cGdMNnlZd1FRS19KR0ZHdG5sX3I3eHdLdGxRc0hNYy1oNU5Zd3JvSjlhanRvSmpqc3E5eGp5UGVvRlpRVzNNRnlLVERBa0FZbzRSUk12RWRVaDVzakhBVkozNW1PaXlfMUpkMU1VNE9lR2VNcnRLM1NsMlRlZVhYemhKQW81LV9v?oc=5",
-      "date": "2026-12-19T09:13:50.000Z",
-      "tags": [
-        "surf"
-      ]
-    },
-    {
-      "id": "9a73f49bf911",
-      "source": "iksurfmag",
-      "source_name": "IKSURFMAG",
-      "title": "Slow-mo send over Table Mountain #kitesurfing #capetown",
-      "snippet": "The iconic shot jumping over table mountain. The post Slow-mo send over Table Mountain #kitesurfing #capetown first appeared on IKSURF.",
-      "url": "https://www.iksurfmag.com/kitesurfing-news/2026/12/slow-mo-send-over-table-mountain-kitesurfing-capetown/",
-      "date": "2026-12-19T09:00:00.000Z",
-      "image": "https://www.iksurfmag.com/wp-content/uploads/2026/12/maxresdefault-64.jpg",
-      "tags": [
-        "kite"
-      ]
-    },
-    {
       "id": "6ea5d1238476",
       "source": "windsurf_uk",
       "source_name": "Windsurf Magazine",
@@ -330,54 +378,6 @@
       "date": "2026-12-19T05:42:10.000Z",
       "tags": [
         "surf"
-      ]
-    },
-    {
-      "id": "697869863fb7",
-      "source": "google_kite",
-      "source_name": "Google News: Kitesurfing",
-      "title": "Man, 21, Picks Up What He Thinks Is Trash in Ocean, Then Horror Unfolds - Newsweek",
-      "snippet": "Man, 21, Picks Up What He Thinks Is Trash in Ocean, Then Horror Unfolds Newsweek",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOc3JoRjhFUGdpdXhHdHI5Ulh6X2FBOHRZUlBjN0c3RFhZNGlqUHpLX1k4YTh2aHdrVkRlNFM4WTl3LWpQbEg5RlNtYzF5c0xFRDhxV2dETUgtT25iQzNST0ZhNmsyanVqQnpBeWZRVlBZeFp1RXpfaloxekkwZnNyVDYySTlqVkpLU0hoXzdXRnc4OG4xc1FLYnJjc05hdmNQTTh4Sg?oc=5",
-      "date": "2026-12-18T21:34:00.000Z",
-      "tags": [
-        "kite"
-      ]
-    },
-    {
-      "id": "b8b54328aa6f",
-      "source": "google_surf",
-      "source_name": "Google News: Surfing",
-      "title": "ISA World SUP and Paddleboard Championships slated for San Clemente in 2027 - Orange County Register",
-      "snippet": "ISA World SUP and Paddleboard Championships slated for San Clemente in 2027 Orange County Register",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQRmVvbHYtZ3R5QXRMejY5Vm90X1NWand3VFV1YnpXT1llVml2SDIyZzg1UTFYVVVnS0FQc1lncUhtNkFxbUd5U1FObEROU3pXNFJnQnJPZ1paMXA0U05PMzdUaG11UWFTY1FKeUMyQnhTRTNmb2I3b2ZGd3VOZDJ3OWl5QnpUbzBka3JmTDZuT1JTQWVHWjZidEVkdldCY3FaSDRxYnR1VDRWak96TnNxdWFycXQ?oc=5",
-      "date": "2026-12-18T15:46:42.000Z",
-      "tags": [
-        "surf"
-      ]
-    },
-    {
-      "id": "e0d52b917115",
-      "source": "google_surf",
-      "source_name": "Google News: Surfing",
-      "title": "Tahoe surfers wait for the perfect storm for first lake surf competition - KRXI2",
-      "snippet": "Tahoe surfers wait for the perfect storm for first lake surf competition KRXI2",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQMXVvLWhaRzJvUmU0eXpmcExQSlR6U0syVHNUd1lNLUpGQ0F1QWFtX1pELUpKc3pCMGlMN0RPNjE2bUNGMjRTZ2xTa3Y0bXpFa1I0cXdzUkVRdF82WHJhUExOblZiNWhyLV9TaC10Ui1DNDh1RTQ0VlNBRU9FQXAtSlI0MllBalJReEpHRUNJdFRlRy11UkpfanlvNFlwdHJFZFh5bFVR?oc=5",
-      "date": "2026-12-18T15:03:21.000Z",
-      "tags": [
-        "surf"
-      ]
-    },
-    {
-      "id": "222458c65b41",
-      "source": "google_kite",
-      "source_name": "Google News: Kitesurfing",
-      "title": "Belgian kitesurfer Koen Darras wants to cross the Atlantic Ocean - Watersport-TV",
-      "snippet": "Belgian kitesurfer Koen Darras wants to cross the Atlantic Ocean Watersport-TV",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPbmdEd0pDM004QjNFV2dMUVMycUFQa1A1TFFjNXpHQmd4dnJucTZ0U184UERxaUVyQ213SG1OZnI0RzZRb0p1aWJGNHdEeWFxYmtneFY5eWJwSnVTRUpwSG9pb1FkcjFtem9tdEU5LW56RUVaY0Z2T19qWHZEVmJ1OGJicml0N1lCd2lTNXAwU2laVVktZ3FxMnVhZEd2QUk?oc=5",
-      "date": "2026-12-18T07:27:57.000Z",
-      "tags": [
-        "kite"
       ]
     }
   ]
