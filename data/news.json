@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T00:32:03.750Z",
+  "generated_at": "2026-12-22T13:57:41.962Z",
   "source_status": {
     "iksurfmag": "ok",
     "windsurf_uk": "ok",
@@ -8,6 +8,57 @@
     "google_surf": "ok"
   },
   "items": [
+    {
+      "id": "f1828bc0a988",
+      "source": "iksurfmag",
+      "source_name": "IKSURFMAG",
+      "title": "2026 Red Bull King of the Air – CINEMATIC SHOWREEL (BEST TRICKS)",
+      "snippet": "If you hadn’t yet seen action from the golden-hour sessions on Day 2 and Finals Day of the 2026 Red Bull King of the Air in Cape Town. Then check out this coll…",
+      "url": "https://www.iksurfmag.com/kitesurfing-news/2026/12/2026-red-bull-king-of-the-air-cinematic-showreel-best-tricks/",
+      "date": "2026-12-22T12:00:00.000Z",
+      "image": "https://www.iksurfmag.com/wp-content/uploads/2026/12/maxresdefault-76.jpg",
+      "tags": [
+        "kite"
+      ]
+    },
+    {
+      "id": "6c9a5652f18a",
+      "source": "iksurfmag",
+      "source_name": "IKSURFMAG",
+      "title": "Cape Town Prime Big Air",
+      "snippet": "Jamie Overbeek sending it big time in Cape Town. The post Cape Town Prime Big Air first appeared on IKSURF.",
+      "url": "https://www.iksurfmag.com/kitesurfing-news/2026/12/cape-town-prime-big-air/",
+      "date": "2026-12-22T09:00:00.000Z",
+      "image": "https://www.iksurfmag.com/wp-content/uploads/2026/12/maxresdefault-75.jpg",
+      "tags": [
+        "kite"
+      ]
+    },
+    {
+      "id": "05846ad3b65f",
+      "source": "google_kite",
+      "source_name": "Google News: Kitesurfing",
+      "title": "Hilarious WA Santa windsurfing stunt raises cash for charity - PerthNow",
+      "snippet": "Hilarious WA Santa windsurfing stunt raises cash for charity PerthNow",
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPM1JqSkJacFQ2UVhYbE5IOUNnWjI5c0lsX0tZRXUzejlodFJEUHA2WE9lbDMxb2JlUEdja2NKZWNvZGtFNWxFd0JoVE5rbWFuSWJOMUZFUlY0RHdtRG9oYVVRa3labWk0c205djhpVVRYWlkzU2ZGR3VFR29nVFZsZTRNNjAzU1ZjdF9ieUUwVzZUVnJra2NFUXBqNW5QTWtpQlNqRTdVdjJMRXNtcDkyVEFhVFNHNzRHS2stbFkxRDI4ZElVa0pZcU5hY3N1b0pWRlZqanFhT0JCSjQ?oc=5",
+      "date": "2026-12-22T07:43:00.000Z",
+      "tags": [
+        "kite"
+      ]
+    },
+    {
+      "id": "b2311a488ebf",
+      "source": "windsurf_uk",
+      "source_name": "Windsurf Magazine",
+      "title": "STORM DIANE: CALL OF DUTY!",
+      "snippet": "STORM DIANE: CALL OF DUTY! STORM DIANE: CALL OF DUTY! With the surfing world already buzzing about monster waves heading towards Nazaré, there was little doubt…",
+      "url": "https://www.windsurf.co.uk/storm-diane-call-of-duty/",
+      "date": "2026-12-22T06:00:16.000Z",
+      "image": "https://www.windsurf.co.uk/wp-content/uploads/2026/12/D2A5038-2-800x600.jpg",
+      "tags": [
+        "wind"
+      ]
+    },
     {
       "id": "2a33712433f4",
       "source": "google_surf",
@@ -48,8 +99,8 @@
       "id": "8b589a55927c",
       "source": "google_surf",
       "source_name": "Google News: Surfing",
-      "title": "L.A. 2028? Three-time surfing world champion John John Florence is sailing the world instead - The New York Times",
-      "snippet": "L.A. 2028? Three-time surfing world champion John John Florence is sailing the world instead The New York Times",
+      "title": "L.A. 2028? Three-time surfing world champion John John Florence is sailing the world instead - The Athletic - The New York Times",
+      "snippet": "L.A. 2028? Three-time surfing world champion John John Florence is sailing the world instead - The Athletic The New York Times",
       "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQX0U1QXhjV2d0bWpoNUFJeWdjTW41a2luMFpIM2xkSmNENUZCT2M4OXNrNTFaVHlLXzdpeW9ENXFYSWRPWEtoamQzTk1EbmR0VFd2aTBHZDk1cXFpZW0zdnBoUU5lazdnMm90SjZiQ0UzME5yR1dfOUlqdzlucFpJRWlEcXlyMWh4QWhYQWdMdjU2SFU?oc=5",
       "date": "2026-12-21T21:59:36.000Z",
       "tags": [
@@ -159,12 +210,12 @@
       ]
     },
     {
-      "id": "89341dea90a9",
+      "id": "b3903192e9a9",
       "source": "google_surf",
       "source_name": "Google News: Surfing",
       "title": "Molly Picklum crowned World Champion after legendary Pipe Masters showdown - Red Bull",
       "snippet": "Molly Picklum crowned World Champion after legendary Pipe Masters showdown Red Bull",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE14LUNMaHF3eUNETDBRbVp3SENjNGZYUFN5UWZrQ1paTFNrb3p1Wmg4ZTROY2F0SlVzdWZVdEYzWlJzTURUd2VIaWI1RVBnVzNhc3NvdkgtRzVBTFBLNVZmcFUySHFTMzh4VktCVVhxUHc?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE0tOWszQVRRTDJKeGs3bkxNbGExRzNnQnhGRFN1N3I4UmRpWGViXzcyVXRDeFBHMTV0bUEwRTlIR2h5c3UzSzdLNEJqNnhnYnBPS2Q0eGlvOG1LeDRBZG04SFF1d2ZpTUk2bURuS2M3R0J6UQ?oc=5",
       "date": "2026-12-20T17:38:34.000Z",
       "tags": [
         "surf"
@@ -219,6 +270,18 @@
       "image": "https://www.iksurfmag.com/wp-content/uploads/2026/12/maxresdefault-67.jpg",
       "tags": [
         "kite"
+      ]
+    },
+    {
+      "id": "19edc82fa61a",
+      "source": "google_surf",
+      "source_name": "Google News: Surfing",
+      "title": "Finals Day: 2026 Pipeline Masters - Swellnet",
+      "snippet": "Finals Day: 2026 Pipeline Masters Swellnet",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQUjUtV0NndlpxODlXaDV1a19rMWxvT0RPRlNYdnEzbU4yZXlWdGJTNHdmM3B0LW01TXd2dWVKTFgzUmNqYjUwR1AyNV9EOGpBSnNKR3ZQWnJlR2RsWXVxYmlzbWhBcnp6NGx1dmpZb2w0X0hfazFxaHBIU1I4NFp0MHdIZ2lLMVZBNDhmSw?oc=5",
+      "date": "2026-12-20T08:32:32.000Z",
+      "tags": [
+        "surf"
       ]
     },
     {
@@ -306,19 +369,6 @@
       ]
     },
     {
-      "id": "a917af24a80f",
-      "source": "iksurfmag",
-      "source_name": "IKSURFMAG",
-      "title": "40 knots in Capetown || Did we beat the world record",
-      "snippet": "The boys rocked up to play, who is ready? When the Cape Doctor shows up this strong, there’s only one thing to do: pump up the small kites and send it. Marijn,…",
-      "url": "https://www.iksurfmag.com/kitesurfing-news/2026/12/40-knots-in-capetown-did-we-beat-the-world-record/",
-      "date": "2026-12-19T18:00:00.000Z",
-      "image": "https://www.iksurfmag.com/wp-content/uploads/2026/12/maxresdefault-66.jpg",
-      "tags": [
-        "kite"
-      ]
-    },
-    {
       "id": "95abf34c0201",
       "source": "google_kite",
       "source_name": "Google News: Kitesurfing",
@@ -328,56 +378,6 @@
       "date": "2026-12-19T16:25:05.000Z",
       "tags": [
         "kite"
-      ]
-    },
-    {
-      "id": "8b92667d84a0",
-      "source": "google_surf",
-      "source_name": "Google News: Surfing",
-      "title": "Tahoe surf competition to take over Sand Harbor this weekend - SierraSun.com",
-      "snippet": "Tahoe surf competition to take over Sand Harbor this weekend SierraSun.com",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQOHlUMjFDYTFaTDlnUm9DNjlEeF9yRkl0R0d5WExVc0lNRWhKcjRhR3hXZnhWdnBIdzVfNUZEcDRfdGpqQlJzblNEazJ5d2FHdC0xY1I2eXNNVUllLWltMmRKdF9QQU1PcllqSjRiSndraVc3VkdfNkhlZW12WmlKZ0o5c1o2MEdSWldEaEZBcUJBODdhX09z?oc=5",
-      "date": "2026-12-19T16:22:28.000Z",
-      "tags": [
-        "surf"
-      ]
-    },
-    {
-      "id": "4a787508671f",
-      "source": "iksurfmag",
-      "source_name": "IKSURFMAG",
-      "title": "Best day of the season lets gooo #kiteboarding #kitesurfing #extreme",
-      "snippet": "All your friends have arrived, it’s blowing 40 knots and the sun is shining. This is the recipe for the best day yet! The post Best day of the season lets gooo…",
-      "url": "https://www.iksurfmag.com/kitesurfing-news/2026/12/best-day-of-the-season-lets-gooo-kiteboarding-kitesurfing-extreme/",
-      "date": "2026-12-19T12:00:00.000Z",
-      "image": "https://www.iksurfmag.com/wp-content/uploads/2026/12/maxresdefault-65.jpg",
-      "tags": [
-        "kite"
-      ]
-    },
-    {
-      "id": "6ea5d1238476",
-      "source": "windsurf_uk",
-      "source_name": "Windsurf Magazine",
-      "title": "A LIFE OF GIVING: BRIAN TALMA",
-      "snippet": "A LIFE OF GIVING: BRIAN TALMA A LIFE OF GIVING: BRIAN TALMA More than just a windsurfer, Brian Talma has spent a lifetime giving back to his community and shar…",
-      "url": "https://www.windsurf.co.uk/a-life-of-giving-brian-talma/",
-      "date": "2026-12-19T08:41:10.000Z",
-      "image": "https://www.windsurf.co.uk/wp-content/uploads/2026/12/a-life-of-giving-brian-talma-800x600.jpg",
-      "tags": [
-        "wind"
-      ]
-    },
-    {
-      "id": "28d5b018ca2e",
-      "source": "google_surf",
-      "source_name": "Google News: Surfing",
-      "title": "World Surf League announces 2027 Championship Tour schedule, ending at Pipeline - KHON2",
-      "snippet": "World Surf League announces 2027 Championship Tour schedule, ending at Pipeline KHON2",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNMFRUOTFiMGNSNlNma3lWTGllV0tsc0tVcTIxYVozOUhfMW13OEpjS1lDdC1DaGdFWkx0Tk5tbk4yVGREX2hvS3VtYmhpb2FoSkctVEIwdk1vVmY2R1lQNU9mNVlCOWxqcmlMclZBSV9HTkxtSFNPNy1lYWNqdUtOMjhacjlrVEJmaFNiem9UYXg5YzhkMEdUUXpRS2FTc0xKNmN6cHh6VjdzNmVU0gGyAUFVX3lxTE1ScGs3dEszaWpMTjFqR08tYzdsOVozei1pc1FjcnZfeXZrQ1B2N0pXVDhzY0JIUDBNR003NkJhQ1JCUlVfTGoxbWVLcUtIQmpEUVBDcmdFOXJwMEhWekdUbmJ2WWo3SXFLZG9Cdk96WHc1T1NMTTIySm4yNmt5eW90ck0zQTRKeFFjN1N6SVpDWDdRcjdTUk9DVVk0ZzY1M3VTRnYxZzU1dVFZWTlQVWQ1WEE?oc=5",
-      "date": "2026-12-19T05:42:10.000Z",
-      "tags": [
-        "surf"
       ]
     }
   ]
