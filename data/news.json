@@ -1,13 +1,37 @@
 {
-  "generated_at": "2026-12-22T23:03:22.757Z",
+  "generated_at": "2026-12-23T05:58:13.718Z",
   "source_status": {
     "iksurfmag": "ok",
     "windsurf_uk": "ok",
-    "google_wing": "failed",
+    "google_wing": "ok",
     "google_kite": "ok",
     "google_surf": "ok"
   },
   "items": [
+    {
+      "id": "97af2f00d56d",
+      "source": "google_kite",
+      "source_name": "Google News: Kitesurfing",
+      "title": "Athlete's fears after horror training accident - but she's now looking to future - Dorset Echo",
+      "snippet": "Athlete's fears after horror training accident - but she's now looking to future Dorset Echo",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxORmpZZFhhak0zWEJfZnUyeHJPMHFHcVVldjF0cFZsZjdlTEM4c3hMTlRZRHlsa3BlMGtJU1JzS3p0M3p5S0otOTZkTE1EemYxVVdIQjRqYXlyUThvYXBGQ3kwRVJHWFR1dFZKaXMxanlHbkdaQjZZaE85dGxRb3A4Z3lfcmRPNHMwM29MZDYzbWNBUnY3U3FnZFFQWTM5YkZza09Ba1pKMkZuUQ?oc=5",
+      "date": "2026-12-23T03:19:00.000Z",
+      "tags": [
+        "kite"
+      ]
+    },
+    {
+      "id": "f7caf500c83d",
+      "source": "google_kite",
+      "source_name": "Google News: Kitesurfing",
+      "title": "Kitesurfing and windsurfing on Fuerteventura: schools and prices - Teneriffa News",
+      "snippet": "Kitesurfing and windsurfing on Fuerteventura: schools and prices Teneriffa News",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9uWWRWSnhZNk4tUVB3Ti1IUjVIMVFhSXhncC10TmdWTFJNWUJUWDFIVVVuWWo4dm9VZzNCWVVHcHNxVkhvMjBrVXZ5U0JTSVE4M1JtcDktUHdJNmlMekR3ZDFLV3RUZ0VxcDRlQ0FZTFcxeS1rNE9XejlR?oc=5",
+      "date": "2026-12-23T00:43:42.000Z",
+      "tags": [
+        "kite"
+      ]
+    },
     {
       "id": "c2f9b68085bb",
       "source": "google_surf",
@@ -33,13 +57,25 @@
       ]
     },
     {
-      "id": "4073bfa3c295",
+      "id": "626723c593c0",
       "source": "google_surf",
       "source_name": "Google News: Surfing",
-      "title": "Surfing in the mountains? Storms set up a contest on Lake Tahoe. - The Washington Post",
-      "snippet": "Surfing in the mountains? Storms set up a contest on Lake Tahoe. The Washington Post",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQdkFLSTYzN2NuSmFCVFdPdzVUd3pzU0twVW1JYUFLR3JqdVFhaDF6TXVlMHhzbmhJTWY2LXF3RWxtZWNkNV9xYUUxVnh1MEdJLUlBMVloWDRJazFTNXZHTDU2TkdqT3QtMWY2Q08tMWhBMTNHTlpZYzF3NjUzMk9NUndDdmVHeHFCT0V2eVUxQmt2QUMwTnhJZ2lpXzIzSjlKZWlYTWZ3VzZ6R09sRGNNM1R0Zw?oc=5",
-      "date": "2026-12-22T18:08:11.000Z",
+      "title": "From Raglan to the world stage - Raglan Chronicle",
+      "snippet": "From Raglan to the world stage Raglan Chronicle",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQamJJYWtHdUxBRzNHLUZWcE53Y0ZjUENUTUVyQmpwY3hvamtYOUhfMjlmQy1iY2dNbDNlcXFhUFFvTlkwYkVWVjBxN1Ewal93NmJtWWpNUE03d2hRTEJINlBfZjFRMFg5TnAxN0NSb0MxNVJUMGZCQTZnTmRfU1dwXzgwUE5tOVlTbUQyQTRJSFh2SWh1emVOT0VwWXJOaHBx?oc=5",
+      "date": "2026-12-22T21:09:26.000Z",
+      "tags": [
+        "surf"
+      ]
+    },
+    {
+      "id": "499f5c2b826b",
+      "source": "google_surf",
+      "source_name": "Google News: Surfing",
+      "title": "Surfing in the mountains? Storms set up a contest on Lake Tahoe. - Howl.link",
+      "snippet": "Surfing in the mountains? Storms set up a contest on Lake Tahoe. Howl.link",
+      "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5VaS1YQ2x2cmpPZGVTSk8xa1ByOHJLYm83YWt2XzZGdGJYY19NT29tUUFzbWNFNmtwcG0w?oc=5",
+      "date": "2026-12-22T20:50:02.000Z",
       "tags": [
         "surf"
       ]
@@ -209,6 +245,18 @@
       ]
     },
     {
+      "id": "92ddd74e5052",
+      "source": "google_wing",
+      "source_name": "Google News: Wing Foil",
+      "title": "France foils suspected terror plot targeting left-wing political figures - Free Malaysia Today",
+      "snippet": "France foils suspected terror plot targeting left-wing political figures Free Malaysia Today",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQdllkYVQ0dEVZWlpNeDBIUTdjZzF2VUlNOF9YVGlrenE0STlEWVNNYVQ5YTFyRGFlWDRoT2xKUkNvRmw3eUwzaDNuY1diMEdjNkoxTDdHUkxaWTc2dTg2UGlYY3Bvcms1SXNGeDYyd05RQlRpN2JKT1Z1Z2VQZVE2SVZlUTREQzFTcEl3anVBckxSWGFNR3B0WGYyWnowT0I0U1hzaERpTkZMQXg4UUNSUnA4Qk1NV1FBV3UzUnZOR055dHlhVDVlNVNta3g?oc=5",
+      "date": "2026-12-21T10:33:10.000Z",
+      "tags": [
+        "wing"
+      ]
+    },
+    {
       "id": "160daf244b43",
       "source": "windsurf_uk",
       "source_name": "Windsurf Magazine",
@@ -330,54 +378,6 @@
       "date": "2026-12-20T06:02:14.000Z",
       "tags": [
         "surf"
-      ]
-    },
-    {
-      "id": "fc8b75503371",
-      "source": "google_surf",
-      "source_name": "Google News: Surfing",
-      "title": "Aussie Molly Picklum wins back-to-back surfing world titles - ABC News & Headlines – Australian Broadcasting Corporation",
-      "snippet": "Aussie Molly Picklum wins back-to-back surfing world titles ABC News & Headlines – Australian Broadcasting Corporation",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPYUluRDJMM2hYcW9NOTBXYUVWTVhKYkhZUUVIZWJ5QVpuVF9aQXBwak9IT0F6NGtpTXJudGJXS2pBcmxEMkI4cFM0UWMyMDBnVmJfbzZPOW1vMXE1VmNVaXFEZl9xRTM5NnFWN0cwS3pKdENPbmVocnR5dWdxaDBVdnRTVWNWQ3pmZk9QSU1qSjFSTUdYNWZwYVZn?oc=5",
-      "date": "2026-12-20T01:04:41.000Z",
-      "tags": [
-        "surf"
-      ]
-    },
-    {
-      "id": "28cb50926762",
-      "source": "google_surf",
-      "source_name": "Google News: Surfing",
-      "title": "Molly Picklum wins back-to-back world surfing titles as Medina claims his fourth - The Guardian",
-      "snippet": "Molly Picklum wins back-to-back world surfing titles as Medina claims his fourth The Guardian",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxON0pNbFJibmZuNHQzRlp6SW5KLUlLQ2g0dzRfdEp1RDZFeEszWWRRelJjTXc0R21hb0ozaHZkZVdwbTNhQ2pqR0FYanZIRnJVaEQwUl9FSFdCVGhIUm8yUFNYbFVGc2tib3drc1NNZWxaakdxUUswRjA4RzBabkN6MkxudHpxdlFNUUZNZEZWZnhKYlVHNFp0cWdleFZ6cVYzcnJYeHZRQ2htbk1VU0RyQjdUMGppUVVRelVLZUQ1elBJUjhW?oc=5",
-      "date": "2026-12-20T00:50:00.000Z",
-      "tags": [
-        "surf"
-      ]
-    },
-    {
-      "id": "133864961692",
-      "source": "google_surf",
-      "source_name": "Google News: Surfing",
-      "title": "Brazil's Medina wins fourth world surfing title - KMVU FOX 26 Medford",
-      "snippet": "Brazil's Medina wins fourth world surfing title KMVU FOX 26 Medford",
-      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOYUxUXzFGa0hqV1Z2dFpjeXhuOFpfeDB6eUhicGpBTHd2REEtaUdiamNsMnp3YmgtMXZPN0luWVQwNE9haHpGY3ZZYU1wRHFjRFhIUmE4N29mZ3kwMkxkbG5EQ3RFVnFLSWsxcjFmeFgtcDBOR01mYW5Ib3dvbnBtRTIzR0YxWW1rUHFaWTBNbjZkYUlrQW56a2VLczdUWUNTWDM0dGNSXzZEVld1YTM0dEV2MWJjNnNPTVVXMm16VmQtSGtWUkFaWmtNQkdJY1pGRVNnNHlR?oc=5",
-      "date": "2026-12-19T22:20:37.000Z",
-      "tags": [
-        "surf"
-      ]
-    },
-    {
-      "id": "fc05d6cc5221",
-      "source": "google_kite",
-      "source_name": "Google News: Kitesurfing",
-      "title": "Start - Male Kiteboard - Youth Sailing World Championships - Vilamoura, Portugal - December 2026 - Sail-World.com",
-      "snippet": "Start - Male Kiteboard - Youth Sailing World Championships - Vilamoura, Portugal - December 2026 Sail-World.com",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9yS2gzY3pKY3ZhT2xQOXpKQ1JqUjN6QWNLNlA3YjN1blAxUkNjaWlZZXNidTJ4cHd5NUZfRDNXbGhLaTJRaFVTLXcwSDZPc0tq?oc=5",
-      "date": "2026-12-19T19:38:50.000Z",
-      "tags": [
-        "kite"
       ]
     }
   ]
