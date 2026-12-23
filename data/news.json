@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T05:58:13.718Z",
+  "generated_at": "2026-12-23T13:45:09.473Z",
   "source_status": {
     "iksurfmag": "ok",
     "windsurf_uk": "ok",
@@ -8,6 +8,44 @@
     "google_surf": "ok"
   },
   "items": [
+    {
+      "id": "12b536c92033",
+      "source": "windsurf_uk",
+      "source_name": "Windsurf Magazine",
+      "title": "2027 NEILPRYDE WINDSURF & WINGFOIL COLLECTION",
+      "snippet": "2027 NEILPRYDE WINDSURF & WINGFOIL COLLECTION 2027 NEILPRYDE WINDSURF & WINGFOIL COLLECTION The 2027 NeilPryde Windsurf and Wingfoil collection is out now and…",
+      "url": "https://www.windsurf.co.uk/2027-neilpryde-windsurf-wingfoil-collection/",
+      "date": "2026-12-23T11:10:44.000Z",
+      "image": "https://www.windsurf.co.uk/wp-content/uploads/2026/12/2027-neilpryde-windsurf-wingfoil-800x600.jpg",
+      "tags": [
+        "wind"
+      ]
+    },
+    {
+      "id": "97b6f7f0b9cc",
+      "source": "iksurfmag",
+      "source_name": "IKSURFMAG",
+      "title": "Snowkite flight",
+      "snippet": "Bluebird days spent flying 🦅 The post Snowkite flight first appeared on IKSURF.",
+      "url": "https://www.iksurfmag.com/kitesurfing-news/2026/12/snowkite-flight-3/",
+      "date": "2026-12-23T09:00:00.000Z",
+      "image": "https://www.iksurfmag.com/wp-content/uploads/2026/12/maxresdefault-79.jpg",
+      "tags": [
+        "kite"
+      ]
+    },
+    {
+      "id": "dd0f9378f7f7",
+      "source": "google_surf",
+      "source_name": "Google News: Surfing",
+      "title": "My first surf competition - ssnewstelegram.com",
+      "snippet": "My first surf competition ssnewstelegram.com",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPa20ycUxoY2FGeDV2N0p3b2VEZ19TSlIzZ1ZVbVU5dTBTX1dZRFFtRTVzX2ltTkNmLVhpT1ZtNS00MThwNFdFZnQ1WGhqeHhseHI1QlhmZ0RrQVYtTVI4YWNvd3pPMW04c1BrbUJVT1QwSjE3Z3psYkk2cDhFZDRRUGVMM3NhNGFQVy1mMVJtQmg4dw?oc=5",
+      "date": "2026-12-23T06:00:00.000Z",
+      "tags": [
+        "surf"
+      ]
+    },
     {
       "id": "97af2f00d56d",
       "source": "google_kite",
@@ -158,18 +196,6 @@
       ]
     },
     {
-      "id": "2a33712433f4",
-      "source": "google_surf",
-      "source_name": "Google News: Surfing",
-      "title": "citywave World Championships qualified riders announced - Aloha State Daily",
-      "snippet": "citywave World Championships qualified riders announced Aloha State Daily",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPX1lWa3ZQc2hnVEZ1blF6TzJQa1ppMm5Qc2NfWm01Q1NyclNHTUlPQTBFV1dVNGtoQWhLLWk1YWcxUmdXak15Wmc3blVDaG53YXRLUTl5QjQ3b0RGaXBSSU9Ea3JwZERoMVE0LS1nQXhVZGlpaUtSZDg4LWdfbEw3WjZTSWIzTzhuUTBhcE5PRC0zeUxhMXJWZlpwQQ?oc=5",
-      "date": "2026-12-22T00:24:00.000Z",
-      "tags": [
-        "surf"
-      ]
-    },
-    {
       "id": "0e5221cb3c34",
       "source": "google_surf",
       "source_name": "Google News: Surfing",
@@ -295,6 +321,19 @@
       ]
     },
     {
+      "id": "7c748ef84ada",
+      "source": "windsurf_uk",
+      "source_name": "Windsurf Magazine",
+      "title": "TICKETS ON SALE NOW FOR THE 2027 RYA DINGHY AND WATERSPORTS SHOW!",
+      "snippet": "TICKETS ON SALE NOW FOR THE 2027 RYA DINGHY AND WATERSPORTS SHOW! TICKETS ON SALE NOW FOR THE 2027 RYA DINGHY AND WATERSPORTS SHOW! The countdown is on! The RY…",
+      "url": "https://www.windsurf.co.uk/tickets-on-sale-now-for-the-2027-rya-dinghy-and-watersports-show/",
+      "date": "2026-12-21T01:55:57.000Z",
+      "image": "https://www.windsurf.co.uk/wp-content/uploads/2025/11/494074913_1273808138080730_3276083044323021115_n-800x600.jpg",
+      "tags": [
+        "wind"
+      ]
+    },
+    {
       "id": "03c166155ce5",
       "source": "iksurfmag",
       "source_name": "IKSURFMAG",
@@ -332,31 +371,6 @@
       ]
     },
     {
-      "id": "93b9acbc8465",
-      "source": "iksurfmag",
-      "source_name": "IKSURFMAG",
-      "title": "The Reindeer Called in Sick… So Santa Went Kitesurfing #shorts",
-      "snippet": "Santa goes kiteboarding 🎅 The post The Reindeer Called in Sick… So Santa Went Kitesurfing #shorts first appeared on IKSURF.",
-      "url": "https://www.iksurfmag.com/kitesurfing-news/2026/12/the-reindeer-called-in-sick-so-santa-went-kitesurfing-shorts/",
-      "date": "2026-12-20T15:00:00.000Z",
-      "image": "https://www.iksurfmag.com/wp-content/uploads/2026/12/maxresdefault-69.jpg",
-      "tags": [
-        "kite"
-      ]
-    },
-    {
-      "id": "19edc82fa61a",
-      "source": "google_surf",
-      "source_name": "Google News: Surfing",
-      "title": "Finals Day: 2026 Pipeline Masters - Swellnet",
-      "snippet": "Finals Day: 2026 Pipeline Masters Swellnet",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQUjUtV0NndlpxODlXaDV1a19rMWxvT0RPRlNYdnEzbU4yZXlWdGJTNHdmM3B0LW01TXd2dWVKTFgzUmNqYjUwR1AyNV9EOGpBSnNKR3ZQWnJlR2RsWXVxYmlzbWhBcnp6NGx1dmpZb2w0X0hfazFxaHBIU1I4NFp0MHdIZ2lLMVZBNDhmSw?oc=5",
-      "date": "2026-12-20T08:32:32.000Z",
-      "tags": [
-        "surf"
-      ]
-    },
-    {
       "id": "caa26aab8538",
       "source": "google_surf",
       "source_name": "Google News: Surfing",
@@ -364,18 +378,6 @@
       "snippet": "Pipeline Delivers the Ultimate Showdown as Picklum and Medina Claim World Titles Adventure Magazine",
       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOZlVacWxraTE4aE5Tbk4zNXA2RFBBUURCRWI0V1l0VmtJNkZvTGtFcDRtRHBqT2EzN1RNSngtTThxV3lOU29xMVVjc3M1R0R6Q3hnLURFWDQ2Z1BrSWZLUmQxcEFYZEs2NFFMUlRiUnA5djVqOVdFcjY3U0psV1p4RjBNbWNrOTU2M3F0dUctU3FVM2pnME1NSVNYNHRXOU9rcWgzZ1pXZG1RbGMyTnFiekVMOA?oc=5",
       "date": "2026-12-20T08:22:51.000Z",
-      "tags": [
-        "surf"
-      ]
-    },
-    {
-      "id": "cc9e346f5f58",
-      "source": "google_surf",
-      "source_name": "Google News: Surfing",
-      "title": "Picklum goes back-to-back, Medina claims fourth world title at Pipeline - The Sporting Tribune",
-      "snippet": "Picklum goes back-to-back, Medina claims fourth world title at Pipeline The Sporting Tribune",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQX25YQk9YMmpaTGlNVm54RWc2a1VwTUx2RjhVblJ5OXBlYUVncGdvSF9rTDVFUHBWdTg0cjNRRTVQYzViOHJxU2lsX2hEa05GU05CMmdPTW1MUDdodlQwMjVvRTAzWnUyX1VRV2FyWnhIQzVZbmNtNG1Ocy1KZ2JpZVVaVnFwVmV6NWI5WTlxckJVNzd2OU5EUFFScnRYVG5rWWdyT2dROGVQZEVBVW1tMWctT1JfTkE?oc=5",
-      "date": "2026-12-20T06:02:14.000Z",
       "tags": [
         "surf"
       ]
