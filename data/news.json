@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T13:45:09.473Z",
+  "generated_at": "2026-12-23T22:54:25.247Z",
   "source_status": {
     "iksurfmag": "ok",
     "windsurf_uk": "ok",
@@ -8,6 +8,32 @@
     "google_surf": "ok"
   },
   "items": [
+    {
+      "id": "e19b9fe0e0eb",
+      "source": "iksurfmag",
+      "source_name": "IKSURFMAG",
+      "title": "Sunset in slomo #kitesurfing #capetown",
+      "snippet": "Picture perfect moments in Cape Town The post Sunset in slomo #kitesurfing #capetown first appeared on IKSURF.",
+      "url": "https://www.iksurfmag.com/kitesurfing-news/2026/12/sunset-in-slomo-kitesurfing-capetown/",
+      "date": "2026-12-23T18:00:00.000Z",
+      "image": "https://www.iksurfmag.com/wp-content/uploads/2026/12/maxresdefault-82.jpg",
+      "tags": [
+        "kite"
+      ]
+    },
+    {
+      "id": "a0fb5fc2b592",
+      "source": "iksurfmag",
+      "source_name": "IKSURFMAG",
+      "title": "Did we beat the world record? #kitesurfing #capetown",
+      "snippet": "We’ve all got those friends who can’t get there on time… The post Did we beat the world record? #kitesurfing #capetown first appeared on IKSURF.",
+      "url": "https://www.iksurfmag.com/kitesurfing-news/2026/12/did-we-beat-the-world-record-kitesurfing-capetown/",
+      "date": "2026-12-23T15:00:00.000Z",
+      "image": "https://www.iksurfmag.com/wp-content/uploads/2026/12/maxresdefault-81.jpg",
+      "tags": [
+        "kite"
+      ]
+    },
     {
       "id": "12b536c92033",
       "source": "windsurf_uk",
@@ -90,30 +116,6 @@
       "snippet": "World class surfing returns to Raglan in 2027 Raglan Chronicle",
       "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNeXJ2a0ZzQU9WYl8xYWRyM2t3bDFQTjN2S2xTV2NkNHRrWmctTnNmejZwTDdOTFNkTmgxTWdJTnJJREQ3Nm1hQ0Fvb0ZiNm4xQ19RcFdoM0xmeUYtWlZZQnhmczZYaHRHNWEzTjBVTWNwQ0NMa0JiMFBnbUJmR1BtR25QSzcyQWZkb2h0WmI5V01UbGFjNEVqOUZqYWpmSTV2?oc=5",
       "date": "2026-12-22T21:09:26.000Z",
-      "tags": [
-        "surf"
-      ]
-    },
-    {
-      "id": "626723c593c0",
-      "source": "google_surf",
-      "source_name": "Google News: Surfing",
-      "title": "From Raglan to the world stage - Raglan Chronicle",
-      "snippet": "From Raglan to the world stage Raglan Chronicle",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQamJJYWtHdUxBRzNHLUZWcE53Y0ZjUENUTUVyQmpwY3hvamtYOUhfMjlmQy1iY2dNbDNlcXFhUFFvTlkwYkVWVjBxN1Ewal93NmJtWWpNUE03d2hRTEJINlBfZjFRMFg5TnAxN0NSb0MxNVJUMGZCQTZnTmRfU1dwXzgwUE5tOVlTbUQyQTRJSFh2SWh1emVOT0VwWXJOaHBx?oc=5",
-      "date": "2026-12-22T21:09:26.000Z",
-      "tags": [
-        "surf"
-      ]
-    },
-    {
-      "id": "499f5c2b826b",
-      "source": "google_surf",
-      "source_name": "Google News: Surfing",
-      "title": "Surfing in the mountains? Storms set up a contest on Lake Tahoe. - Howl.link",
-      "snippet": "Surfing in the mountains? Storms set up a contest on Lake Tahoe. Howl.link",
-      "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5VaS1YQ2x2cmpPZGVTSk8xa1ByOHJLYm83YWt2XzZGdGJYY19NT29tUUFzbWNFNmtwcG0w?oc=5",
-      "date": "2026-12-22T20:50:02.000Z",
       "tags": [
         "surf"
       ]
@@ -296,19 +298,6 @@
       ]
     },
     {
-      "id": "5ff1a69925f3",
-      "source": "iksurfmag",
-      "source_name": "IKSURFMAG",
-      "title": "How I Calm My Nervous System as an Extreme Sport Athlete (morning + evening routine & pilates)",
-      "snippet": "How do you calm your nervous system in a world that’s always on? And what if you’re a professional extreme sports athlete who chases adrenaline for a living? T…",
-      "url": "https://www.iksurfmag.com/kitesurfing-news/2026/12/how-i-calm-my-nervous-system-as-an-extreme-sport-athlete-morning-evening-routine-pilates/",
-      "date": "2026-12-21T09:00:00.000Z",
-      "image": "https://www.iksurfmag.com/wp-content/uploads/2026/12/maxresdefault-71.jpg",
-      "tags": [
-        "kite"
-      ]
-    },
-    {
       "id": "5dc68effddf4",
       "source": "google_surf",
       "source_name": "Google News: Surfing",
@@ -331,19 +320,6 @@
       "image": "https://www.windsurf.co.uk/wp-content/uploads/2025/11/494074913_1273808138080730_3276083044323021115_n-800x600.jpg",
       "tags": [
         "wind"
-      ]
-    },
-    {
-      "id": "03c166155ce5",
-      "source": "iksurfmag",
-      "source_name": "IKSURFMAG",
-      "title": "Going for the world record in 40 knots #kitesurfing #capetown",
-      "snippet": "Sometimes you are just having one of those days… The post Going for the world record in 40 knots #kitesurfing #capetown first appeared on IKSURF.",
-      "url": "https://www.iksurfmag.com/kitesurfing-news/2026/12/going-for-the-world-record-in-40-knots-kitesurfing-capetown/",
-      "date": "2026-12-20T18:00:00.000Z",
-      "image": "https://www.iksurfmag.com/wp-content/uploads/2026/12/maxresdefault-70.jpg",
-      "tags": [
-        "kite"
       ]
     },
     {
@@ -378,6 +354,30 @@
       "snippet": "Pipeline Delivers the Ultimate Showdown as Picklum and Medina Claim World Titles Adventure Magazine",
       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOZlVacWxraTE4aE5Tbk4zNXA2RFBBUURCRWI0V1l0VmtJNkZvTGtFcDRtRHBqT2EzN1RNSngtTThxV3lOU29xMVVjc3M1R0R6Q3hnLURFWDQ2Z1BrSWZLUmQxcEFYZEs2NFFMUlRiUnA5djVqOVdFcjY3U0psV1p4RjBNbWNrOTU2M3F0dUctU3FVM2pnME1NSVNYNHRXOU9rcWgzZ1pXZG1RbGMyTnFiekVMOA?oc=5",
       "date": "2026-12-20T08:22:51.000Z",
+      "tags": [
+        "surf"
+      ]
+    },
+    {
+      "id": "cc9e346f5f58",
+      "source": "google_surf",
+      "source_name": "Google News: Surfing",
+      "title": "Picklum goes back-to-back, Medina claims fourth world title at Pipeline - The Sporting Tribune",
+      "snippet": "Picklum goes back-to-back, Medina claims fourth world title at Pipeline The Sporting Tribune",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQX25YQk9YMmpaTGlNVm54RWc2a1VwTUx2RjhVblJ5OXBlYUVncGdvSF9rTDVFUHBWdTg0cjNRRTVQYzViOHJxU2lsX2hEa05GU05CMmdPTW1MUDdodlQwMjVvRTAzWnUyX1VRV2FyWnhIQzVZbmNtNG1Ocy1KZ2JpZVVaVnFwVmV6NWI5WTlxckJVNzd2OU5EUFFScnRYVG5rWWdyT2dROGVQZEVBVW1tMWctT1JfTkE?oc=5",
+      "date": "2026-12-20T06:02:14.000Z",
+      "tags": [
+        "surf"
+      ]
+    },
+    {
+      "id": "fc8b75503371",
+      "source": "google_surf",
+      "source_name": "Google News: Surfing",
+      "title": "Aussie Molly Picklum wins back-to-back surfing world titles - ABC News & Headlines – Australian Broadcasting Corporation",
+      "snippet": "Aussie Molly Picklum wins back-to-back surfing world titles ABC News & Headlines – Australian Broadcasting Corporation",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPYUluRDJMM2hYcW9NOTBXYUVWTVhKYkhZUUVIZWJ5QVpuVF9aQXBwak9IT0F6NGtpTXJudGJXS2pBcmxEMkI4cFM0UWMyMDBnVmJfbzZPOW1vMXE1VmNVaXFEZl9xRTM5NnFWN0cwS3pKdENPbmVocnR5dWdxaDBVdnRTVWNWQ3pmZk9QSU1qSjFSTUdYNWZwYVZn?oc=5",
+      "date": "2026-12-20T01:04:41.000Z",
       "tags": [
         "surf"
       ]
