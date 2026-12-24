@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T13:49:42.838Z",
+  "generated_at": "2026-12-24T22:51:08.799Z",
   "source_status": {
     "iksurfmag": "ok",
     "windsurf_uk": "ok",
@@ -8,6 +8,69 @@
     "google_surf": "ok"
   },
   "items": [
+    {
+      "id": "534b0753f3c5",
+      "source": "iksurfmag",
+      "source_name": "IKSURFMAG",
+      "title": "That was unexpected",
+      "snippet": "‘Just average 20 knots’ for Mr Overbeek! The post That was unexpected first appeared on IKSURF.",
+      "url": "https://www.iksurfmag.com/kitesurfing-news/2026/12/that-was-unexpected/",
+      "date": "2026-12-24T18:00:00.000Z",
+      "image": "https://www.iksurfmag.com/wp-content/uploads/2026/12/maxresdefault-86.jpg",
+      "tags": [
+        "kite"
+      ]
+    },
+    {
+      "id": "14a4592e0854",
+      "source": "google_surf",
+      "source_name": "Google News: Surfing",
+      "title": "Erosion Ran the World Surf League Out of Trestles; What About the Olympics? - The Inertia",
+      "snippet": "Erosion Ran the World Surf League Out of Trestles; What About the Olympics? The Inertia",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPTVdxVkh4STNnZ1NpZFhfU2k4TDh1a3ZCR0I1RTJ1LUpyU21NWUZlRE83RE4yTy1ERFlQVzlDMVR5YkQ5YU1ZaEE0Z1dGSTZZd2tpQmk5ajA3TWVBdndJVDZRSFhHdnN5RXdQRDRROVpoQm9nbGFYV0pEOHExYlByekdBbnp1QlNhekcxbzB4VFVodWdiRHFpNnpJQQ?oc=5",
+      "date": "2026-12-24T16:31:43.000Z",
+      "tags": [
+        "surf"
+      ]
+    },
+    {
+      "id": "0db2e0d72d45",
+      "source": "google_surf",
+      "source_name": "Google News: Surfing",
+      "title": "Lowers Pro canceled for 2027 by World Surf League due to El Niño concerns - Orange County Register",
+      "snippet": "Lowers Pro canceled for 2027 by World Surf League due to El Niño concerns Orange County Register",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQaDA5YnN3YmR5YmZXRE5vdmNaWHI5bUFndjdheERuQy0xb01WZ3NKeHRkTW9IV2t6czl1a3ROWm93TXhZLUhBVUJVT1RZeHljZzl3YnlDX21JclBkSXBSTm1IZkwyNlFOaV9fQlZCcjVmallXQkZCc1BVVHBISEp4dkxLeWhNLUdWOS1nTVhJTkdETXRfbUJlZFBXX1dWZnl1azhxUE1IUWRrRTBQcV9abUp3?oc=5",
+      "date": "2026-12-24T15:47:00.000Z",
+      "tags": [
+        "surf"
+      ]
+    },
+    {
+      "id": "42b32ddd3095",
+      "source": "iksurfmag",
+      "source_name": "IKSURFMAG",
+      "title": "FRONT SIDE FLAT 3",
+      "snippet": "Freestyle but snow edition! The post FRONT SIDE FLAT 3 first appeared on IKSURF.",
+      "url": "https://www.iksurfmag.com/kitesurfing-news/2026/12/front-side-flat-3/",
+      "date": "2026-12-24T15:00:00.000Z",
+      "image": "https://www.iksurfmag.com/wp-content/uploads/2026/12/maxresdefault-85.jpg",
+      "tags": [
+        "kite"
+      ]
+    },
+    {
+      "id": "15cef4edcc61",
+      "source": "iksurfmag",
+      "source_name": "IKSURFMAG",
+      "title": "New OFF THE GRID episode with Mô Chauvin out now!",
+      "snippet": "The latest OFF THE GRID episode is out now! Check out the full video on our channel! Hailing from New Caledonia, water sports all-rounder Mô Chauvin joined the…",
+      "url": "https://www.iksurfmag.com/kitesurfing-news/2026/12/new-off-the-grid-episode-with-mo-chauvin-out-now/",
+      "date": "2026-12-24T12:00:00.000Z",
+      "image": "https://www.iksurfmag.com/wp-content/uploads/2026/12/maxresdefault-84.jpg",
+      "tags": [
+        "kite"
+      ]
+    },
     {
       "id": "904f74a99c20",
       "source": "iksurfmag",
@@ -73,6 +136,18 @@
       ]
     },
     {
+      "id": "f72633e47e84",
+      "source": "google_surf",
+      "source_name": "Google News: Surfing",
+      "title": "From Fiji to Pipeline: Molly Picklum's tale of two titles - Red Bull",
+      "snippet": "From Fiji to Pipeline: Molly Picklum's tale of two titles Red Bull",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQVFBNYnExbjVWNF9rRDk5S1Nod2xTcEd5MVpLOEJGNjZheXI5SEJvQU5VNndMbXN1QlJ1UXA5M0VScGxwaDFvM2hXWUl4QTRSNTRlNmVMc3hSUUdobHZOdVI2OFZtWTQtUHktc1R3OEF1a1VfdHZQal9kXzNhOFNUckc3aklIZ2V5?oc=5",
+      "date": "2026-12-23T13:28:44.000Z",
+      "tags": [
+        "surf"
+      ]
+    },
+    {
       "id": "12b536c92033",
       "source": "windsurf_uk",
       "source_name": "Windsurf Magazine",
@@ -106,6 +181,18 @@
       "snippet": "My first surf competition ssnewstelegram.com",
       "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPa20ycUxoY2FGeDV2N0p3b2VEZ19TSlIzZ1ZVbVU5dTBTX1dZRFFtRTVzX2ltTkNmLVhpT1ZtNS00MThwNFdFZnQ1WGhqeHhseHI1QlhmZ0RrQVYtTVI4YWNvd3pPMW04c1BrbUJVT1QwSjE3Z3psYkk2cDhFZDRRUGVMM3NhNGFQVy1mMVJtQmg4dw?oc=5",
       "date": "2026-12-23T06:00:00.000Z",
+      "tags": [
+        "surf"
+      ]
+    },
+    {
+      "id": "d3707a4b2482",
+      "source": "google_surf",
+      "source_name": "Google News: Surfing",
+      "title": "Australia and New Zealand to Open 2027 WSL Championship Tour - Sportzhub",
+      "snippet": "Australia and New Zealand to Open 2027 WSL Championship Tour Sportzhub",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOWnVyTnNwOElHaVFoQ2szTXNUTUsxZk9OLVdhSjRvTjlNdWZXMjZydXN0b0xia0dKak1NdVY4bWJIN19PUmNwQ3lhbnlxY2l5UlA3YTg3Z1ZtY0tFd0JjT3g3TmtfSWo2dFFxTXBpdlkzaWl2VC1VWE5ZemRWYTc0clE0RlBfX1A3aXIzWkNfZnBYVDRKMWV3aVRWOHd4U2F1?oc=5",
+      "date": "2026-12-23T02:11:04.000Z",
       "tags": [
         "surf"
       ]
@@ -174,19 +261,6 @@
       ]
     },
     {
-      "id": "6c9a5652f18a",
-      "source": "iksurfmag",
-      "source_name": "IKSURFMAG",
-      "title": "Cape Town Prime Big Air",
-      "snippet": "Jamie Overbeek sending it big time in Cape Town. The post Cape Town Prime Big Air first appeared on IKSURF.",
-      "url": "https://www.iksurfmag.com/kitesurfing-news/2026/12/cape-town-prime-big-air/",
-      "date": "2026-12-22T09:00:00.000Z",
-      "image": "https://www.iksurfmag.com/wp-content/uploads/2026/12/maxresdefault-75.jpg",
-      "tags": [
-        "kite"
-      ]
-    },
-    {
       "id": "05846ad3b65f",
       "source": "google_kite",
       "source_name": "Google News: Kitesurfing",
@@ -212,18 +286,6 @@
       ]
     },
     {
-      "id": "0e5221cb3c34",
-      "source": "google_surf",
-      "source_name": "Google News: Surfing",
-      "title": "Is The World Surf League A Sporting Competition Or A Business Preparing For Sale? - BeachGrit.com",
-      "snippet": "Is The World Surf League A Sporting Competition Or A Business Preparing For Sale? BeachGrit.com",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPaVhRb2RDNERqVU1keXlma0NqTUZlTnl6SlpPVlNrVlR0dURvTjFBbU5rWmwwNHBHdEdxS3FndmJKTjlJRzJaWjMyLTJkZWc1d2RvQzFxZXZmYlQ3Y0JlalFlSFZzS2tPWUk1VkpVRzVDcWV4QzVaTjRCYW9iVkZBVkw1NFFhOGoweXNWZ2ZVRzZqckdSeFhMbi1ZTmphRXlpWmxySXN4dEhzT2k1QVRacA?oc=5",
-      "date": "2026-12-21T23:39:02.000Z",
-      "tags": [
-        "surf"
-      ]
-    },
-    {
       "id": "9b637a0b0d43",
       "source": "google_kite",
       "source_name": "Google News: Kitesurfing",
@@ -245,32 +307,6 @@
       "date": "2026-12-21T21:59:36.000Z",
       "tags": [
         "surf"
-      ]
-    },
-    {
-      "id": "b2a6fde74332",
-      "source": "iksurfmag",
-      "source_name": "IKSURFMAG",
-      "title": "Designed for riders who want to take their Big Air game to the next level. The Rebel SLS 2027!",
-      "snippet": "The Rebel SLS is the kite to carry you into the new year! The post Designed for riders who want to take their Big Air game to the next level. The Rebel SLS 202…",
-      "url": "https://www.iksurfmag.com/kitesurfing-news/2026/12/designed-for-riders-who-want-to-take-their-big-air-game-to-the-next-level-the-rebel-sls-2027/",
-      "date": "2026-12-21T18:00:00.000Z",
-      "image": "https://www.iksurfmag.com/wp-content/uploads/2026/12/maxresdefault-74.jpg",
-      "tags": [
-        "kite"
-      ]
-    },
-    {
-      "id": "1521b2b3dbf7",
-      "source": "iksurfmag",
-      "source_name": "IKSURFMAG",
-      "title": "Santa Dropped a Present While Kitesurfing #shorts",
-      "snippet": "Santa is already busy in Brasil. The post Santa Dropped a Present While Kitesurfing #shorts first appeared on IKSURF.",
-      "url": "https://www.iksurfmag.com/kitesurfing-news/2026/12/santa-dropped-a-present-while-kitesurfing-shorts/",
-      "date": "2026-12-21T15:00:00.000Z",
-      "image": "https://www.iksurfmag.com/wp-content/uploads/2026/12/maxresdefault-72.jpg",
-      "tags": [
-        "kite"
       ]
     },
     {
@@ -343,42 +379,6 @@
       "snippet": "Surfing World Champions crowned, no Southern California winners Yahoo Sports",
       "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNblAxUmFCRjgyVGdPajVWZno3OUF0M1h6Q0VudTdIaUNlNGJzMmZnTEZ5d01UWUFGenVQbHo2ZzdaaVlvZjNCMXYwbl9VS3dFS2NGdUE2aWVRckRCTklrTXdVOU9YTWlEY2xGX3A0aGJET3c2QTh6czJvdmZZWnMwUWNfQ01hRFN4UG9BbDJlOTZuMHBuM3c?oc=5",
       "date": "2026-12-20T17:22:29.000Z",
-      "tags": [
-        "surf"
-      ]
-    },
-    {
-      "id": "caa26aab8538",
-      "source": "google_surf",
-      "source_name": "Google News: Surfing",
-      "title": "Pipeline Delivers the Ultimate Showdown as Picklum and Medina Claim World Titles - Adventure Magazine",
-      "snippet": "Pipeline Delivers the Ultimate Showdown as Picklum and Medina Claim World Titles Adventure Magazine",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOZlVacWxraTE4aE5Tbk4zNXA2RFBBUURCRWI0V1l0VmtJNkZvTGtFcDRtRHBqT2EzN1RNSngtTThxV3lOU29xMVVjc3M1R0R6Q3hnLURFWDQ2Z1BrSWZLUmQxcEFYZEs2NFFMUlRiUnA5djVqOVdFcjY3U0psV1p4RjBNbWNrOTU2M3F0dUctU3FVM2pnME1NSVNYNHRXOU9rcWgzZ1pXZG1RbGMyTnFiekVMOA?oc=5",
-      "date": "2026-12-20T08:22:51.000Z",
-      "tags": [
-        "surf"
-      ]
-    },
-    {
-      "id": "cc9e346f5f58",
-      "source": "google_surf",
-      "source_name": "Google News: Surfing",
-      "title": "Picklum goes back-to-back, Medina claims fourth world title at Pipeline - The Sporting Tribune",
-      "snippet": "Picklum goes back-to-back, Medina claims fourth world title at Pipeline The Sporting Tribune",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQX25YQk9YMmpaTGlNVm54RWc2a1VwTUx2RjhVblJ5OXBlYUVncGdvSF9rTDVFUHBWdTg0cjNRRTVQYzViOHJxU2lsX2hEa05GU05CMmdPTW1MUDdodlQwMjVvRTAzWnUyX1VRV2FyWnhIQzVZbmNtNG1Ocy1KZ2JpZVVaVnFwVmV6NWI5WTlxckJVNzd2OU5EUFFScnRYVG5rWWdyT2dROGVQZEVBVW1tMWctT1JfTkE?oc=5",
-      "date": "2026-12-20T06:02:14.000Z",
-      "tags": [
-        "surf"
-      ]
-    },
-    {
-      "id": "fc8b75503371",
-      "source": "google_surf",
-      "source_name": "Google News: Surfing",
-      "title": "Aussie Molly Picklum wins back-to-back surfing world titles - ABC News & Headlines – Australian Broadcasting Corporation",
-      "snippet": "Aussie Molly Picklum wins back-to-back surfing world titles ABC News & Headlines – Australian Broadcasting Corporation",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPYUluRDJMM2hYcW9NOTBXYUVWTVhKYkhZUUVIZWJ5QVpuVF9aQXBwak9IT0F6NGtpTXJudGJXS2pBcmxEMkI4cFM0UWMyMDBnVmJfbzZPOW1vMXE1VmNVaXFEZl9xRTM5NnFWN0cwS3pKdENPbmVocnR5dWdxaDBVdnRTVWNWQ3pmZk9QSU1qSjFSTUdYNWZwYVZn?oc=5",
-      "date": "2026-12-20T01:04:41.000Z",
       "tags": [
         "surf"
       ]
