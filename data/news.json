@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T05:57:07.534Z",
+  "generated_at": "2026-12-25T13:42:55.927Z",
   "source_status": {
     "iksurfmag": "ok",
     "windsurf_uk": "ok",
@@ -8,6 +8,68 @@
     "google_surf": "ok"
   },
   "items": [
+    {
+      "id": "e86e99b4ce0a",
+      "source": "iksurfmag",
+      "source_name": "IKSURFMAG",
+      "title": "Love this feeling",
+      "snippet": "Flipping sunsets are the best! The post Love this feeling first appeared on IKSURF.",
+      "url": "https://www.iksurfmag.com/kitesurfing-news/2026/12/love-this-feeling-3/",
+      "date": "2026-12-25T12:00:00.000Z",
+      "image": "https://www.iksurfmag.com/wp-content/uploads/2026/12/maxresdefault-88.jpg",
+      "tags": [
+        "kite"
+      ]
+    },
+    {
+      "id": "f39ec3753ddb",
+      "source": "google_kite",
+      "source_name": "Google News: Kitesurfing",
+      "title": "Missing Israeli kitesurfer rescued six miles offshore - JNS",
+      "snippet": "Missing Israeli kitesurfer rescued six miles offshore JNS",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPVFhPMDd0MUpGVFpFTWczN2d6TTdEWnFIdTdzd29VZWVJQkxaWTlVdkt2SlRHc0l0MnFVcVB0VWJUeDV4N3VtZlBzb0NiR0Z4cHhvT3JUOEVKbWNGV2RSc2dCQ2pRdzBlRWI1a0VtUnFMVjdyaFp0dmNVNUJ0Wm1mU0ZyZENwLXdLU0JsN3p2QU9CWER1?oc=5",
+      "date": "2026-12-25T10:54:23.000Z",
+      "tags": [
+        "kite"
+      ]
+    },
+    {
+      "id": "02aa2945ac67",
+      "source": "iksurfmag",
+      "source_name": "IKSURFMAG",
+      "title": "Action of a crazy man! Flying with a Kite!",
+      "snippet": "Flying into Christmas! The post Action of a crazy man! Flying with a Kite! first appeared on IKSURF.",
+      "url": "https://www.iksurfmag.com/kitesurfing-news/2026/12/action-of-a-crazy-man-flying-with-a-kite/",
+      "date": "2026-12-25T09:00:00.000Z",
+      "image": "https://www.iksurfmag.com/wp-content/uploads/2026/12/maxresdefault-87.jpg",
+      "tags": [
+        "kite"
+      ]
+    },
+    {
+      "id": "dfb78fb7c7ef",
+      "source": "google_kite",
+      "source_name": "Google News: Kitesurfing",
+      "title": "My Hoa beach enters kiteboarding season - Báo Khánh Hòa",
+      "snippet": "My Hoa beach enters kiteboarding season Báo Khánh Hòa",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPcWdsdlY2Z1FiNmx3dFJ1V21IVnFtU2d3QmJQTXI2c0Z4REthcFVVRFlKaHVpRHpaVExHWkxEWE1iNlNCenhxRUtiS1k4dmszUGMtYl9mZW1kRkdNc3htS0lWUk1wRUwtb3M1X2hheno2XzJYSzRYQmdfaS1zNU9rSlBMbTZ1VXN1b0tGaFdRNWZfRWpS?oc=5",
+      "date": "2026-12-25T08:34:00.000Z",
+      "tags": [
+        "kite"
+      ]
+    },
+    {
+      "id": "a92e25af80d2",
+      "source": "google_surf",
+      "source_name": "Google News: Surfing",
+      "title": "Return to Roots: South OC to Host 2027 World SUP & Paddleboard Championships - picketfencemedia.com",
+      "snippet": "Return to Roots: South OC to Host 2027 World SUP & Paddleboard Championships picketfencemedia.com",
+      "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxNdVBkUkFOOHdUNmlHcHFCX0s2M1BmV0l6aTRaMkdWYjBEVUJWd2FfRUczWDFKdWJBbWpxbEtUQzRvR1JXYkZrcng4a0RiWUl4MUpINlN2UUN5R3NxcUkwUE1Lbi1jZnZRcUpqRjlRcE5BR0VndEdHZlFxcjZYbzVDdzVQbGtKYVprR2VEYXFhaTBxMnNoMUYzOEZyM281RTE1OEY0OGlNYVZmcmRDdlEzWDk3aG5nUmwyeGtULTBYcUMtVzIyQ0ZEYVlaakJZRjFpSUxsMHZ1V3ZPcjJsanROR3dkWUlrX09oX1dpX0RUU1NjY1RZRDdZWWNCSjIxOVhNTnZqdlp0NFlleTJnRFE?oc=5",
+      "date": "2026-12-25T08:00:00.000Z",
+      "tags": [
+        "surf"
+      ]
+    },
     {
       "id": "534b0753f3c5",
       "source": "iksurfmag",
@@ -211,32 +273,6 @@
       ]
     },
     {
-      "id": "aada9a0d51b1",
-      "source": "iksurfmag",
-      "source_name": "IKSURFMAG",
-      "title": "Santa sending greetings from Brazil ‍ #shorts",
-      "snippet": "Santa in freeride mode before the big day! The post Santa sending greetings from Brazil ‍ #shorts first appeared on IKSURF.",
-      "url": "https://www.iksurfmag.com/kitesurfing-news/2026/12/santa-sending-greetings-from-brazil-shorts/",
-      "date": "2026-12-22T15:00:00.000Z",
-      "image": "https://www.iksurfmag.com/wp-content/uploads/2026/12/maxresdefault-77.jpg",
-      "tags": [
-        "kite"
-      ]
-    },
-    {
-      "id": "f1828bc0a988",
-      "source": "iksurfmag",
-      "source_name": "IKSURFMAG",
-      "title": "2026 Red Bull King of the Air – CINEMATIC SHOWREEL (BEST TRICKS)",
-      "snippet": "If you hadn’t yet seen action from the golden-hour sessions on Day 2 and Finals Day of the 2026 Red Bull King of the Air in Cape Town. Then check out this coll…",
-      "url": "https://www.iksurfmag.com/kitesurfing-news/2026/12/2026-red-bull-king-of-the-air-cinematic-showreel-best-tricks/",
-      "date": "2026-12-22T12:00:00.000Z",
-      "image": "https://www.iksurfmag.com/wp-content/uploads/2026/12/maxresdefault-76.jpg",
-      "tags": [
-        "kite"
-      ]
-    },
-    {
       "id": "05846ad3b65f",
       "source": "google_kite",
       "source_name": "Google News: Kitesurfing",
@@ -343,42 +379,6 @@
       "snippet": "Molly Picklum crowned World Champion after legendary Pipe Masters showdown Red Bull",
       "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE0tOWszQVRRTDJKeGs3bkxNbGExRzNnQnhGRFN1N3I4UmRpWGViXzcyVXRDeFBHMTV0bUEwRTlIR2h5c3UzSzdLNEJqNnhnYnBPS2Q0eGlvOG1LeDRBZG04SFF1d2ZpTUk2bURuS2M3R0J6UQ?oc=5",
       "date": "2026-12-20T17:38:34.000Z",
-      "tags": [
-        "surf"
-      ]
-    },
-    {
-      "id": "6cd5f2162851",
-      "source": "google_surf",
-      "source_name": "Google News: Surfing",
-      "title": "Surfing World Champions crowned, no Southern California winners - Yahoo Sports",
-      "snippet": "Surfing World Champions crowned, no Southern California winners Yahoo Sports",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNblAxUmFCRjgyVGdPajVWZno3OUF0M1h6Q0VudTdIaUNlNGJzMmZnTEZ5d01UWUFGenVQbHo2ZzdaaVlvZjNCMXYwbl9VS3dFS2NGdUE2aWVRckRCTklrTXdVOU9YTWlEY2xGX3A0aGJET3c2QTh6czJvdmZZWnMwUWNfQ01hRFN4UG9BbDJlOTZuMHBuM3c?oc=5",
-      "date": "2026-12-20T17:22:29.000Z",
-      "tags": [
-        "surf"
-      ]
-    },
-    {
-      "id": "cc9e346f5f58",
-      "source": "google_surf",
-      "source_name": "Google News: Surfing",
-      "title": "Picklum goes back-to-back, Medina claims fourth world title at Pipeline - The Sporting Tribune",
-      "snippet": "Picklum goes back-to-back, Medina claims fourth world title at Pipeline The Sporting Tribune",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQX25YQk9YMmpaTGlNVm54RWc2a1VwTUx2RjhVblJ5OXBlYUVncGdvSF9rTDVFUHBWdTg0cjNRRTVQYzViOHJxU2lsX2hEa05GU05CMmdPTW1MUDdodlQwMjVvRTAzWnUyX1VRV2FyWnhIQzVZbmNtNG1Ocy1KZ2JpZVVaVnFwVmV6NWI5WTlxckJVNzd2OU5EUFFScnRYVG5rWWdyT2dROGVQZEVBVW1tMWctT1JfTkE?oc=5",
-      "date": "2026-12-20T06:02:14.000Z",
-      "tags": [
-        "surf"
-      ]
-    },
-    {
-      "id": "fc8b75503371",
-      "source": "google_surf",
-      "source_name": "Google News: Surfing",
-      "title": "Aussie Molly Picklum wins back-to-back surfing world titles - ABC News & Headlines – Australian Broadcasting Corporation",
-      "snippet": "Aussie Molly Picklum wins back-to-back surfing world titles ABC News & Headlines – Australian Broadcasting Corporation",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPYUluRDJMM2hYcW9NOTBXYUVWTVhKYkhZUUVIZWJ5QVpuVF9aQXBwak9IT0F6NGtpTXJudGJXS2pBcmxEMkI4cFM0UWMyMDBnVmJfbzZPOW1vMXE1VmNVaXFEZl9xRTM5NnFWN0cwS3pKdENPbmVocnR5dWdxaDBVdnRTVWNWQ3pmZk9QSU1qSjFSTUdYNWZwYVZn?oc=5",
-      "date": "2026-12-20T01:04:41.000Z",
       "tags": [
         "surf"
       ]
