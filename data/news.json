@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T13:42:55.927Z",
+  "generated_at": "2026-12-25T22:52:03.583Z",
   "source_status": {
     "iksurfmag": "ok",
     "windsurf_uk": "ok",
@@ -8,6 +8,30 @@
     "google_surf": "ok"
   },
   "items": [
+    {
+      "id": "d1baa4471abc",
+      "source": "google_wing",
+      "source_name": "Google News: Wing Foil",
+      "title": "'Crazy dude' rides wing foil during Christmas Eve storm - ABC7 Chicago",
+      "snippet": "'Crazy dude' rides wing foil during Christmas Eve storm ABC7 Chicago",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE55bVhVMHVNcW1NQTdyQ2lzcGlVRGJ4MUFMMHYzSXN2VkFwdGpJOVByNnNrd05fdXlYcEJWWHJUaU1pT2JndzVDNFRQeTI0QTZJUlRvUVF3?oc=5",
+      "date": "2026-12-25T15:30:02.000Z",
+      "tags": [
+        "wing"
+      ]
+    },
+    {
+      "id": "e199a4485c80",
+      "source": "google_wing",
+      "source_name": "Google News: Wing Foil",
+      "title": "Wing foil surfer rides through tumultuous waves off Long Island during Christmas Eve storm - ABC7 New York",
+      "snippet": "Wing foil surfer rides through tumultuous waves off Long Island during Christmas Eve storm ABC7 New York",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1yVWF4SWhFRm41NklMWHpNd29hNFJRQ0txMjk4RUFKVnEzbEtRWkZUcW1SdHFUcnp1Z0xLdlVLNjUxT1l0a2RYd3dCRVczbkk?oc=5",
+      "date": "2026-12-25T14:42:52.000Z",
+      "tags": [
+        "wing"
+      ]
+    },
     {
       "id": "e86e99b4ce0a",
       "source": "iksurfmag",
@@ -354,31 +378,6 @@
       "snippet": "‘A pinch me moment’: Molly Picklum joins surfing royalty with back-to-back world titles The Guardian",
       "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPc1hsdDh0cm5KR1JlVkRDcGRyNmNUZ2c0SUprSnBpRnlqUDNfcDdRWlVGNDdNV2J3NEJjdUV4OTFETEZJbU02bEtoR2lHZFZ4ZmRULXdTOVh6UFVDTElXVXljZHZvODc4eEN1RXJ3Y0NuOHhFVTJrY2xSQjhPWUgzVzFCSXVfVFM1dHBLOEZwVHloRExSRWxCTVEyeDhuS3oxMmc?oc=5",
       "date": "2026-12-21T05:24:00.000Z",
-      "tags": [
-        "surf"
-      ]
-    },
-    {
-      "id": "7c748ef84ada",
-      "source": "windsurf_uk",
-      "source_name": "Windsurf Magazine",
-      "title": "TICKETS ON SALE NOW FOR THE 2027 RYA DINGHY AND WATERSPORTS SHOW!",
-      "snippet": "TICKETS ON SALE NOW FOR THE 2027 RYA DINGHY AND WATERSPORTS SHOW! TICKETS ON SALE NOW FOR THE 2027 RYA DINGHY AND WATERSPORTS SHOW! The countdown is on! The RY…",
-      "url": "https://www.windsurf.co.uk/tickets-on-sale-now-for-the-2027-rya-dinghy-and-watersports-show/",
-      "date": "2026-12-21T01:55:57.000Z",
-      "image": "https://www.windsurf.co.uk/wp-content/uploads/2025/11/494074913_1273808138080730_3276083044323021115_n-800x600.jpg",
-      "tags": [
-        "wind"
-      ]
-    },
-    {
-      "id": "b3903192e9a9",
-      "source": "google_surf",
-      "source_name": "Google News: Surfing",
-      "title": "Molly Picklum crowned World Champion after legendary Pipe Masters showdown - Red Bull",
-      "snippet": "Molly Picklum crowned World Champion after legendary Pipe Masters showdown Red Bull",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE0tOWszQVRRTDJKeGs3bkxNbGExRzNnQnhGRFN1N3I4UmRpWGViXzcyVXRDeFBHMTV0bUEwRTlIR2h5c3UzSzdLNEJqNnhnYnBPS2Q0eGlvOG1LeDRBZG04SFF1d2ZpTUk2bURuS2M3R0J6UQ?oc=5",
-      "date": "2026-12-20T17:38:34.000Z",
       "tags": [
         "surf"
       ]
