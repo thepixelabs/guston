@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T12:58:52.254Z",
+  "generated_at": "2026-12-26T21:47:40.263Z",
   "source_status": {
     "iksurfmag": "ok",
     "windsurf_uk": "ok",
@@ -8,6 +8,18 @@
     "google_surf": "ok"
   },
   "items": [
+    {
+      "id": "4bcb61937fa9",
+      "source": "google_wing",
+      "source_name": "Google News: Wing Foil",
+      "title": "Wing foil surfer rides storm waves in Bellport, Long Island - The Weather Channel",
+      "snippet": "Wing foil surfer rides storm waves in Bellport, Long Island The Weather Channel",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPLTk5TkxJVTUxcFhIcUxFLW56MEh0R2xCTE1aNVU0SzhKRTkwX0dWMlp2dHM0ZjVBdEc5TWtwNjkzdUI4T3VvZXhiOE1UN1lWWWVxeWNFS3dKRHY3bTA1clVHalhTY0lLcHB3ajJJVmctRDB1QjhpMzFubW9vbTF5dkJ0Z28wdkVKQm5vanlOZXQtdUc0NnJpSVZGRGs0RWxL?oc=5",
+      "date": "2026-12-26T16:32:24.000Z",
+      "tags": [
+        "wing"
+      ]
+    },
     {
       "id": "a66333ab210d",
       "source": "iksurfmag",
@@ -94,6 +106,18 @@
       ]
     },
     {
+      "id": "724764784441",
+      "source": "google_wing",
+      "source_name": "Google News: Wing Foil",
+      "title": "Buffalo lake effect snow: first big event of the season - The Weather Channel",
+      "snippet": "Buffalo lake effect snow: first big event of the season The Weather Channel",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNcmZSY3AtZFZDZVVESXNnazJ1V0dpaWZjZGFvTXo4SXdybW84REhReXZvek9aU2dQUWJ3NWFlSDgzUWNTS3dIb2RBWm1Fb0FjOXRXdlJ0cHFtTEpxM3NtdmNkMzN1bGV0ekY4NUxxdmRqZE9oRWUzeFd0Q0w5dXZxQU1ZSkV0dm9OQ1F0RTFxYjNBbk4zRUxBTVdPNA?oc=5",
+      "date": "2026-12-25T15:39:03.000Z",
+      "tags": [
+        "wing"
+      ]
+    },
+    {
       "id": "e199a4485c80",
       "source": "google_wing",
       "source_name": "Google News: Wing Foil",
@@ -116,6 +140,18 @@
       "image": "https://www.iksurfmag.com/wp-content/uploads/2026/12/maxresdefault-88.jpg",
       "tags": [
         "kite"
+      ]
+    },
+    {
+      "id": "a59ccc78e8ec",
+      "source": "google_wing",
+      "source_name": "Google News: Wing Foil",
+      "title": "Bomb cyclone forecast: Northeast winds, flooding, snow - The Weather Channel",
+      "snippet": "Bomb cyclone forecast: Northeast winds, flooding, snow The Weather Channel",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNc2NXMUxkd2xxemJNMnU3Q2F4NVFmY20zNm5qUEEwWlA0NHB0eFN1YTFoMU1MZS1tQ2YwZ1BSa3FtckpwX2lMYW9uNnp0X2U5cnFfZTRnMUw2ZkNOUGJITjFFSk5rdGc5NV83WTFFcUdrMTJiNDdTT1B2MjlJc1p5b2FtVHpCbUtLUk5zWm9xc1BBQ0E2eldGbExfcGdma2FFTTI5QlNaQ3N2Q3dmWW9pdGhIRTFpVlU5?oc=5",
+      "date": "2026-12-25T11:46:28.000Z",
+      "tags": [
+        "wing"
       ]
     },
     {
@@ -178,6 +214,18 @@
       "image": "https://www.iksurfmag.com/wp-content/uploads/2026/12/maxresdefault-86.jpg",
       "tags": [
         "kite"
+      ]
+    },
+    {
+      "id": "3be1c187bcf9",
+      "source": "google_wing",
+      "source_name": "Google News: Wing Foil",
+      "title": "Watch: Nashville Zoo animals enjoy Christmas treats - The Weather Channel",
+      "snippet": "Watch: Nashville Zoo animals enjoy Christmas treats The Weather Channel",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOTG9ibnpKUEg3Snh2bW9wbERPbVdSSUN0aUpiNEVlVTJLQXpoUEdiaFhpX1RrMmdLS3ltUXdwWGJKU2FrQVVHSXM0Q2hPRmctVnBuQ2JBdzIySFVPTDFfTDcyTE1PSm5lZ2NrYzdiU2Z6Y0ktYnBHQnNxb3RHeWhFbjZIS2pFX1lwWE9vR29DNG9HVExqSkRzWHYyR19OcjY2b0h0aGx6THloSGc?oc=5",
+      "date": "2026-12-24T17:28:34.000Z",
+      "tags": [
+        "wing"
       ]
     },
     {
@@ -330,54 +378,6 @@
       "image": "https://www.iksurfmag.com/wp-content/uploads/2026/12/maxresdefault-79.jpg",
       "tags": [
         "kite"
-      ]
-    },
-    {
-      "id": "dd0f9378f7f7",
-      "source": "google_surf",
-      "source_name": "Google News: Surfing",
-      "title": "My first surf competition - ssnewstelegram.com",
-      "snippet": "My first surf competition ssnewstelegram.com",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPa20ycUxoY2FGeDV2N0p3b2VEZ19TSlIzZ1ZVbVU5dTBTX1dZRFFtRTVzX2ltTkNmLVhpT1ZtNS00MThwNFdFZnQ1WGhqeHhseHI1QlhmZ0RrQVYtTVI4YWNvd3pPMW04c1BrbUJVT1QwSjE3Z3psYkk2cDhFZDRRUGVMM3NhNGFQVy1mMVJtQmg4dw?oc=5",
-      "date": "2026-12-23T06:00:00.000Z",
-      "tags": [
-        "surf"
-      ]
-    },
-    {
-      "id": "97af2f00d56d",
-      "source": "google_kite",
-      "source_name": "Google News: Kitesurfing",
-      "title": "Athlete's fears after horror training accident - but she's now looking to future - Dorset Echo",
-      "snippet": "Athlete's fears after horror training accident - but she's now looking to future Dorset Echo",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxORmpZZFhhak0zWEJfZnUyeHJPMHFHcVVldjF0cFZsZjdlTEM4c3hMTlRZRHlsa3BlMGtJU1JzS3p0M3p5S0otOTZkTE1EemYxVVdIQjRqYXlyUThvYXBGQ3kwRVJHWFR1dFZKaXMxanlHbkdaQjZZaE85dGxRb3A4Z3lfcmRPNHMwM29MZDYzbWNBUnY3U3FnZFFQWTM5YkZza09Ba1pKMkZuUQ?oc=5",
-      "date": "2026-12-23T03:19:00.000Z",
-      "tags": [
-        "kite"
-      ]
-    },
-    {
-      "id": "d3707a4b2482",
-      "source": "google_surf",
-      "source_name": "Google News: Surfing",
-      "title": "Australia and New Zealand to Open 2027 WSL Championship Tour - Sportzhub",
-      "snippet": "Australia and New Zealand to Open 2027 WSL Championship Tour Sportzhub",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOWnVyTnNwOElHaVFoQ2szTXNUTUsxZk9OLVdhSjRvTjlNdWZXMjZydXN0b0xia0dKak1NdVY4bWJIN19PUmNwQ3lhbnlxY2l5UlA3YTg3Z1ZtY0tFd0JjT3g3TmtfSWo2dFFxTXBpdlkzaWl2VC1VWE5ZemRWYTc0clE0RlBfX1A3aXIzWkNfZnBYVDRKMWV3aVRWOHd4U2F1?oc=5",
-      "date": "2026-12-23T02:11:04.000Z",
-      "tags": [
-        "surf"
-      ]
-    },
-    {
-      "id": "c2f9b68085bb",
-      "source": "google_surf",
-      "source_name": "Google News: Surfing",
-      "title": "Russian Surfers Can Compete in Olympic Qualifiers Again - The Inertia",
-      "snippet": "Russian Surfers Can Compete in Olympic Qualifiers Again The Inertia",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPUjI0cVprQnZ1ZjNzZWNhX1hpelNCSERpalFwZ0VaRlMyc3BoOEE0dGNpTjBNd1VxUjVCM1ljLVlzTTF0MXlGVEE2NU9UZmM2VGwtbDd3VHlJSlpqdk5JdmdBZWVDS3ZVczlGajlNalRScS1JcHcxdk5rcjFMWFJwQzlIdnVxT3d6R05VZnJn?oc=5",
-      "date": "2026-12-22T22:46:25.000Z",
-      "tags": [
-        "surf"
       ]
     }
   ]
