@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T22:52:03.583Z",
+  "generated_at": "2026-12-26T05:50:23.644Z",
   "source_status": {
     "iksurfmag": "ok",
     "windsurf_uk": "ok",
@@ -8,6 +8,54 @@
     "google_surf": "ok"
   },
   "items": [
+    {
+      "id": "f7caf500c83d",
+      "source": "google_kite",
+      "source_name": "Google News: Kitesurfing",
+      "title": "Kitesurfing and windsurfing on Fuerteventura: schools and prices - Teneriffa News",
+      "snippet": "Kitesurfing and windsurfing on Fuerteventura: schools and prices Teneriffa News",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9uWWRWSnhZNk4tUVB3Ti1IUjVIMVFhSXhncC10TmdWTFJNWUJUWDFIVVVuWWo4dm9VZzNCWVVHcHNxVkhvMjBrVXZ5U0JTSVE4M1JtcDktUHdJNmlMekR3ZDFLV3RUZ0VxcDRlQ0FZTFcxeS1rNE9XejlR?oc=5",
+      "date": "2026-12-26T02:43:22.000Z",
+      "tags": [
+        "kite"
+      ]
+    },
+    {
+      "id": "01f2ee596e70",
+      "source": "google_surf",
+      "source_name": "Google News: Surfing",
+      "title": "Longtime SoCal surf competition abruptly canceled over El Niño fears - New York Post",
+      "snippet": "Longtime SoCal surf competition abruptly canceled over El Niño fears New York Post",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOdmw4TE1RVXE0d1VFRHc0bUNNTjExQk9INWF6cnFCYTNRMk1uZmFpeUNjOEFzZHc3MjFvaFFzbXdkc1EwSjB4c0NRSjR2U1dzcVM4ZUxPWWx3SXVFeDgyZ0JfSEYxanNUOTJYeEFPMmQ5MlpaOGhIdklYQk5kTUwwOEJIX2EtRHJRNEJIV2p4amRaY0FJRnhjU1lqeTlKNUZQbmlqYVFpZEZZMTFXdFFnUTVSN2hXa2RnYzBHY25hTDNYNU0?oc=5",
+      "date": "2026-12-26T01:59:00.000Z",
+      "tags": [
+        "surf"
+      ]
+    },
+    {
+      "id": "cbac53a3422d",
+      "source": "google_surf",
+      "source_name": "Google News: Surfing",
+      "title": "San Vicente moves to strengthen sports tourism with ₱1 million surfing grant - Palawan News",
+      "snippet": "San Vicente moves to strengthen sports tourism with ₱1 million surfing grant Palawan News",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNT3I4Rmc4dy1kMno2Nlp5X1dYZk0yWmxhOGVVekZ6bkwxMnZsSWpCc2N2Q25IMVA2WmRKa05uMUVLNHl3UFdjdnBOenRmcS1SUE1yNlhQNC1VYlFFanFyY3lfcXo1QS13Tk5OZGcwUnhjZ0FOZlJvZUVkbWhINnNoLWxxUXoxVFFQb1dHbFV5eXB2NDE5cGRlbXVTdmllVFVUT2puNEFLRTVJSVRYcFQ4?oc=5",
+      "date": "2026-12-26T01:00:15.000Z",
+      "tags": [
+        "surf"
+      ]
+    },
+    {
+      "id": "8bc406311b2c",
+      "source": "google_kite",
+      "source_name": "Google News: Kitesurfing",
+      "title": "My Hoa International Kiteboarding Competition: Raising the scale, expanding connections. - Vietnam.vn",
+      "snippet": "My Hoa International Kiteboarding Competition: Raising the scale, expanding connections. Vietnam.vn",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNVjVRNUZ4djJFMlJuNjIyTy10SGFMVlVKQk5xNGNOMXJBY19wZHpoeVB6cUNuNF9WTTVDZE5HMVc4NEsxRjBTSFFoZzdwa2ZDallGQmJkNFZEQ1hQQTFzbGZiNGRDRXprZVAxM3RmZzl1QXluR19NSzhpNE12OGF4SlRET2RESEhUdnhxOTlBSVZlVEdlMmc?oc=5",
+      "date": "2026-12-25T23:06:57.000Z",
+      "tags": [
+        "kite"
+      ]
+    },
     {
       "id": "d1baa4471abc",
       "source": "google_wing",
@@ -210,6 +258,18 @@
       ]
     },
     {
+      "id": "defebd615fb4",
+      "source": "google_surf",
+      "source_name": "Google News: Surfing",
+      "title": "From Fiji to Pipeline: Molly Picklum's tale of two titles - Red Bull",
+      "snippet": "From Fiji to Pipeline: Molly Picklum's tale of two titles Red Bull",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNNnEzWDM3Nk15ODB2bTBKLW5SdzBXbk92QmpMU082WlZIVDB3TlM4T2lta3g3VUptNGtRbDI1emZJNkh0Z2hoRFJKZlktVGFCMmM0ZDROTmtEYjFFYXlielhkaGg0U1dZZEh3RURnTWo0ZE1RUG5KbEpKaHVkMkZxb01TS1ZiRENQ?oc=5",
+      "date": "2026-12-23T13:28:44.000Z",
+      "tags": [
+        "surf"
+      ]
+    },
+    {
       "id": "12b536c92033",
       "source": "windsurf_uk",
       "source_name": "Windsurf Magazine",
@@ -257,18 +317,6 @@
       "date": "2026-12-23T02:11:04.000Z",
       "tags": [
         "surf"
-      ]
-    },
-    {
-      "id": "f7caf500c83d",
-      "source": "google_kite",
-      "source_name": "Google News: Kitesurfing",
-      "title": "Kitesurfing and windsurfing on Fuerteventura: schools and prices - Teneriffa News",
-      "snippet": "Kitesurfing and windsurfing on Fuerteventura: schools and prices Teneriffa News",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9uWWRWSnhZNk4tUVB3Ti1IUjVIMVFhSXhncC10TmdWTFJNWUJUWDFIVVVuWWo4dm9VZzNCWVVHcHNxVkhvMjBrVXZ5U0JTSVE4M1JtcDktUHdJNmlMekR3ZDFLV3RUZ0VxcDRlQ0FZTFcxeS1rNE9XejlR?oc=5",
-      "date": "2026-12-23T00:43:42.000Z",
-      "tags": [
-        "kite"
       ]
     },
     {
@@ -331,55 +379,6 @@
       "date": "2026-12-21T23:35:02.000Z",
       "tags": [
         "kite"
-      ]
-    },
-    {
-      "id": "8b589a55927c",
-      "source": "google_surf",
-      "source_name": "Google News: Surfing",
-      "title": "L.A. 2028? Three-time surfing world champion John John Florence is sailing the world instead - The New York Times",
-      "snippet": "L.A. 2028? Three-time surfing world champion John John Florence is sailing the world instead The New York Times",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQX0U1QXhjV2d0bWpoNUFJeWdjTW41a2luMFpIM2xkSmNENUZCT2M4OXNrNTFaVHlLXzdpeW9ENXFYSWRPWEtoamQzTk1EbmR0VFd2aTBHZDk1cXFpZW0zdnBoUU5lazdnMm90SjZiQ0UzME5yR1dfOUlqdzlucFpJRWlEcXlyMWh4QWhYQWdMdjU2SFU?oc=5",
-      "date": "2026-12-21T21:59:36.000Z",
-      "tags": [
-        "surf"
-      ]
-    },
-    {
-      "id": "92ddd74e5052",
-      "source": "google_wing",
-      "source_name": "Google News: Wing Foil",
-      "title": "France foils suspected terror plot targeting left-wing political figures - Free Malaysia Today",
-      "snippet": "France foils suspected terror plot targeting left-wing political figures Free Malaysia Today",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQdllkYVQ0dEVZWlpNeDBIUTdjZzF2VUlNOF9YVGlrenE0STlEWVNNYVQ5YTFyRGFlWDRoT2xKUkNvRmw3eUwzaDNuY1diMEdjNkoxTDdHUkxaWTc2dTg2UGlYY3Bvcms1SXNGeDYyd05RQlRpN2JKT1Z1Z2VQZVE2SVZlUTREQzFTcEl3anVBckxSWGFNR3B0WGYyWnowT0I0U1hzaERpTkZMQXg4UUNSUnA4Qk1NV1FBV3UzUnZOR055dHlhVDVlNVNta3g?oc=5",
-      "date": "2026-12-21T10:33:10.000Z",
-      "tags": [
-        "wing"
-      ]
-    },
-    {
-      "id": "160daf244b43",
-      "source": "windsurf_uk",
-      "source_name": "Windsurf Magazine",
-      "title": "INSTICT: EMI GALINDO",
-      "snippet": "INSTICT: EMI GALINDO INSTICT: EMI GALINDO When he’s not judging the world’s best wave sailors on the PWA World Tour, Emi spends much of the winter chasing swel…",
-      "url": "https://www.windsurf.co.uk/instict-emi-galindo/",
-      "date": "2026-12-21T10:03:29.000Z",
-      "image": "https://www.windsurf.co.uk/wp-content/uploads/2026/12/instict-emi-galindo-800x600.jpg",
-      "tags": [
-        "wind"
-      ]
-    },
-    {
-      "id": "5dc68effddf4",
-      "source": "google_surf",
-      "source_name": "Google News: Surfing",
-      "title": "‘A pinch me moment’: Molly Picklum joins surfing royalty with back-to-back world titles - The Guardian",
-      "snippet": "‘A pinch me moment’: Molly Picklum joins surfing royalty with back-to-back world titles The Guardian",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPc1hsdDh0cm5KR1JlVkRDcGRyNmNUZ2c0SUprSnBpRnlqUDNfcDdRWlVGNDdNV2J3NEJjdUV4OTFETEZJbU02bEtoR2lHZFZ4ZmRULXdTOVh6UFVDTElXVXljZHZvODc4eEN1RXJ3Y0NuOHhFVTJrY2xSQjhPWUgzVzFCSXVfVFM1dHBLOEZwVHloRExSRWxCTVEyeDhuS3oxMmc?oc=5",
-      "date": "2026-12-21T05:24:00.000Z",
-      "tags": [
-        "surf"
       ]
     }
   ]
