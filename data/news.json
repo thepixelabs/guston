@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T05:50:23.644Z",
+  "generated_at": "2026-12-26T12:58:52.254Z",
   "source_status": {
     "iksurfmag": "ok",
     "windsurf_uk": "ok",
@@ -8,6 +8,43 @@
     "google_surf": "ok"
   },
   "items": [
+    {
+      "id": "a66333ab210d",
+      "source": "iksurfmag",
+      "source_name": "IKSURFMAG",
+      "title": "Flight to loop",
+      "snippet": "Glide to kite loop, who else is going to see some snow this winter? The post Flight to loop first appeared on IKSURF.",
+      "url": "https://www.iksurfmag.com/kitesurfing-news/2026/12/flight-to-loop/",
+      "date": "2026-12-26T09:00:00.000Z",
+      "image": "https://www.iksurfmag.com/wp-content/uploads/2026/12/maxresdefault-89.jpg",
+      "tags": [
+        "kite"
+      ]
+    },
+    {
+      "id": "d43d1913997b",
+      "source": "google_surf",
+      "source_name": "Google News: Surfing",
+      "title": "Who is Déguène Thioune, Africa’s surfing champion? · SNA - Sport News Africa",
+      "snippet": "Who is Déguène Thioune, Africa’s surfing champion? · SNA Sport News Africa",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQVGE5OUlhS1JTWGNpcmdnUXp0V2NvVkx4S2ZITENtRE40M25xWWJxV1I0X2hkenhEZHJIRzJsQ0liZzQ2bmVpS2RZdmJ0bENjRC1rVGFHc3Y4QjBYcU1sRnJPdlF4TkJaMS1RWlpJeWtiSmRReWRjRHhVdDh2d0x6V081dHRfNTlTcy1JeWV3WQ?oc=5",
+      "date": "2026-12-26T08:10:23.000Z",
+      "tags": [
+        "surf"
+      ]
+    },
+    {
+      "id": "51de0e14a49e",
+      "source": "google_wing",
+      "source_name": "Google News: Wing Foil",
+      "title": "Man rides wing foil during Christmas Eve storm - ABC7 Los Angeles",
+      "snippet": "Man rides wing foil during Christmas Eve storm ABC7 Los Angeles",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5jZFgzNTRvd0ZYQ21PWjZWbWRtNEUyR2lxbzFDS2NSYkJvcWRRSE5rbndoS0lqT2U5X0xJaG5xZ25RRUFMN3M0Wkd1b1U?oc=5",
+      "date": "2026-12-26T06:14:04.000Z",
+      "tags": [
+        "wing"
+      ]
+    },
     {
       "id": "f7caf500c83d",
       "source": "google_kite",
@@ -54,18 +91,6 @@
       "date": "2026-12-25T23:06:57.000Z",
       "tags": [
         "kite"
-      ]
-    },
-    {
-      "id": "d1baa4471abc",
-      "source": "google_wing",
-      "source_name": "Google News: Wing Foil",
-      "title": "'Crazy dude' rides wing foil during Christmas Eve storm - ABC7 Chicago",
-      "snippet": "'Crazy dude' rides wing foil during Christmas Eve storm ABC7 Chicago",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE55bVhVMHVNcW1NQTdyQ2lzcGlVRGJ4MUFMMHYzSXN2VkFwdGpJOVByNnNrd05fdXlYcEJWWHJUaU1pT2JndzVDNFRQeTI0QTZJUlRvUVF3?oc=5",
-      "date": "2026-12-25T15:30:02.000Z",
-      "tags": [
-        "wing"
       ]
     },
     {
@@ -232,6 +257,18 @@
       ]
     },
     {
+      "id": "5b1b78634a4e",
+      "source": "google_surf",
+      "source_name": "Google News: Surfing",
+      "title": "Aussie world champion reveals Fanning move that helped her to glory - Nine.com.au",
+      "snippet": "Aussie world champion reveals Fanning move that helped her to glory Nine.com.au",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOUVdZV2o2VmxFRmFLSTlNVTduTmF3UzB2MnF3VnVsYWVfY3E2aGV1dUxiZXFjWWprYmV3MU83UUNJM3VNaXkycHN2SHN6T0xXTUJlWFJNQmw1RTA5OC0tOTFsMTYzQUFvbzA5akVLMEpKd3VQMWhEaHpaTi1kSUdVUkJRVmJWeGVYbW1zQTlRcWNxLXZkVHFOaVZGTVRIX3lOX0tkaDROQ0dhX2tMbDlXMmZkcU5CcE5QcFhTTXhR?oc=5",
+      "date": "2026-12-24T00:00:09.000Z",
+      "tags": [
+        "surf"
+      ]
+    },
+    {
       "id": "e19b9fe0e0eb",
       "source": "iksurfmag",
       "source_name": "IKSURFMAG",
@@ -308,6 +345,18 @@
       ]
     },
     {
+      "id": "97af2f00d56d",
+      "source": "google_kite",
+      "source_name": "Google News: Kitesurfing",
+      "title": "Athlete's fears after horror training accident - but she's now looking to future - Dorset Echo",
+      "snippet": "Athlete's fears after horror training accident - but she's now looking to future Dorset Echo",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxORmpZZFhhak0zWEJfZnUyeHJPMHFHcVVldjF0cFZsZjdlTEM4c3hMTlRZRHlsa3BlMGtJU1JzS3p0M3p5S0otOTZkTE1EemYxVVdIQjRqYXlyUThvYXBGQ3kwRVJHWFR1dFZKaXMxanlHbkdaQjZZaE85dGxRb3A4Z3lfcmRPNHMwM29MZDYzbWNBUnY3U3FnZFFQWTM5YkZza09Ba1pKMkZuUQ?oc=5",
+      "date": "2026-12-23T03:19:00.000Z",
+      "tags": [
+        "kite"
+      ]
+    },
+    {
       "id": "d3707a4b2482",
       "source": "google_surf",
       "source_name": "Google News: Surfing",
@@ -329,56 +378,6 @@
       "date": "2026-12-22T22:46:25.000Z",
       "tags": [
         "surf"
-      ]
-    },
-    {
-      "id": "55c46cd39dc7",
-      "source": "iksurfmag",
-      "source_name": "IKSURFMAG",
-      "title": "30 meters high in 40 knots at Blouberg #kitesurfing #capetown",
-      "snippet": "Big day in Blouberg for the boys! The post 30 meters high in 40 knots at Blouberg #kitesurfing #capetown first appeared on IKSURF.",
-      "url": "https://www.iksurfmag.com/kitesurfing-news/2026/12/30-meters-high-in-40-knots-at-blouberg-kitesurfing-capetown/",
-      "date": "2026-12-22T18:00:00.000Z",
-      "image": "https://www.iksurfmag.com/wp-content/uploads/2026/12/maxresdefault-78.jpg",
-      "tags": [
-        "kite"
-      ]
-    },
-    {
-      "id": "05846ad3b65f",
-      "source": "google_kite",
-      "source_name": "Google News: Kitesurfing",
-      "title": "Hilarious WA Santa windsurfing stunt raises cash for charity - PerthNow",
-      "snippet": "Hilarious WA Santa windsurfing stunt raises cash for charity PerthNow",
-      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPM1JqSkJacFQ2UVhYbE5IOUNnWjI5c0lsX0tZRXUzejlodFJEUHA2WE9lbDMxb2JlUEdja2NKZWNvZGtFNWxFd0JoVE5rbWFuSWJOMUZFUlY0RHdtRG9oYVVRa3labWk0c205djhpVVRYWlkzU2ZGR3VFR29nVFZsZTRNNjAzU1ZjdF9ieUUwVzZUVnJra2NFUXBqNW5QTWtpQlNqRTdVdjJMRXNtcDkyVEFhVFNHNzRHS2stbFkxRDI4ZElVa0pZcU5hY3N1b0pWRlZqanFhT0JCSjQ?oc=5",
-      "date": "2026-12-22T07:43:00.000Z",
-      "tags": [
-        "kite"
-      ]
-    },
-    {
-      "id": "b2311a488ebf",
-      "source": "windsurf_uk",
-      "source_name": "Windsurf Magazine",
-      "title": "STORM DIANE: CALL OF DUTY!",
-      "snippet": "STORM DIANE: CALL OF DUTY! STORM DIANE: CALL OF DUTY! With the surfing world already buzzing about monster waves heading towards Nazaré, there was little doubt…",
-      "url": "https://www.windsurf.co.uk/storm-diane-call-of-duty/",
-      "date": "2026-12-22T06:00:16.000Z",
-      "image": "https://www.windsurf.co.uk/wp-content/uploads/2026/12/D2A5038-2-800x600.jpg",
-      "tags": [
-        "wind"
-      ]
-    },
-    {
-      "id": "9b637a0b0d43",
-      "source": "google_kite",
-      "source_name": "Google News: Kitesurfing",
-      "title": "My Hoa Beach during kitesurfing season. - Vietnam.vn",
-      "snippet": "My Hoa Beach during kitesurfing season. Vietnam.vn",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5EZE1ZVUk1V29lWXlXb25SbjdwWldiYmY0bEVHVkN0Wm51aldTeDk4ZDhFY2Q4LVFCaUttRmNTNXEtMUpEU0NYZzVIUkZyNUlGZGI3eHMzanlkUzZEeWQwVjNiY3Y3dUlNYkhJ?oc=5",
-      "date": "2026-12-21T23:35:02.000Z",
-      "tags": [
-        "kite"
       ]
     }
   ]
