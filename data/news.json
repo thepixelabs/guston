@@ -1,13 +1,51 @@
 {
-  "generated_at": "2026-12-27T05:41:51.661Z",
+  "generated_at": "2026-12-27T13:13:03.292Z",
   "source_status": {
     "iksurfmag": "ok",
-    "windsurf_uk": "failed",
+    "windsurf_uk": "ok",
     "google_wing": "ok",
     "google_kite": "ok",
     "google_surf": "ok"
   },
   "items": [
+    {
+      "id": "b7390588e5de",
+      "source": "google_wing",
+      "source_name": "Google News: Wing Foil",
+      "title": "Light snow driving danger: why it’s trickier than a storm - The Weather Channel",
+      "snippet": "Light snow driving danger: why it’s trickier than a storm The Weather Channel",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNYVNMQi16OTVVNTNHMFh5R082OEFENkJ1Y0FoUHpLNjhGbHZKeVh1alFKX0pBX0lMTXVqcEdzTEJqUEZyMDM0LXUzVGFNU2xoQUlvUkJrNldJc2EzeWQxQnllMXhRQ29MN0tqelNfcWJuNXpReEc5RTBkSnhNT0lhaWlvVXExOFE5eGVRNEZR?oc=5",
+      "date": "2026-12-27T12:00:00.000Z",
+      "tags": [
+        "wing"
+      ]
+    },
+    {
+      "id": "a13a734a1699",
+      "source": "iksurfmag",
+      "source_name": "IKSURFMAG",
+      "title": "THE GREAT BEAR LAKE. A Remote Canadian Kite Adventure I Duotone Kiteboarding",
+      "snippet": "Deep in the Canadian wilderness lies Great Bear Lake, one of the most remote and spectacular places in the northern hemisphere. Join pilot Shayne McAulay on a…",
+      "url": "https://www.iksurfmag.com/kitesurfing-news/2026/12/the-great-bear-lake-a-remote-canadian-kite-adventure-i-duotone-kiteboarding/",
+      "date": "2026-12-27T09:00:00.000Z",
+      "image": "https://www.iksurfmag.com/wp-content/uploads/2026/12/maxresdefault-90.jpg",
+      "tags": [
+        "kite"
+      ]
+    },
+    {
+      "id": "9eb243649ee5",
+      "source": "windsurf_uk",
+      "source_name": "Windsurf Magazine",
+      "title": "CHRISTMAS CRACKER: TIMO MULLEN’S IRISH MISSION",
+      "snippet": "CHRISTMAS CRACKER: TIMO MULLEN'S IRISH MISSION CHRISTMAS CRACKER: TIMO MULLEN’S IRISH MISSION Most people spend the run-up to Christmas panic-buying presents,…",
+      "url": "https://www.windsurf.co.uk/christmas-cracker-timo-mullens-irish-mission/",
+      "date": "2026-12-27T06:01:28.000Z",
+      "image": "https://www.windsurf.co.uk/wp-content/uploads/2026/12/JC2-IMG_6615-800x600.jpg",
+      "tags": [
+        "wind"
+      ]
+    },
     {
       "id": "f11eb8cddbde",
       "source": "google_wing",
@@ -21,18 +59,6 @@
       ]
     },
     {
-      "id": "9d031c9f2932",
-      "source": "google_wing",
-      "source_name": "Google News: Wing Foil",
-      "title": "See Christmas aurora from ISS - The Weather Channel",
-      "snippet": "See Christmas aurora from ISS The Weather Channel",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOVkJKcWpjekd0YzVtYmRyNi1fajNsZ2RfRy01eDBHbnZ0ZDBmM3RQMXFZaS10dmdLRnVhOEppZ3htU1ZmYmt3ODdDTjF4ckRzdHRJdDhJQ0FCMHJUeHgwUTlHbUtwUGc2bWU5eEVJVVE0MVRSQ28zenltekpBY3c0RHJrdm4wSnM?oc=5",
-      "date": "2026-12-26T17:21:04.000Z",
-      "tags": [
-        "wing"
-      ]
-    },
-    {
       "id": "4bcb61937fa9",
       "source": "google_wing",
       "source_name": "Google News: Wing Foil",
@@ -40,18 +66,6 @@
       "snippet": "Wing foil surfer rides storm waves in Bellport, Long Island The Weather Channel",
       "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPLTk5TkxJVTUxcFhIcUxFLW56MEh0R2xCTE1aNVU0SzhKRTkwX0dWMlp2dHM0ZjVBdEc5TWtwNjkzdUI4T3VvZXhiOE1UN1lWWWVxeWNFS3dKRHY3bTA1clVHalhTY0lLcHB3ajJJVmctRDB1QjhpMzFubW9vbTF5dkJ0Z28wdkVKQm5vanlOZXQtdUc0NnJpSVZGRGs0RWxL?oc=5",
       "date": "2026-12-26T16:32:24.000Z",
-      "tags": [
-        "wing"
-      ]
-    },
-    {
-      "id": "75c6c5aaedc3",
-      "source": "google_wing",
-      "source_name": "Google News: Wing Foil",
-      "title": "Nor’easter will impact NYC, Boston - The Weather Channel",
-      "snippet": "Nor’easter will impact NYC, Boston The Weather Channel",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQYXVmbmY4NkZKN0tZR0tHOGhkSjgzVlAxZHk4ZGVKcVlYVzRvRXhYU0ljY1RWQ3VYWXVDYVZVaWh5cWFkUmFHUlptNXI3a2N1WDVRVWd5aXNKaTQ5VlkwTXQ0Q3VLVzA5akFjcFNfNUdfcnFVd044Q0l6UnlxMlBMR2FxbURoV0JabnpuX0Mta2V0ajlEbEllNTFYdERDeVhqdTNyZWNaUzhuc0RwcURnTzZZMnBCVFY3N0NVdFZhUEIyOHVQOXJwcw?oc=5",
-      "date": "2026-12-26T14:59:01.000Z",
       "tags": [
         "wing"
       ]
@@ -130,18 +144,6 @@
       ]
     },
     {
-      "id": "724764784441",
-      "source": "google_wing",
-      "source_name": "Google News: Wing Foil",
-      "title": "Buffalo lake effect snow: first big event of the season - The Weather Channel",
-      "snippet": "Buffalo lake effect snow: first big event of the season The Weather Channel",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNcmZSY3AtZFZDZVVESXNnazJ1V0dpaWZjZGFvTXo4SXdybW84REhReXZvek9aU2dQUWJ3NWFlSDgzUWNTS3dIb2RBWm1Fb0FjOXRXdlJ0cHFtTEpxM3NtdmNkMzN1bGV0ekY4NUxxdmRqZE9oRWUzeFd0Q0w5dXZxQU1ZSkV0dm9OQ1F0RTFxYjNBbk4zRUxBTVdPNA?oc=5",
-      "date": "2026-12-25T15:39:03.000Z",
-      "tags": [
-        "wing"
-      ]
-    },
-    {
       "id": "e199a4485c80",
       "source": "google_wing",
       "source_name": "Google News: Wing Foil",
@@ -195,8 +197,8 @@
       "id": "dfb78fb7c7ef",
       "source": "google_kite",
       "source_name": "Google News: Kitesurfing",
-      "title": "My Hoa beach enters kiteboarding season - Báo Khánh Hòa",
-      "snippet": "My Hoa beach enters kiteboarding season Báo Khánh Hòa",
+      "title": "My Hoa beach enters kiteboarding season - Báo Khánh Hòa điện tử",
+      "snippet": "My Hoa beach enters kiteboarding season Báo Khánh Hòa điện tử",
       "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPcWdsdlY2Z1FiNmx3dFJ1V21IVnFtU2d3QmJQTXI2c0Z4REthcFVVRFlKaHVpRHpaVExHWkxEWE1iNlNCenhxRUtiS1k4dmszUGMtYl9mZW1kRkdNc3htS0lWUk1wRUwtb3M1X2hheno2XzJYSzRYQmdfaS1zNU9rSlBMbTZ1VXN1b0tGaFdRNWZfRWpS?oc=5",
       "date": "2026-12-25T08:34:00.000Z",
       "tags": [
@@ -226,6 +228,18 @@
       "image": "https://www.iksurfmag.com/wp-content/uploads/2026/12/maxresdefault-86.jpg",
       "tags": [
         "kite"
+      ]
+    },
+    {
+      "id": "3be1c187bcf9",
+      "source": "google_wing",
+      "source_name": "Google News: Wing Foil",
+      "title": "Watch: Nashville Zoo animals enjoy Christmas treats - The Weather Channel",
+      "snippet": "Watch: Nashville Zoo animals enjoy Christmas treats The Weather Channel",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOTG9ibnpKUEg3Snh2bW9wbERPbVdSSUN0aUpiNEVlVTJLQXpoUEdiaFhpX1RrMmdLS3ltUXdwWGJKU2FrQVVHSXM0Q2hPRmctVnBuQ2JBdzIySFVPTDFfTDcyTE1PSm5lZ2NrYzdiU2Z6Y0ktYnBHQnNxb3RHeWhFbjZIS2pFX1lwWE9vR29DNG9HVExqSkRzWHYyR19OcjY2b0h0aGx6THloSGc?oc=5",
+      "date": "2026-12-24T17:28:34.000Z",
+      "tags": [
+        "wing"
       ]
     },
     {
@@ -292,6 +306,19 @@
       ]
     },
     {
+      "id": "51476eae4ddf",
+      "source": "windsurf_uk",
+      "source_name": "Windsurf Magazine",
+      "title": "THE FIN FACTOR! SARAH-QUITA OFFRINGA AND LENNART NEUBAUER",
+      "snippet": "THE FIN FACTOR! SARAH-QUITA OFFRINGA AND LENNART NEUBAUER THE FIN FACTOR! SARAH-QUITA OFFRINGA AND LENNART NEUBAUER We chat with two world champions, Sarah-Qui…",
+      "url": "https://www.windsurf.co.uk/the-fin-factor-sarah-quita-offringa-and-lennart-neubauer/",
+      "date": "2026-12-24T07:00:12.000Z",
+      "image": "https://www.windsurf.co.uk/wp-content/uploads/2026/12/FV26_fs_GRE734_00183-800x600.jpg",
+      "tags": [
+        "wind"
+      ]
+    },
+    {
       "id": "2d835500cb0f",
       "source": "google_surf",
       "source_name": "Google News: Surfing",
@@ -342,40 +369,15 @@
       ]
     },
     {
-      "id": "97b6f7f0b9cc",
-      "source": "iksurfmag",
-      "source_name": "IKSURFMAG",
-      "title": "Snowkite flight",
-      "snippet": "Bluebird days spent flying 🦅 The post Snowkite flight first appeared on IKSURF.",
-      "url": "https://www.iksurfmag.com/kitesurfing-news/2026/12/snowkite-flight-3/",
-      "date": "2026-12-23T09:00:00.000Z",
-      "image": "https://www.iksurfmag.com/wp-content/uploads/2026/12/maxresdefault-79.jpg",
+      "id": "95c199e8f7ef",
+      "source": "google_wing",
+      "source_name": "Google News: Wing Foil",
+      "title": "Christmas week storm slam Northeast with winds, heavy rain - The Weather Channel",
+      "snippet": "Christmas week storm slam Northeast with winds, heavy rain The Weather Channel",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPZjM3bXZvYy1mUEFGU3BVNFFGNFFGS3kwM0hYY20tVGhFUURMZGFnZkdUM3VEMjE2dXk5X2JJV1pGTjdnbDdsc0VLdDdSSWV1Vm1ZbUdFQkNLWFQ1eUJaeEFVd0FCaW40ODVsWnpIN1BqbnZYU2UwbFpUSU5WNFh2NkVnQ2hqNUtXYkdBLXlBTU9RTnlfVTYzamtkaGUxSWI2TmI0N0F0V2pwWnk5RUNfakdNa2ZtZUNQSmcyb2lBeDM4QQ?oc=5",
+      "date": "2026-12-23T12:13:09.000Z",
       "tags": [
-        "kite"
-      ]
-    },
-    {
-      "id": "dd0f9378f7f7",
-      "source": "google_surf",
-      "source_name": "Google News: Surfing",
-      "title": "My first surf competition - ssnewstelegram.com",
-      "snippet": "My first surf competition ssnewstelegram.com",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPa20ycUxoY2FGeDV2N0p3b2VEZ19TSlIzZ1ZVbVU5dTBTX1dZRFFtRTVzX2ltTkNmLVhpT1ZtNS00MThwNFdFZnQ1WGhqeHhseHI1QlhmZ0RrQVYtTVI4YWNvd3pPMW04c1BrbUJVT1QwSjE3Z3psYkk2cDhFZDRRUGVMM3NhNGFQVy1mMVJtQmg4dw?oc=5",
-      "date": "2026-12-23T06:00:00.000Z",
-      "tags": [
-        "surf"
-      ]
-    },
-    {
-      "id": "97af2f00d56d",
-      "source": "google_kite",
-      "source_name": "Google News: Kitesurfing",
-      "title": "Athlete's fears after horror training accident - but she's now looking to future - Dorset Echo",
-      "snippet": "Athlete's fears after horror training accident - but she's now looking to future Dorset Echo",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxORmpZZFhhak0zWEJfZnUyeHJPMHFHcVVldjF0cFZsZjdlTEM4c3hMTlRZRHlsa3BlMGtJU1JzS3p0M3p5S0otOTZkTE1EemYxVVdIQjRqYXlyUThvYXBGQ3kwRVJHWFR1dFZKaXMxanlHbkdaQjZZaE85dGxRb3A4Z3lfcmRPNHMwM29MZDYzbWNBUnY3U3FnZFFQWTM5YkZza09Ba1pKMkZuUQ?oc=5",
-      "date": "2026-12-23T03:19:00.000Z",
-      "tags": [
-        "kite"
+        "wing"
       ]
     }
   ]
