@@ -1,13 +1,37 @@
 {
-  "generated_at": "2026-12-26T21:47:40.263Z",
+  "generated_at": "2026-12-27T05:41:51.661Z",
   "source_status": {
     "iksurfmag": "ok",
-    "windsurf_uk": "ok",
+    "windsurf_uk": "failed",
     "google_wing": "ok",
     "google_kite": "ok",
     "google_surf": "ok"
   },
   "items": [
+    {
+      "id": "f11eb8cddbde",
+      "source": "google_wing",
+      "source_name": "Google News: Wing Foil",
+      "title": "New Year's week has three storms we're watching across the country - The Weather Channel",
+      "snippet": "New Year's week has three storms we're watching across the country The Weather Channel",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNU0g4TTMwNGpXdW5PVElTbmtOd2N5Q3o5cFFzdmFfZmlSXzYzNldEREEtekl3dGQ1RnMwRW9ERXB5Y2RhUEpWNHdVY3ZwTzIwTWIwWVVVNlJ5emtQTDNOeU5tVk4yNkNlNXV6QTBka1UxbEViU3ZKZWNoYWs0MzNnYVNiMFJwcDJIUUIxVlU2M2syc2Q2ZFdPNnhWQQ?oc=5",
+      "date": "2026-12-26T20:43:14.000Z",
+      "tags": [
+        "wing"
+      ]
+    },
+    {
+      "id": "9d031c9f2932",
+      "source": "google_wing",
+      "source_name": "Google News: Wing Foil",
+      "title": "See Christmas aurora from ISS - The Weather Channel",
+      "snippet": "See Christmas aurora from ISS The Weather Channel",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOVkJKcWpjekd0YzVtYmRyNi1fajNsZ2RfRy01eDBHbnZ0ZDBmM3RQMXFZaS10dmdLRnVhOEppZ3htU1ZmYmt3ODdDTjF4ckRzdHRJdDhJQ0FCMHJUeHgwUTlHbUtwUGc2bWU5eEVJVVE0MVRSQ28zenltekpBY3c0RHJrdm4wSnM?oc=5",
+      "date": "2026-12-26T17:21:04.000Z",
+      "tags": [
+        "wing"
+      ]
+    },
     {
       "id": "4bcb61937fa9",
       "source": "google_wing",
@@ -16,6 +40,18 @@
       "snippet": "Wing foil surfer rides storm waves in Bellport, Long Island The Weather Channel",
       "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPLTk5TkxJVTUxcFhIcUxFLW56MEh0R2xCTE1aNVU0SzhKRTkwX0dWMlp2dHM0ZjVBdEc5TWtwNjkzdUI4T3VvZXhiOE1UN1lWWWVxeWNFS3dKRHY3bTA1clVHalhTY0lLcHB3ajJJVmctRDB1QjhpMzFubW9vbTF5dkJ0Z28wdkVKQm5vanlOZXQtdUc0NnJpSVZGRGs0RWxL?oc=5",
       "date": "2026-12-26T16:32:24.000Z",
+      "tags": [
+        "wing"
+      ]
+    },
+    {
+      "id": "75c6c5aaedc3",
+      "source": "google_wing",
+      "source_name": "Google News: Wing Foil",
+      "title": "Nor’easter will impact NYC, Boston - The Weather Channel",
+      "snippet": "Nor’easter will impact NYC, Boston The Weather Channel",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQYXVmbmY4NkZKN0tZR0tHOGhkSjgzVlAxZHk4ZGVKcVlYVzRvRXhYU0ljY1RWQ3VYWXVDYVZVaWh5cWFkUmFHUlptNXI3a2N1WDVRVWd5aXNKaTQ5VlkwTXQ0Q3VLVzA5akFjcFNfNUdfcnFVd044Q0l6UnlxMlBMR2FxbURoV0JabnpuX0Mta2V0ajlEbEllNTFYdERDeVhqdTNyZWNaUzhuc0RwcURnTzZZMnBCVFY3N0NVdFZhUEIyOHVQOXJwcw?oc=5",
+      "date": "2026-12-26T14:59:01.000Z",
       "tags": [
         "wing"
       ]
@@ -82,18 +118,6 @@
       ]
     },
     {
-      "id": "cbac53a3422d",
-      "source": "google_surf",
-      "source_name": "Google News: Surfing",
-      "title": "San Vicente moves to strengthen sports tourism with ₱1 million surfing grant - Palawan News",
-      "snippet": "San Vicente moves to strengthen sports tourism with ₱1 million surfing grant Palawan News",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNT3I4Rmc4dy1kMno2Nlp5X1dYZk0yWmxhOGVVekZ6bkwxMnZsSWpCc2N2Q25IMVA2WmRKa05uMUVLNHl3UFdjdnBOenRmcS1SUE1yNlhQNC1VYlFFanFyY3lfcXo1QS13Tk5OZGcwUnhjZ0FOZlJvZUVkbWhINnNoLWxxUXoxVFFQb1dHbFV5eXB2NDE5cGRlbXVTdmllVFVUT2puNEFLRTVJSVRYcFQ4?oc=5",
-      "date": "2026-12-26T01:00:15.000Z",
-      "tags": [
-        "surf"
-      ]
-    },
-    {
       "id": "8bc406311b2c",
       "source": "google_kite",
       "source_name": "Google News: Kitesurfing",
@@ -140,18 +164,6 @@
       "image": "https://www.iksurfmag.com/wp-content/uploads/2026/12/maxresdefault-88.jpg",
       "tags": [
         "kite"
-      ]
-    },
-    {
-      "id": "a59ccc78e8ec",
-      "source": "google_wing",
-      "source_name": "Google News: Wing Foil",
-      "title": "Bomb cyclone forecast: Northeast winds, flooding, snow - The Weather Channel",
-      "snippet": "Bomb cyclone forecast: Northeast winds, flooding, snow The Weather Channel",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNc2NXMUxkd2xxemJNMnU3Q2F4NVFmY20zNm5qUEEwWlA0NHB0eFN1YTFoMU1MZS1tQ2YwZ1BSa3FtckpwX2lMYW9uNnp0X2U5cnFfZTRnMUw2ZkNOUGJITjFFSk5rdGc5NV83WTFFcUdrMTJiNDdTT1B2MjlJc1p5b2FtVHpCbUtLUk5zWm9xc1BBQ0E2eldGbExfcGdma2FFTTI5QlNaQ3N2Q3dmWW9pdGhIRTFpVlU5?oc=5",
-      "date": "2026-12-25T11:46:28.000Z",
-      "tags": [
-        "wing"
       ]
     },
     {
@@ -214,18 +226,6 @@
       "image": "https://www.iksurfmag.com/wp-content/uploads/2026/12/maxresdefault-86.jpg",
       "tags": [
         "kite"
-      ]
-    },
-    {
-      "id": "3be1c187bcf9",
-      "source": "google_wing",
-      "source_name": "Google News: Wing Foil",
-      "title": "Watch: Nashville Zoo animals enjoy Christmas treats - The Weather Channel",
-      "snippet": "Watch: Nashville Zoo animals enjoy Christmas treats The Weather Channel",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOTG9ibnpKUEg3Snh2bW9wbERPbVdSSUN0aUpiNEVlVTJLQXpoUEdiaFhpX1RrMmdLS3ltUXdwWGJKU2FrQVVHSXM0Q2hPRmctVnBuQ2JBdzIySFVPTDFfTDcyTE1PSm5lZ2NrYzdiU2Z6Y0ktYnBHQnNxb3RHeWhFbjZIS2pFX1lwWE9vR29DNG9HVExqSkRzWHYyR19OcjY2b0h0aGx6THloSGc?oc=5",
-      "date": "2026-12-24T17:28:34.000Z",
-      "tags": [
-        "wing"
       ]
     },
     {
@@ -292,26 +292,13 @@
       ]
     },
     {
-      "id": "51476eae4ddf",
-      "source": "windsurf_uk",
-      "source_name": "Windsurf Magazine",
-      "title": "THE FIN FACTOR! SARAH-QUITA OFFRINGA AND LENNART NEUBAUER",
-      "snippet": "THE FIN FACTOR! SARAH-QUITA OFFRINGA AND LENNART NEUBAUER THE FIN FACTOR! SARAH-QUITA OFFRINGA AND LENNART NEUBAUER We chat with two world champions, Sarah-Qui…",
-      "url": "https://www.windsurf.co.uk/the-fin-factor-sarah-quita-offringa-and-lennart-neubauer/",
-      "date": "2026-12-24T07:00:12.000Z",
-      "image": "https://www.windsurf.co.uk/wp-content/uploads/2026/12/FV26_fs_GRE734_00183-800x600.jpg",
-      "tags": [
-        "wind"
-      ]
-    },
-    {
-      "id": "5b1b78634a4e",
+      "id": "2d835500cb0f",
       "source": "google_surf",
       "source_name": "Google News: Surfing",
-      "title": "Aussie world champion reveals Fanning move that helped her to glory - Nine.com.au",
-      "snippet": "Aussie world champion reveals Fanning move that helped her to glory Nine.com.au",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOUVdZV2o2VmxFRmFLSTlNVTduTmF3UzB2MnF3VnVsYWVfY3E2aGV1dUxiZXFjWWprYmV3MU83UUNJM3VNaXkycHN2SHN6T0xXTUJlWFJNQmw1RTA5OC0tOTFsMTYzQUFvbzA5akVLMEpKd3VQMWhEaHpaTi1kSUdVUkJRVmJWeGVYbW1zQTlRcWNxLXZkVHFOaVZGTVRIX3lOX0tkaDROQ0dhX2tMbDlXMmZkcU5CcE5QcFhTTXhR?oc=5",
-      "date": "2026-12-24T00:00:09.000Z",
+      "title": "Lake Of The Ozarks Teen Wins World Wakesurfing Championship In China - LakeExpo.com",
+      "snippet": "Lake Of The Ozarks Teen Wins World Wakesurfing Championship In China LakeExpo.com",
+      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOajVLTTZ1VUNkdjFVdkNxbGtXS01EcVc5YmNjMWtJRUhYNFA5eWRVU3duMWVETnVhZmp3OU9tQTZxanBsVGk2NlQxSHI1dmtuaV9rSzhuZTBZeVdJU2hQRmZpV1F2OS03aVdtMC1ydmx6ODJJRWpzYjNrNW5XSmNmUS1lSmo1LXdWT2p4aTFBQzl0RUdaOU83Y2NVUDlzYUMzTm0wRTYtR0pzVUpHYWNpMmFQZzI0TmN5di1oTWxNalRNcmhyQWdjaXNBMTdhQlRiOXlYVXMxX0g3VzllR1hWOHpRMk8wd3hqSVVkLVlFWQ?oc=5",
+      "date": "2026-12-23T20:24:51.000Z",
       "tags": [
         "surf"
       ]
@@ -355,19 +342,6 @@
       ]
     },
     {
-      "id": "12b536c92033",
-      "source": "windsurf_uk",
-      "source_name": "Windsurf Magazine",
-      "title": "2027 NEILPRYDE WINDSURF & WINGFOIL COLLECTION",
-      "snippet": "2027 NEILPRYDE WINDSURF & WINGFOIL COLLECTION 2027 NEILPRYDE WINDSURF & WINGFOIL COLLECTION The 2027 NeilPryde Windsurf and Wingfoil collection is out now and…",
-      "url": "https://www.windsurf.co.uk/2027-neilpryde-windsurf-wingfoil-collection/",
-      "date": "2026-12-23T11:10:44.000Z",
-      "image": "https://www.windsurf.co.uk/wp-content/uploads/2026/12/2027-neilpryde-windsurf-wingfoil-800x600.jpg",
-      "tags": [
-        "wind"
-      ]
-    },
-    {
       "id": "97b6f7f0b9cc",
       "source": "iksurfmag",
       "source_name": "IKSURFMAG",
@@ -376,6 +350,30 @@
       "url": "https://www.iksurfmag.com/kitesurfing-news/2026/12/snowkite-flight-3/",
       "date": "2026-12-23T09:00:00.000Z",
       "image": "https://www.iksurfmag.com/wp-content/uploads/2026/12/maxresdefault-79.jpg",
+      "tags": [
+        "kite"
+      ]
+    },
+    {
+      "id": "dd0f9378f7f7",
+      "source": "google_surf",
+      "source_name": "Google News: Surfing",
+      "title": "My first surf competition - ssnewstelegram.com",
+      "snippet": "My first surf competition ssnewstelegram.com",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPa20ycUxoY2FGeDV2N0p3b2VEZ19TSlIzZ1ZVbVU5dTBTX1dZRFFtRTVzX2ltTkNmLVhpT1ZtNS00MThwNFdFZnQ1WGhqeHhseHI1QlhmZ0RrQVYtTVI4YWNvd3pPMW04c1BrbUJVT1QwSjE3Z3psYkk2cDhFZDRRUGVMM3NhNGFQVy1mMVJtQmg4dw?oc=5",
+      "date": "2026-12-23T06:00:00.000Z",
+      "tags": [
+        "surf"
+      ]
+    },
+    {
+      "id": "97af2f00d56d",
+      "source": "google_kite",
+      "source_name": "Google News: Kitesurfing",
+      "title": "Athlete's fears after horror training accident - but she's now looking to future - Dorset Echo",
+      "snippet": "Athlete's fears after horror training accident - but she's now looking to future Dorset Echo",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxORmpZZFhhak0zWEJfZnUyeHJPMHFHcVVldjF0cFZsZjdlTEM4c3hMTlRZRHlsa3BlMGtJU1JzS3p0M3p5S0otOTZkTE1EemYxVVdIQjRqYXlyUThvYXBGQ3kwRVJHWFR1dFZKaXMxanlHbkdaQjZZaE85dGxRb3A4Z3lfcmRPNHMwM29MZDYzbWNBUnY3U3FnZFFQWTM5YkZza09Ba1pKMkZuUQ?oc=5",
+      "date": "2026-12-23T03:19:00.000Z",
       "tags": [
         "kite"
       ]
