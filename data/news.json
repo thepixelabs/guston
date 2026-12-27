@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T13:13:03.292Z",
+  "generated_at": "2026-12-27T22:14:30.073Z",
   "source_status": {
     "iksurfmag": "ok",
     "windsurf_uk": "ok",
@@ -9,15 +9,42 @@
   },
   "items": [
     {
-      "id": "b7390588e5de",
-      "source": "google_wing",
-      "source_name": "Google News: Wing Foil",
-      "title": "Light snow driving danger: why it’s trickier than a storm - The Weather Channel",
-      "snippet": "Light snow driving danger: why it’s trickier than a storm The Weather Channel",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNYVNMQi16OTVVNTNHMFh5R082OEFENkJ1Y0FoUHpLNjhGbHZKeVh1alFKX0pBX0lMTXVqcEdzTEJqUEZyMDM0LXUzVGFNU2xoQUlvUkJrNldJc2EzeWQxQnllMXhRQ29MN0tqelNfcWJuNXpReEc5RTBkSnhNT0lhaWlvVXExOFE5eGVRNEZR?oc=5",
-      "date": "2026-12-27T12:00:00.000Z",
+      "id": "ae9f90013404",
+      "source": "iksurfmag",
+      "source_name": "IKSURFMAG",
+      "title": "Inside the world of Duotone – Into the Canadian wilderness with Shayne McAuley",
+      "snippet": "In this episode, we sit down with Shayne McAulay, a commercial airline pilot with a serious appetite for adventure. Alongside his work in aviation, Shayne flie…",
+      "url": "https://www.iksurfmag.com/kitesurfing-news/2026/12/inside-the-world-of-duotone-into-the-canadian-wilderness-with-shayne-mcauley/",
+      "date": "2026-12-27T18:00:00.000Z",
+      "image": "https://www.iksurfmag.com/wp-content/uploads/2026/12/maxresdefault-93.jpg",
       "tags": [
-        "wing"
+        "kite"
+      ]
+    },
+    {
+      "id": "785b9487e4e9",
+      "source": "iksurfmag",
+      "source_name": "IKSURFMAG",
+      "title": "The Christmas session spot! #kiteboarding #courtintheact #paradise #POV #gopro",
+      "snippet": "Christmas sending! Who else got to ride this christmas? The post The Christmas session spot! #kiteboarding #courtintheact #paradise #POV #gopro first appeared…",
+      "url": "https://www.iksurfmag.com/kitesurfing-news/2026/12/the-christmas-session-spot-kiteboarding-courtintheact-paradise-pov-gopro/",
+      "date": "2026-12-27T15:00:00.000Z",
+      "image": "https://www.iksurfmag.com/wp-content/uploads/2026/12/maxresdefault-92.jpg",
+      "tags": [
+        "kite"
+      ]
+    },
+    {
+      "id": "fb8e1e044543",
+      "source": "iksurfmag",
+      "source_name": "IKSURFMAG",
+      "title": "720 backroll tail grab",
+      "snippet": "Backroll tail grab snow kite edition! The post 720 backroll tail grab first appeared on IKSURF.",
+      "url": "https://www.iksurfmag.com/kitesurfing-news/2026/12/720-backroll-tail-grab/",
+      "date": "2026-12-27T12:00:00.000Z",
+      "image": "https://www.iksurfmag.com/wp-content/uploads/2026/12/maxresdefault-91.jpg",
+      "tags": [
+        "kite"
       ]
     },
     {
@@ -47,25 +74,37 @@
       ]
     },
     {
-      "id": "f11eb8cddbde",
+      "id": "4b5385fdd18e",
       "source": "google_wing",
       "source_name": "Google News: Wing Foil",
       "title": "New Year's week has three storms we're watching across the country - The Weather Channel",
       "snippet": "New Year's week has three storms we're watching across the country The Weather Channel",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNU0g4TTMwNGpXdW5PVElTbmtOd2N5Q3o5cFFzdmFfZmlSXzYzNldEREEtekl3dGQ1RnMwRW9ERXB5Y2RhUEpWNHdVY3ZwTzIwTWIwWVVVNlJ5emtQTDNOeU5tVk4yNkNlNXV6QTBka1UxbEViU3ZKZWNoYWs0MzNnYVNiMFJwcDJIUUIxVlU2M2syc2Q2ZFdPNnhWQQ?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPRWhQbHlRNWpyTFZNVFhySktXNDk4dlFHY08zUU5yck1oSkszVFFfV1l4VEZwcEVtNlJzaHp0MVhiM2FZXzI0cFR4eDZBa1hvZ1VGLXhHdlZKWGdsWG1wRFE0ZXJBcUdadGM0OUFaM0pyYm9VTEp3a3F6aFhTeVRvVHlkcXhwdDI4NnhFcjRpUEZ5Y1pCRm94SFdxTQ?oc=5",
       "date": "2026-12-26T20:43:14.000Z",
       "tags": [
         "wing"
       ]
     },
     {
-      "id": "4bcb61937fa9",
+      "id": "6bfda78fb6f5",
       "source": "google_wing",
       "source_name": "Google News: Wing Foil",
-      "title": "Wing foil surfer rides storm waves in Bellport, Long Island - The Weather Channel",
-      "snippet": "Wing foil surfer rides storm waves in Bellport, Long Island The Weather Channel",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPLTk5TkxJVTUxcFhIcUxFLW56MEh0R2xCTE1aNVU0SzhKRTkwX0dWMlp2dHM0ZjVBdEc5TWtwNjkzdUI4T3VvZXhiOE1UN1lWWWVxeWNFS3dKRHY3bTA1clVHalhTY0lLcHB3ajJJVmctRDB1QjhpMzFubW9vbTF5dkJ0Z28wdkVKQm5vanlOZXQtdUc0NnJpSVZGRGs0RWxL?oc=5",
-      "date": "2026-12-26T16:32:24.000Z",
+      "title": "Wing-foil surfing in a storm - The Weather Channel",
+      "snippet": "Wing-foil surfing in a storm The Weather Channel",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPZnBBYmZGTkM1bkxONnpYS3R2ZG52bHRQQXhLaFJCdHo2V3lKeHNfa29kd0dyWnEzcTBVRW9TMjUta1BIcnUxUFdBeHFqNGxlU3U5Z2xkZERKWDhUdTlYdFF5Vm5fekxrMWFBeWZUaGRFUlA1em9keWlTaERqQ0h4akkxQ1A?oc=5",
+      "date": "2026-12-26T16:34:23.000Z",
+      "tags": [
+        "wing"
+      ]
+    },
+    {
+      "id": "fb10a541bb0c",
+      "source": "google_wing",
+      "source_name": "Google News: Wing Foil",
+      "title": "Holiday weekend travel: Rain delays expected in SFO, ATL - The Weather Channel",
+      "snippet": "Holiday weekend travel: Rain delays expected in SFO, ATL The Weather Channel",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQS01MTUtpRFBueVZZaXExZl9BWWpSR2NYLVZ2WjN6MEVnN3VTX1hackJrYzdnSElKSWJXZjNmLVZMQWl2WmNaNXZPaDBXVEpfbEhkcEN4ekZCYV9RY2hSbVBIWmFMdTlZX0NhMmc1MWRFOXJrN28wdk9rTlMwaVdvbzZJYTBoNE1Caks5Y1lVNDJNUVBpeFBvUUdPQ3h6Z0QwRUVUNkFsS1N2Y1JydC1wNGd3?oc=5",
+      "date": "2026-12-26T14:52:34.000Z",
       "tags": [
         "wing"
       ]
@@ -81,18 +120,6 @@
       "image": "https://www.iksurfmag.com/wp-content/uploads/2026/12/maxresdefault-89.jpg",
       "tags": [
         "kite"
-      ]
-    },
-    {
-      "id": "d43d1913997b",
-      "source": "google_surf",
-      "source_name": "Google News: Surfing",
-      "title": "Who is Déguène Thioune, Africa’s surfing champion? · SNA - Sport News Africa",
-      "snippet": "Who is Déguène Thioune, Africa’s surfing champion? · SNA Sport News Africa",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQVGE5OUlhS1JTWGNpcmdnUXp0V2NvVkx4S2ZITENtRE40M25xWWJxV1I0X2hkenhEZHJIRzJsQ0liZzQ2bmVpS2RZdmJ0bENjRC1rVGFHc3Y4QjBYcU1sRnJPdlF4TkJaMS1RWlpJeWtiSmRReWRjRHhVdDh2d0x6V081dHRfNTlTcy1JeWV3WQ?oc=5",
-      "date": "2026-12-26T08:10:23.000Z",
-      "tags": [
-        "surf"
       ]
     },
     {
@@ -120,12 +147,12 @@
       ]
     },
     {
-      "id": "01f2ee596e70",
+      "id": "b68561904d2a",
       "source": "google_surf",
       "source_name": "Google News: Surfing",
-      "title": "Longtime SoCal surf competition abruptly canceled over El Niño fears - New York Post",
-      "snippet": "Longtime SoCal surf competition abruptly canceled over El Niño fears New York Post",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOdmw4TE1RVXE0d1VFRHc0bUNNTjExQk9INWF6cnFCYTNRMk1uZmFpeUNjOEFzZHc3MjFvaFFzbXdkc1EwSjB4c0NRSjR2U1dzcVM4ZUxPWWx3SXVFeDgyZ0JfSEYxanNUOTJYeEFPMmQ5MlpaOGhIdklYQk5kTUwwOEJIX2EtRHJRNEJIV2p4amRaY0FJRnhjU1lqeTlKNUZQbmlqYVFpZEZZMTFXdFFnUTVSN2hXa2RnYzBHY25hTDNYNU0?oc=5",
+      "title": "Longtime SoCal surf competition abruptly canceled over El Niño fears - Yahoo Sports",
+      "snippet": "Longtime SoCal surf competition abruptly canceled over El Niño fears Yahoo Sports",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOdVI3VkI5bi13Uk1UZndoUnJjc0VSdTNFRFV5ZEpHbF9kZ0RoUDM5Ny13bmJPVDFaWER3RmN4ZWl2MlMyV1hLQXNUUkczMDZ1d2ZHYXhUYnRKcTQ4WUo5Nm94VXRRQ0RFelR6dHAtZG9WR09hZDcxQ2dXd2JpQTY5NXpOY2xhSUNfR3dPZHh4QXd2clBobGl0SnQ0eS12QQ?oc=5",
       "date": "2026-12-26T01:59:00.000Z",
       "tags": [
         "surf"
@@ -166,6 +193,18 @@
       "image": "https://www.iksurfmag.com/wp-content/uploads/2026/12/maxresdefault-88.jpg",
       "tags": [
         "kite"
+      ]
+    },
+    {
+      "id": "a59ccc78e8ec",
+      "source": "google_wing",
+      "source_name": "Google News: Wing Foil",
+      "title": "Bomb cyclone forecast: Northeast winds, flooding, snow - The Weather Channel",
+      "snippet": "Bomb cyclone forecast: Northeast winds, flooding, snow The Weather Channel",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNc2NXMUxkd2xxemJNMnU3Q2F4NVFmY20zNm5qUEEwWlA0NHB0eFN1YTFoMU1MZS1tQ2YwZ1BSa3FtckpwX2lMYW9uNnp0X2U5cnFfZTRnMUw2ZkNOUGJITjFFSk5rdGc5NV83WTFFcUdrMTJiNDdTT1B2MjlJc1p5b2FtVHpCbUtLUk5zWm9xc1BBQ0E2eldGbExfcGdma2FFTTI5QlNaQ3N2Q3dmWW9pdGhIRTFpVlU5?oc=5",
+      "date": "2026-12-25T11:46:28.000Z",
+      "tags": [
+        "wing"
       ]
     },
     {
@@ -231,18 +270,6 @@
       ]
     },
     {
-      "id": "3be1c187bcf9",
-      "source": "google_wing",
-      "source_name": "Google News: Wing Foil",
-      "title": "Watch: Nashville Zoo animals enjoy Christmas treats - The Weather Channel",
-      "snippet": "Watch: Nashville Zoo animals enjoy Christmas treats The Weather Channel",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOTG9ibnpKUEg3Snh2bW9wbERPbVdSSUN0aUpiNEVlVTJLQXpoUEdiaFhpX1RrMmdLS3ltUXdwWGJKU2FrQVVHSXM0Q2hPRmctVnBuQ2JBdzIySFVPTDFfTDcyTE1PSm5lZ2NrYzdiU2Z6Y0ktYnBHQnNxb3RHeWhFbjZIS2pFX1lwWE9vR29DNG9HVExqSkRzWHYyR19OcjY2b0h0aGx6THloSGc?oc=5",
-      "date": "2026-12-24T17:28:34.000Z",
-      "tags": [
-        "wing"
-      ]
-    },
-    {
       "id": "14a4592e0854",
       "source": "google_surf",
       "source_name": "Google News: Surfing",
@@ -293,19 +320,6 @@
       ]
     },
     {
-      "id": "904f74a99c20",
-      "source": "iksurfmag",
-      "source_name": "IKSURFMAG",
-      "title": "Slow-mo big air in 40 knots #kitesurfing #capetown",
-      "snippet": "Poetry in motion… The post Slow-mo big air in 40 knots #kitesurfing #capetown first appeared on IKSURF.",
-      "url": "https://www.iksurfmag.com/kitesurfing-news/2026/12/slow-mo-big-air-in-40-knots-kitesurfing-capetown/",
-      "date": "2026-12-24T09:00:00.000Z",
-      "image": "https://www.iksurfmag.com/wp-content/uploads/2026/12/maxresdefault-83.jpg",
-      "tags": [
-        "kite"
-      ]
-    },
-    {
       "id": "51476eae4ddf",
       "source": "windsurf_uk",
       "source_name": "Windsurf Magazine",
@@ -331,32 +345,6 @@
       ]
     },
     {
-      "id": "e19b9fe0e0eb",
-      "source": "iksurfmag",
-      "source_name": "IKSURFMAG",
-      "title": "Sunset in slomo #kitesurfing #capetown",
-      "snippet": "Picture perfect moments in Cape Town The post Sunset in slomo #kitesurfing #capetown first appeared on IKSURF.",
-      "url": "https://www.iksurfmag.com/kitesurfing-news/2026/12/sunset-in-slomo-kitesurfing-capetown/",
-      "date": "2026-12-23T18:00:00.000Z",
-      "image": "https://www.iksurfmag.com/wp-content/uploads/2026/12/maxresdefault-82.jpg",
-      "tags": [
-        "kite"
-      ]
-    },
-    {
-      "id": "a0fb5fc2b592",
-      "source": "iksurfmag",
-      "source_name": "IKSURFMAG",
-      "title": "Did we beat the world record? #kitesurfing #capetown",
-      "snippet": "We’ve all got those friends who can’t get there on time… The post Did we beat the world record? #kitesurfing #capetown first appeared on IKSURF.",
-      "url": "https://www.iksurfmag.com/kitesurfing-news/2026/12/did-we-beat-the-world-record-kitesurfing-capetown/",
-      "date": "2026-12-23T15:00:00.000Z",
-      "image": "https://www.iksurfmag.com/wp-content/uploads/2026/12/maxresdefault-81.jpg",
-      "tags": [
-        "kite"
-      ]
-    },
-    {
       "id": "defebd615fb4",
       "source": "google_surf",
       "source_name": "Google News: Surfing",
@@ -378,6 +366,19 @@
       "date": "2026-12-23T12:13:09.000Z",
       "tags": [
         "wing"
+      ]
+    },
+    {
+      "id": "12b536c92033",
+      "source": "windsurf_uk",
+      "source_name": "Windsurf Magazine",
+      "title": "2027 NEILPRYDE WINDSURF & WINGFOIL COLLECTION",
+      "snippet": "2027 NEILPRYDE WINDSURF & WINGFOIL COLLECTION 2027 NEILPRYDE WINDSURF & WINGFOIL COLLECTION The 2027 NeilPryde Windsurf and Wingfoil collection is out now and…",
+      "url": "https://www.windsurf.co.uk/2027-neilpryde-windsurf-wingfoil-collection/",
+      "date": "2026-12-23T11:10:44.000Z",
+      "image": "https://www.windsurf.co.uk/wp-content/uploads/2026/12/2027-neilpryde-windsurf-wingfoil-800x600.jpg",
+      "tags": [
+        "wind"
       ]
     }
   ]
