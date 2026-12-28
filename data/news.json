@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T06:25:07.983Z",
+  "generated_at": "2026-12-28T22:25:30.897Z",
   "source_status": {
     "iksurfmag": "ok",
     "windsurf_uk": "ok",
@@ -8,6 +8,95 @@
     "google_surf": "ok"
   },
   "items": [
+    {
+      "id": "1559a4fafd04",
+      "source": "google_surf",
+      "source_name": "Google News: Surfing",
+      "title": "Molly Picklum crowned World Champion after legendary Pipe Masters showdown - Red Bull",
+      "snippet": "Molly Picklum crowned World Champion after legendary Pipe Masters showdown Red Bull",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9NWEJyS2Q5b0k5VVV5czVpNHBpYkpOQlhjejV5SlhkbDBTRHRXRGE5MGtvOHRkbURqMGk2TGJOS3RaWktxWFhITEZ3OVJDYmd0MmdBOFpITWVtNXVQeUE4MVNZbU5mcW1uV3dqeDNDU2Q?oc=5",
+      "date": "2026-12-28T20:17:17.000Z",
+      "tags": [
+        "surf"
+      ]
+    },
+    {
+      "id": "720922923e45",
+      "source": "google_surf",
+      "source_name": "Google News: Surfing",
+      "title": "El Niño forces WSL to skip Trestles in 2027, raising LA28 questions - FOX 5 San Diego & KUSI News",
+      "snippet": "El Niño forces WSL to skip Trestles in 2027, raising LA28 questions FOX 5 San Diego & KUSI News",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5SS0dQQ0pEYkU5MWx1bk9XdzVWNHVaRU13OFVMT25HRVd0enpSemhZeTVVcG5nWVRNYlhzM1Y2QkQ0MlZ3c3IzTmlhb1UzNS1VRi0yTTZGeFlQcllwcVppOFdTRXZZMm1MMFHSAW9BVV95cUxNTTdkX00tYUM0UnNSaXB0bVNob2lQWFN3VzNzdHU5QnNyWVBfZ1hlcmdPWjJ5QUhOTlV2QnVtbWJtQ3BIQXRyNm1zMlN4ZHd0LWgxMDdfMDNsakNnZk1YR01ibS1LVG9ReTVhdjFObFk?oc=5",
+      "date": "2026-12-28T19:05:22.000Z",
+      "tags": [
+        "surf"
+      ]
+    },
+    {
+      "id": "10ff6afcd717",
+      "source": "iksurfmag",
+      "source_name": "IKSURFMAG",
+      "title": "Tune into our latest Podcast episode!",
+      "snippet": "Check out the latest Duotone Kiteboarding Podcast. The post Tune into our latest Podcast episode! first appeared on IKSURF.",
+      "url": "https://www.iksurfmag.com/kitesurfing-news/2026/12/tune-into-our-latest-podcast-episode-4/",
+      "date": "2026-12-28T18:00:00.000Z",
+      "image": "https://www.iksurfmag.com/wp-content/uploads/2026/12/maxresdefault-97.jpg",
+      "tags": [
+        "kite"
+      ]
+    },
+    {
+      "id": "6066683cee33",
+      "source": "iksurfmag",
+      "source_name": "IKSURFMAG",
+      "title": "720 backroll transition",
+      "snippet": "It’s been snowing lots in Europe, who has managed to get to the mointains? The post 720 backroll transition first appeared on IKSURF.",
+      "url": "https://www.iksurfmag.com/kitesurfing-news/2026/12/720-backroll-transition/",
+      "date": "2026-12-28T15:00:00.000Z",
+      "image": "https://www.iksurfmag.com/wp-content/uploads/2026/12/maxresdefault-96.jpg",
+      "tags": [
+        "kite"
+      ]
+    },
+    {
+      "id": "cb88c165e31b",
+      "source": "iksurfmag",
+      "source_name": "IKSURFMAG",
+      "title": "When time stops for a moment #shorts #shortvideo #kitesurfing #kitesurf #kiteboarding",
+      "snippet": "Slowing it down for a moment. The post When time stops for a moment #shorts #shortvideo #kitesurfing #kitesurf #kiteboarding first appeared on IKSURF.",
+      "url": "https://www.iksurfmag.com/kitesurfing-news/2026/12/when-time-stops-for-a-moment-shorts-shortvideo-kitesurfing-kitesurf-kiteboarding/",
+      "date": "2026-12-28T12:00:00.000Z",
+      "image": "https://www.iksurfmag.com/wp-content/uploads/2026/12/maxresdefault-95.jpg",
+      "tags": [
+        "kite"
+      ]
+    },
+    {
+      "id": "309426b342ae",
+      "source": "iksurfmag",
+      "source_name": "IKSURFMAG",
+      "title": "One to add to your Christmas movie night list! Great Bear Lake – A Remote Canadian Kite Adventure",
+      "snippet": "One to watch if you haven’t seen it yet. The post One to add to your Christmas movie night list! Great Bear Lake – A Remote Canadian Kite Adventure first appea…",
+      "url": "https://www.iksurfmag.com/kitesurfing-news/2026/12/one-to-add-to-your-christmas-movie-night-list-great-bear-lake-a-remote-canadian-kite-adventure/",
+      "date": "2026-12-28T09:00:00.000Z",
+      "image": "https://www.iksurfmag.com/wp-content/uploads/2026/12/maxresdefault-94.jpg",
+      "tags": [
+        "kite"
+      ]
+    },
+    {
+      "id": "028123dc03dd",
+      "source": "windsurf_uk",
+      "source_name": "Windsurf Magazine",
+      "title": "MARC PARÉ: STORM CHASING IN NORTHERN SPAIN",
+      "snippet": "MARC PARÉ: STORM CHASING IN NORTHERN SPAIN MARC PARÉ: STORM CHASING IN NORTHERN SPAIN Marc Paré looks back on a crazy storm chasing mission to Northern Spain b…",
+      "url": "https://www.windsurf.co.uk/marc-pare-storm-chasing-in-northern-spain/",
+      "date": "2026-12-28T05:00:03.000Z",
+      "image": "https://www.windsurf.co.uk/wp-content/uploads/2026/12/marc-pare-storm-chasing-in-north-1-800x600.jpg",
+      "tags": [
+        "wind"
+      ]
+    },
     {
       "id": "ae9f90013404",
       "source": "iksurfmag",
@@ -195,6 +284,18 @@
       ]
     },
     {
+      "id": "50fbff45550e",
+      "source": "google_wing",
+      "source_name": "Google News: Wing Foil",
+      "title": "California storm forecast: heavy rain, Sierra snow, flooding - The Weather Channel",
+      "snippet": "California storm forecast: heavy rain, Sierra snow, flooding The Weather Channel",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPWk1JQUdkMzEwQUJYMUFGMVBRb2JVeUk4RGdPY1A5YkFwaFhFUm90N01FcnhSVl9pblNGMTJtRkF2OGpEMm5qUGJPdzROVXdSajZiSjNPQnVTUDhSUVZTWm1kZkZnaHRVZ0JmOXFzZzZaWEV6dTJqczFrNzU4WkpBcnF5YmxWRmVNbzB0VzE4cmdZNGQ4eXk4T1BKdXZFejBKbkhBZkhMaHZaeGtDZVp1Q1VlaFM?oc=5",
+      "date": "2026-12-25T12:18:02.000Z",
+      "tags": [
+        "wing"
+      ]
+    },
+    {
       "id": "e86e99b4ce0a",
       "source": "iksurfmag",
       "source_name": "IKSURFMAG",
@@ -215,44 +316,6 @@
       "snippet": "Missing Israeli kitesurfer rescued six miles offshore JNS",
       "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPVFhPMDd0MUpGVFpFTWczN2d6TTdEWnFIdTdzd29VZWVJQkxaWTlVdkt2SlRHc0l0MnFVcVB0VWJUeDV4N3VtZlBzb0NiR0Z4cHhvT3JUOEVKbWNGV2RSc2dCQ2pRdzBlRWI1a0VtUnFMVjdyaFp0dmNVNUJ0Wm1mU0ZyZENwLXdLU0JsN3p2QU9CWER1?oc=5",
       "date": "2026-12-25T10:54:23.000Z",
-      "tags": [
-        "kite"
-      ]
-    },
-    {
-      "id": "02aa2945ac67",
-      "source": "iksurfmag",
-      "source_name": "IKSURFMAG",
-      "title": "Action of a crazy man! Flying with a Kite!",
-      "snippet": "Flying into Christmas! The post Action of a crazy man! Flying with a Kite! first appeared on IKSURF.",
-      "url": "https://www.iksurfmag.com/kitesurfing-news/2026/12/action-of-a-crazy-man-flying-with-a-kite/",
-      "date": "2026-12-25T09:00:00.000Z",
-      "image": "https://www.iksurfmag.com/wp-content/uploads/2026/12/maxresdefault-87.jpg",
-      "tags": [
-        "kite"
-      ]
-    },
-    {
-      "id": "dfb78fb7c7ef",
-      "source": "google_kite",
-      "source_name": "Google News: Kitesurfing",
-      "title": "My Hoa beach enters kiteboarding season - Báo Khánh Hòa điện tử",
-      "snippet": "My Hoa beach enters kiteboarding season Báo Khánh Hòa điện tử",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPcWdsdlY2Z1FiNmx3dFJ1V21IVnFtU2d3QmJQTXI2c0Z4REthcFVVRFlKaHVpRHpaVExHWkxEWE1iNlNCenhxRUtiS1k4dmszUGMtYl9mZW1kRkdNc3htS0lWUk1wRUwtb3M1X2hheno2XzJYSzRYQmdfaS1zNU9rSlBMbTZ1VXN1b0tGaFdRNWZfRWpS?oc=5",
-      "date": "2026-12-25T08:34:00.000Z",
-      "tags": [
-        "kite"
-      ]
-    },
-    {
-      "id": "534b0753f3c5",
-      "source": "iksurfmag",
-      "source_name": "IKSURFMAG",
-      "title": "That was unexpected",
-      "snippet": "‘Just average 20 knots’ for Mr Overbeek! The post That was unexpected first appeared on IKSURF.",
-      "url": "https://www.iksurfmag.com/kitesurfing-news/2026/12/that-was-unexpected/",
-      "date": "2026-12-24T18:00:00.000Z",
-      "image": "https://www.iksurfmag.com/wp-content/uploads/2026/12/maxresdefault-86.jpg",
       "tags": [
         "kite"
       ]
@@ -279,44 +342,6 @@
       "date": "2026-12-24T15:47:00.000Z",
       "tags": [
         "surf"
-      ]
-    },
-    {
-      "id": "42b32ddd3095",
-      "source": "iksurfmag",
-      "source_name": "IKSURFMAG",
-      "title": "FRONT SIDE FLAT 3",
-      "snippet": "Freestyle but snow edition! The post FRONT SIDE FLAT 3 first appeared on IKSURF.",
-      "url": "https://www.iksurfmag.com/kitesurfing-news/2026/12/front-side-flat-3/",
-      "date": "2026-12-24T15:00:00.000Z",
-      "image": "https://www.iksurfmag.com/wp-content/uploads/2026/12/maxresdefault-85.jpg",
-      "tags": [
-        "kite"
-      ]
-    },
-    {
-      "id": "8968a49e2add",
-      "source": "google_wing",
-      "source_name": "Google News: Wing Foil",
-      "title": "Blizzard-like conditions impact Duluth, Marquette - The Weather Channel",
-      "snippet": "Blizzard-like conditions impact Duluth, Marquette The Weather Channel",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNSm1oT1FfYUlDSV81Y05XXzZOZ24xUGpZYU82eU42aDZmRGZyTFloNHB3WWhDS1Q2LUNCRV9EUU9aRkQxcGFSZkowY0N0U1VHY2N4Z1FiTWFoeFZ1MFJqRjZYNW1UVElFTlpod2Z2VWEwdGN1RGU3aVQ4Y3Y4ZWFRZUJRR25XV2VaZFhJXzloUXR3bHUtMWQwQjZtWTUwYjdmdV9jekFPbWN0anhFWHc?oc=5",
-      "date": "2026-12-24T13:10:55.000Z",
-      "tags": [
-        "wing"
-      ]
-    },
-    {
-      "id": "15cef4edcc61",
-      "source": "iksurfmag",
-      "source_name": "IKSURFMAG",
-      "title": "New OFF THE GRID episode with Mô Chauvin out now!",
-      "snippet": "The latest OFF THE GRID episode is out now! Check out the full video on our channel! Hailing from New Caledonia, water sports all-rounder Mô Chauvin joined the…",
-      "url": "https://www.iksurfmag.com/kitesurfing-news/2026/12/new-off-the-grid-episode-with-mo-chauvin-out-now/",
-      "date": "2026-12-24T12:00:00.000Z",
-      "image": "https://www.iksurfmag.com/wp-content/uploads/2026/12/maxresdefault-84.jpg",
-      "tags": [
-        "kite"
       ]
     },
     {
@@ -354,31 +379,6 @@
       "date": "2026-12-23T13:28:44.000Z",
       "tags": [
         "surf"
-      ]
-    },
-    {
-      "id": "95c199e8f7ef",
-      "source": "google_wing",
-      "source_name": "Google News: Wing Foil",
-      "title": "Christmas week storm slam Northeast with winds, heavy rain - The Weather Channel",
-      "snippet": "Christmas week storm slam Northeast with winds, heavy rain The Weather Channel",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPZjM3bXZvYy1mUEFGU3BVNFFGNFFGS3kwM0hYY20tVGhFUURMZGFnZkdUM3VEMjE2dXk5X2JJV1pGTjdnbDdsc0VLdDdSSWV1Vm1ZbUdFQkNLWFQ1eUJaeEFVd0FCaW40ODVsWnpIN1BqbnZYU2UwbFpUSU5WNFh2NkVnQ2hqNUtXYkdBLXlBTU9RTnlfVTYzamtkaGUxSWI2TmI0N0F0V2pwWnk5RUNfakdNa2ZtZUNQSmcyb2lBeDM4QQ?oc=5",
-      "date": "2026-12-23T12:13:09.000Z",
-      "tags": [
-        "wing"
-      ]
-    },
-    {
-      "id": "12b536c92033",
-      "source": "windsurf_uk",
-      "source_name": "Windsurf Magazine",
-      "title": "2027 NEILPRYDE WINDSURF & WINGFOIL COLLECTION",
-      "snippet": "2027 NEILPRYDE WINDSURF & WINGFOIL COLLECTION 2027 NEILPRYDE WINDSURF & WINGFOIL COLLECTION The 2027 NeilPryde Windsurf and Wingfoil collection is out now and…",
-      "url": "https://www.windsurf.co.uk/2027-neilpryde-windsurf-wingfoil-collection/",
-      "date": "2026-12-23T11:10:44.000Z",
-      "image": "https://www.windsurf.co.uk/wp-content/uploads/2026/12/2027-neilpryde-windsurf-wingfoil-800x600.jpg",
-      "tags": [
-        "wind"
       ]
     }
   ]
