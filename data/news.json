@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T22:14:30.073Z",
+  "generated_at": "2026-12-28T06:25:07.983Z",
   "source_status": {
     "iksurfmag": "ok",
     "windsurf_uk": "ok",
@@ -32,6 +32,18 @@
       "image": "https://www.iksurfmag.com/wp-content/uploads/2026/12/maxresdefault-92.jpg",
       "tags": [
         "kite"
+      ]
+    },
+    {
+      "id": "7f7bc01e841f",
+      "source": "google_wing",
+      "source_name": "Google News: Wing Foil",
+      "title": "Travel delays expected in Los Angeles, New York - The Weather Channel",
+      "snippet": "Travel delays expected in Los Angeles, New York The Weather Channel",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQQWxLTFdRMEJRNVE3ZXpRNjRWV2dJVDZoNE9VdmpkOC1aTUVvVkRDQ1EydmR3TnVVb2x1UmxOR3Q0ekg3eFQ1R0pNV0VYaDNBcC1fbWpoZEgtVXlpc2ljcjIwdWtMU1dMV0RqWlVtZFA5alI2ek5zN21pY1NLTjRXWk0tUkxtZnFzNjhYRVRmOXFxMEdmcDJOcklMNXdzM1FLYWp2U2NhSC0yRFc1U0dOd3Znb0lid2pRck9oYUNnUVdYeGN2?oc=5",
+      "date": "2026-12-27T13:20:50.000Z",
+      "tags": [
+        "wing"
       ]
     },
     {
@@ -147,12 +159,12 @@
       ]
     },
     {
-      "id": "b68561904d2a",
+      "id": "01f2ee596e70",
       "source": "google_surf",
       "source_name": "Google News: Surfing",
-      "title": "Longtime SoCal surf competition abruptly canceled over El Niño fears - Yahoo Sports",
-      "snippet": "Longtime SoCal surf competition abruptly canceled over El Niño fears Yahoo Sports",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOdVI3VkI5bi13Uk1UZndoUnJjc0VSdTNFRFV5ZEpHbF9kZ0RoUDM5Ny13bmJPVDFaWER3RmN4ZWl2MlMyV1hLQXNUUkczMDZ1d2ZHYXhUYnRKcTQ4WUo5Nm94VXRRQ0RFelR6dHAtZG9WR09hZDcxQ2dXd2JpQTY5NXpOY2xhSUNfR3dPZHh4QXd2clBobGl0SnQ0eS12QQ?oc=5",
+      "title": "Longtime SoCal surf competition abruptly canceled over El Niño fears - New York Post",
+      "snippet": "Longtime SoCal surf competition abruptly canceled over El Niño fears New York Post",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOdmw4TE1RVXE0d1VFRHc0bUNNTjExQk9INWF6cnFCYTNRMk1uZmFpeUNjOEFzZHc3MjFvaFFzbXdkc1EwSjB4c0NRSjR2U1dzcVM4ZUxPWWx3SXVFeDgyZ0JfSEYxanNUOTJYeEFPMmQ5MlpaOGhIdklYQk5kTUwwOEJIX2EtRHJRNEJIV2p4amRaY0FJRnhjU1lqeTlKNUZQbmlqYVFpZEZZMTFXdFFnUTVSN2hXa2RnYzBHY25hTDNYNU0?oc=5",
       "date": "2026-12-26T01:59:00.000Z",
       "tags": [
         "surf"
@@ -196,18 +208,6 @@
       ]
     },
     {
-      "id": "a59ccc78e8ec",
-      "source": "google_wing",
-      "source_name": "Google News: Wing Foil",
-      "title": "Bomb cyclone forecast: Northeast winds, flooding, snow - The Weather Channel",
-      "snippet": "Bomb cyclone forecast: Northeast winds, flooding, snow The Weather Channel",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNc2NXMUxkd2xxemJNMnU3Q2F4NVFmY20zNm5qUEEwWlA0NHB0eFN1YTFoMU1MZS1tQ2YwZ1BSa3FtckpwX2lMYW9uNnp0X2U5cnFfZTRnMUw2ZkNOUGJITjFFSk5rdGc5NV83WTFFcUdrMTJiNDdTT1B2MjlJc1p5b2FtVHpCbUtLUk5zWm9xc1BBQ0E2eldGbExfcGdma2FFTTI5QlNaQ3N2Q3dmWW9pdGhIRTFpVlU5?oc=5",
-      "date": "2026-12-25T11:46:28.000Z",
-      "tags": [
-        "wing"
-      ]
-    },
-    {
       "id": "f39ec3753ddb",
       "source": "google_kite",
       "source_name": "Google News: Kitesurfing",
@@ -242,18 +242,6 @@
       "date": "2026-12-25T08:34:00.000Z",
       "tags": [
         "kite"
-      ]
-    },
-    {
-      "id": "a92e25af80d2",
-      "source": "google_surf",
-      "source_name": "Google News: Surfing",
-      "title": "Return to Roots: South OC to Host 2027 World SUP & Paddleboard Championships - picketfencemedia.com",
-      "snippet": "Return to Roots: South OC to Host 2027 World SUP & Paddleboard Championships picketfencemedia.com",
-      "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxNdVBkUkFOOHdUNmlHcHFCX0s2M1BmV0l6aTRaMkdWYjBEVUJWd2FfRUczWDFKdWJBbWpxbEtUQzRvR1JXYkZrcng4a0RiWUl4MUpINlN2UUN5R3NxcUkwUE1Lbi1jZnZRcUpqRjlRcE5BR0VndEdHZlFxcjZYbzVDdzVQbGtKYVprR2VEYXFhaTBxMnNoMUYzOEZyM281RTE1OEY0OGlNYVZmcmRDdlEzWDk3aG5nUmwyeGtULTBYcUMtVzIyQ0ZEYVlaakJZRjFpSUxsMHZ1V3ZPcjJsanROR3dkWUlrX09oX1dpX0RUU1NjY1RZRDdZWWNCSjIxOVhNTnZqdlp0NFlleTJnRFE?oc=5",
-      "date": "2026-12-25T08:00:00.000Z",
-      "tags": [
-        "surf"
       ]
     },
     {
@@ -304,6 +292,18 @@
       "image": "https://www.iksurfmag.com/wp-content/uploads/2026/12/maxresdefault-85.jpg",
       "tags": [
         "kite"
+      ]
+    },
+    {
+      "id": "8968a49e2add",
+      "source": "google_wing",
+      "source_name": "Google News: Wing Foil",
+      "title": "Blizzard-like conditions impact Duluth, Marquette - The Weather Channel",
+      "snippet": "Blizzard-like conditions impact Duluth, Marquette The Weather Channel",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNSm1oT1FfYUlDSV81Y05XXzZOZ24xUGpZYU82eU42aDZmRGZyTFloNHB3WWhDS1Q2LUNCRV9EUU9aRkQxcGFSZkowY0N0U1VHY2N4Z1FiTWFoeFZ1MFJqRjZYNW1UVElFTlpod2Z2VWEwdGN1RGU3aVQ4Y3Y4ZWFRZUJRR25XV2VaZFhJXzloUXR3bHUtMWQwQjZtWTUwYjdmdV9jekFPbWN0anhFWHc?oc=5",
+      "date": "2026-12-24T13:10:55.000Z",
+      "tags": [
+        "wing"
       ]
     },
     {
