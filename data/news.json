@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T07:02:59.604Z",
+  "generated_at": "2026-12-29T19:55:48.874Z",
   "source_status": {
     "iksurfmag": "ok",
     "windsurf_uk": "ok",
@@ -8,6 +8,57 @@
     "google_surf": "ok"
   },
   "items": [
+    {
+      "id": "cbaedd2be231",
+      "source": "iksurfmag",
+      "source_name": "IKSURFMAG",
+      "title": "Well.. that escalated a bit #shorts #kitesurfing #shortvideo #kiteboarding",
+      "snippet": "Mind the rocks!! The post Well.. that escalated a bit #shorts #kitesurfing #shortvideo #kiteboarding first appeared on IKSURF.",
+      "url": "https://www.iksurfmag.com/kitesurfing-news/2026/12/well-that-escalated-a-bit-shorts-kitesurfing-shortvideo-kiteboarding/",
+      "date": "2026-12-29T15:00:00.000Z",
+      "image": "https://www.iksurfmag.com/wp-content/uploads/2026/12/maxresdefault-100.jpg",
+      "tags": [
+        "kite"
+      ]
+    },
+    {
+      "id": "7f3f88203aaa",
+      "source": "iksurfmag",
+      "source_name": "IKSURFMAG",
+      "title": "Women in Extreme Sports: Ok, Why Shouldn’t We?",
+      "snippet": "Women in Extreme Sports. Ok, why shouldn’t we? I wanted women in big wave surfing to be part of the picture. Seen, heard, and out there doing what we love. SHE…",
+      "url": "https://www.iksurfmag.com/kitesurfing-news/2026/12/women-in-extreme-sports-ok-why-shouldnt-we/",
+      "date": "2026-12-29T12:00:00.000Z",
+      "image": "https://www.iksurfmag.com/wp-content/uploads/2026/12/maxresdefault-99.jpg",
+      "tags": [
+        "kite"
+      ]
+    },
+    {
+      "id": "e15631f01a09",
+      "source": "google_kite",
+      "source_name": "Google News: Kitesurfing",
+      "title": "Kitesurfers hit nor’easter waves in Nahant - Boston News, Weather, Sports - WHDH",
+      "snippet": "Kitesurfers hit nor’easter waves in Nahant - Boston News, Weather, Sports WHDH",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBFRGpLRE53Q2xCemdlYkI2NzJRYzhhbkVGOXEtNmlrYzM5Y1VvcmFVaGxXQUt1TnVNdExHV0ctNGRpMXJPYVZjM05WRE5NX1FIZUpSX1EwNnNSWGVsSU92VGdxZ1c2SE9QM1ZVMVBxQnlfQQ?oc=5",
+      "date": "2026-12-29T11:25:24.000Z",
+      "tags": [
+        "kite"
+      ]
+    },
+    {
+      "id": "87fcadb65c15",
+      "source": "iksurfmag",
+      "source_name": "IKSURFMAG",
+      "title": "Precision fit. Instant adjustment. Maximum comfort.The new NTT 360.",
+      "snippet": "The all new NTT 360. The post Precision fit. Instant adjustment. Maximum comfort.The new NTT 360. first appeared on IKSURF.",
+      "url": "https://www.iksurfmag.com/kitesurfing-news/2026/12/precision-fit-instant-adjustment-maximum-comfort-the-new-ntt-360/",
+      "date": "2026-12-29T09:00:00.000Z",
+      "image": "https://www.iksurfmag.com/wp-content/uploads/2026/12/maxresdefault-98.jpg",
+      "tags": [
+        "kite"
+      ]
+    },
     {
       "id": "086535e16d50",
       "source": "google_surf",
@@ -21,12 +72,12 @@
       ]
     },
     {
-      "id": "720922923e45",
+      "id": "4a386879030d",
       "source": "google_surf",
       "source_name": "Google News: Surfing",
-      "title": "El Niño forces WSL to skip Trestles in 2027, raising LA28 questions - FOX 5 San Diego & KUSI News",
-      "snippet": "El Niño forces WSL to skip Trestles in 2027, raising LA28 questions FOX 5 San Diego & KUSI News",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5SS0dQQ0pEYkU5MWx1bk9XdzVWNHVaRU13OFVMT25HRVd0enpSemhZeTVVcG5nWVRNYlhzM1Y2QkQ0MlZ3c3IzTmlhb1UzNS1VRi0yTTZGeFlQcllwcVppOFdTRXZZMm1MMFHSAW9BVV95cUxNTTdkX00tYUM0UnNSaXB0bVNob2lQWFN3VzNzdHU5QnNyWVBfZ1hlcmdPWjJ5QUhOTlV2QnVtbWJtQ3BIQXRyNm1zMlN4ZHd0LWgxMDdfMDNsakNnZk1YR01ibS1LVG9ReTVhdjFObFk?oc=5",
+      "title": "El Niño forces WSL to skip Trestles in 2027, raising LA28 questions - Yahoo Sports",
+      "snippet": "El Niño forces WSL to skip Trestles in 2027, raising LA28 questions Yahoo Sports",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQN2VzRHdod3I4VkFGM2ZsbmhpdG9YcVZ1ZWRaT3g5TGEwcFRFMTZnSHJfNXAybXBrcEJ0OUdQVndGRHQzWWotZFd4S1ZVT25sak9FdFF2ck8tdGx0M0I5cTZzZEpsSjZIdzlPNWp5R191bk9YRVB4b2dIMTdRTXhOWm1B?oc=5",
       "date": "2026-12-28T19:05:22.000Z",
       "tags": [
         "surf"
@@ -148,6 +199,18 @@
       ]
     },
     {
+      "id": "ffb6a85beb74",
+      "source": "google_wing",
+      "source_name": "Google News: Wing Foil",
+      "title": "Nor’easter enhances flash flooding risk, strong wind gusts - The Weather Channel",
+      "snippet": "Nor’easter enhances flash flooding risk, strong wind gusts The Weather Channel",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOSTBYUkQ5TFVPWm9yNlJDOF9zUmdDOHBoVjJyWmk4V3dIWWdqVEFjQ1BhY0lUZXk0d3BXZ0lSN29wZDY0cXNKUW5wclZmdUpIQUJsZWtERVlVbVV1TmxPd0d1Qlk1YnpqR1RhSWpkalItT09wU2ZxTFlrNGdLTklMdVBaeGFjY2pWR09PZHVld2lvMFdrUFdRWmhtOWxuenE0Nzlvckc0NnhFRDNMc3FwaHFwWGh4RWdLV3NNTFZYSm9acDNCc3N2RW0zM1g?oc=5",
+      "date": "2026-12-27T13:08:03.000Z",
+      "tags": [
+        "wing"
+      ]
+    },
+    {
       "id": "fb8e1e044543",
       "source": "iksurfmag",
       "source_name": "IKSURFMAG",
@@ -156,19 +219,6 @@
       "url": "https://www.iksurfmag.com/kitesurfing-news/2026/12/720-backroll-tail-grab/",
       "date": "2026-12-27T12:00:00.000Z",
       "image": "https://www.iksurfmag.com/wp-content/uploads/2026/12/maxresdefault-91.jpg",
-      "tags": [
-        "kite"
-      ]
-    },
-    {
-      "id": "a13a734a1699",
-      "source": "iksurfmag",
-      "source_name": "IKSURFMAG",
-      "title": "THE GREAT BEAR LAKE. A Remote Canadian Kite Adventure I Duotone Kiteboarding",
-      "snippet": "Deep in the Canadian wilderness lies Great Bear Lake, one of the most remote and spectacular places in the northern hemisphere. Join pilot Shayne McAulay on a…",
-      "url": "https://www.iksurfmag.com/kitesurfing-news/2026/12/the-great-bear-lake-a-remote-canadian-kite-adventure-i-duotone-kiteboarding/",
-      "date": "2026-12-27T09:00:00.000Z",
-      "image": "https://www.iksurfmag.com/wp-content/uploads/2026/12/maxresdefault-90.jpg",
       "tags": [
         "kite"
       ]
@@ -211,6 +261,18 @@
       ]
     },
     {
+      "id": "4bcb61937fa9",
+      "source": "google_wing",
+      "source_name": "Google News: Wing Foil",
+      "title": "Wing foil surfer rides storm waves in Bellport, Long Island - The Weather Channel",
+      "snippet": "Wing foil surfer rides storm waves in Bellport, Long Island The Weather Channel",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPLTk5TkxJVTUxcFhIcUxFLW56MEh0R2xCTE1aNVU0SzhKRTkwX0dWMlp2dHM0ZjVBdEc5TWtwNjkzdUI4T3VvZXhiOE1UN1lWWWVxeWNFS3dKRHY3bTA1clVHalhTY0lLcHB3ajJJVmctRDB1QjhpMzFubW9vbTF5dkJ0Z28wdkVKQm5vanlOZXQtdUc0NnJpSVZGRGs0RWxL?oc=5",
+      "date": "2026-12-26T16:32:24.000Z",
+      "tags": [
+        "wing"
+      ]
+    },
+    {
       "id": "fb10a541bb0c",
       "source": "google_wing",
       "source_name": "Google News: Wing Foil",
@@ -220,19 +282,6 @@
       "date": "2026-12-26T14:52:34.000Z",
       "tags": [
         "wing"
-      ]
-    },
-    {
-      "id": "a66333ab210d",
-      "source": "iksurfmag",
-      "source_name": "IKSURFMAG",
-      "title": "Flight to loop",
-      "snippet": "Glide to kite loop, who else is going to see some snow this winter? The post Flight to loop first appeared on IKSURF.",
-      "url": "https://www.iksurfmag.com/kitesurfing-news/2026/12/flight-to-loop/",
-      "date": "2026-12-26T09:00:00.000Z",
-      "image": "https://www.iksurfmag.com/wp-content/uploads/2026/12/maxresdefault-89.jpg",
-      "tags": [
-        "kite"
       ]
     },
     {
@@ -284,13 +333,13 @@
       ]
     },
     {
-      "id": "724764784441",
+      "id": "d1baa4471abc",
       "source": "google_wing",
       "source_name": "Google News: Wing Foil",
-      "title": "Buffalo lake effect snow: first big event of the season - The Weather Channel",
-      "snippet": "Buffalo lake effect snow: first big event of the season The Weather Channel",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNcmZSY3AtZFZDZVVESXNnazJ1V0dpaWZjZGFvTXo4SXdybW84REhReXZvek9aU2dQUWJ3NWFlSDgzUWNTS3dIb2RBWm1Fb0FjOXRXdlJ0cHFtTEpxM3NtdmNkMzN1bGV0ekY4NUxxdmRqZE9oRWUzeFd0Q0w5dXZxQU1ZSkV0dm9OQ1F0RTFxYjNBbk4zRUxBTVdPNA?oc=5",
-      "date": "2026-12-25T15:39:03.000Z",
+      "title": "'Crazy dude' rides wing foil during Christmas Eve storm - ABC7 Chicago",
+      "snippet": "'Crazy dude' rides wing foil during Christmas Eve storm ABC7 Chicago",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE55bVhVMHVNcW1NQTdyQ2lzcGlVRGJ4MUFMMHYzSXN2VkFwdGpJOVByNnNrd05fdXlYcEJWWHJUaU1pT2JndzVDNFRQeTI0QTZJUlRvUVF3?oc=5",
+      "date": "2026-12-25T15:30:02.000Z",
       "tags": [
         "wing"
       ]
@@ -305,31 +354,6 @@
       "date": "2026-12-25T14:42:52.000Z",
       "tags": [
         "wing"
-      ]
-    },
-    {
-      "id": "50fbff45550e",
-      "source": "google_wing",
-      "source_name": "Google News: Wing Foil",
-      "title": "California storm forecast: heavy rain, Sierra snow, flooding - The Weather Channel",
-      "snippet": "California storm forecast: heavy rain, Sierra snow, flooding The Weather Channel",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPWk1JQUdkMzEwQUJYMUFGMVBRb2JVeUk4RGdPY1A5YkFwaFhFUm90N01FcnhSVl9pblNGMTJtRkF2OGpEMm5qUGJPdzROVXdSajZiSjNPQnVTUDhSUVZTWm1kZkZnaHRVZ0JmOXFzZzZaWEV6dTJqczFrNzU4WkpBcnF5YmxWRmVNbzB0VzE4cmdZNGQ4eXk4T1BKdXZFejBKbkhBZkhMaHZaeGtDZVp1Q1VlaFM?oc=5",
-      "date": "2026-12-25T12:18:02.000Z",
-      "tags": [
-        "wing"
-      ]
-    },
-    {
-      "id": "e86e99b4ce0a",
-      "source": "iksurfmag",
-      "source_name": "IKSURFMAG",
-      "title": "Love this feeling",
-      "snippet": "Flipping sunsets are the best! The post Love this feeling first appeared on IKSURF.",
-      "url": "https://www.iksurfmag.com/kitesurfing-news/2026/12/love-this-feeling-3/",
-      "date": "2026-12-25T12:00:00.000Z",
-      "image": "https://www.iksurfmag.com/wp-content/uploads/2026/12/maxresdefault-88.jpg",
-      "tags": [
-        "kite"
       ]
     },
     {
@@ -354,31 +378,6 @@
       "date": "2026-12-24T16:31:43.000Z",
       "tags": [
         "surf"
-      ]
-    },
-    {
-      "id": "0db2e0d72d45",
-      "source": "google_surf",
-      "source_name": "Google News: Surfing",
-      "title": "Lowers Pro canceled for 2027 by World Surf League due to El Niño concerns - Orange County Register",
-      "snippet": "Lowers Pro canceled for 2027 by World Surf League due to El Niño concerns Orange County Register",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQaDA5YnN3YmR5YmZXRE5vdmNaWHI5bUFndjdheERuQy0xb01WZ3NKeHRkTW9IV2t6czl1a3ROWm93TXhZLUhBVUJVT1RZeHljZzl3YnlDX21JclBkSXBSTm1IZkwyNlFOaV9fQlZCcjVmallXQkZCc1BVVHBISEp4dkxLeWhNLUdWOS1nTVhJTkdETXRfbUJlZFBXX1dWZnl1azhxUE1IUWRrRTBQcV9abUp3?oc=5",
-      "date": "2026-12-24T15:47:00.000Z",
-      "tags": [
-        "surf"
-      ]
-    },
-    {
-      "id": "51476eae4ddf",
-      "source": "windsurf_uk",
-      "source_name": "Windsurf Magazine",
-      "title": "THE FIN FACTOR! SARAH-QUITA OFFRINGA AND LENNART NEUBAUER",
-      "snippet": "THE FIN FACTOR! SARAH-QUITA OFFRINGA AND LENNART NEUBAUER THE FIN FACTOR! SARAH-QUITA OFFRINGA AND LENNART NEUBAUER We chat with two world champions, Sarah-Qui…",
-      "url": "https://www.windsurf.co.uk/the-fin-factor-sarah-quita-offringa-and-lennart-neubauer/",
-      "date": "2026-12-24T07:00:12.000Z",
-      "image": "https://www.windsurf.co.uk/wp-content/uploads/2026/12/FV26_fs_GRE734_00183-800x600.jpg",
-      "tags": [
-        "wind"
       ]
     }
   ]
