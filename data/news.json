@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T22:25:30.897Z",
+  "generated_at": "2026-12-29T07:02:59.604Z",
   "source_status": {
     "iksurfmag": "ok",
     "windsurf_uk": "ok",
@@ -9,13 +9,13 @@
   },
   "items": [
     {
-      "id": "1559a4fafd04",
+      "id": "086535e16d50",
       "source": "google_surf",
       "source_name": "Google News: Surfing",
-      "title": "Molly Picklum crowned World Champion after legendary Pipe Masters showdown - Red Bull",
-      "snippet": "Molly Picklum crowned World Champion after legendary Pipe Masters showdown Red Bull",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9NWEJyS2Q5b0k5VVV5czVpNHBpYkpOQlhjejV5SlhkbDBTRHRXRGE5MGtvOHRkbURqMGk2TGJOS3RaWktxWFhITEZ3OVJDYmd0MmdBOFpITWVtNXVQeUE4MVNZbU5mcW1uV3dqeDNDU2Q?oc=5",
-      "date": "2026-12-28T20:17:17.000Z",
+      "title": "Meet the riders: Lenny Weinhold - Aloha State Daily",
+      "snippet": "Meet the riders: Lenny Weinhold Aloha State Daily",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBuX200RDc5TnFMR0NrU09teEtyZ2VPanlyNDBkVU9seDNvVUh1U2VQc2loSUlsNlRKRFZRMU1LdFQ1Ym55YUp5LUMwN292T1ZwbFVWNG1vSnR6U1BmUFZiUWFadzlENUNIQmRhYjVGZmlCSDAwZ2JKMjJ3?oc=5",
+      "date": "2026-12-29T00:00:00.000Z",
       "tags": [
         "surf"
       ]
@@ -28,6 +28,18 @@
       "snippet": "El Niño forces WSL to skip Trestles in 2027, raising LA28 questions FOX 5 San Diego & KUSI News",
       "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5SS0dQQ0pEYkU5MWx1bk9XdzVWNHVaRU13OFVMT25HRVd0enpSemhZeTVVcG5nWVRNYlhzM1Y2QkQ0MlZ3c3IzTmlhb1UzNS1VRi0yTTZGeFlQcllwcVppOFdTRXZZMm1MMFHSAW9BVV95cUxNTTdkX00tYUM0UnNSaXB0bVNob2lQWFN3VzNzdHU5QnNyWVBfZ1hlcmdPWjJ5QUhOTlV2QnVtbWJtQ3BIQXRyNm1zMlN4ZHd0LWgxMDdfMDNsakNnZk1YR01ibS1LVG9ReTVhdjFObFk?oc=5",
       "date": "2026-12-28T19:05:22.000Z",
+      "tags": [
+        "surf"
+      ]
+    },
+    {
+      "id": "f8f76b12e6f5",
+      "source": "google_surf",
+      "source_name": "Google News: Surfing",
+      "title": "WSL Drops Lower Trestles From 2027 Championship Tour - SURFER Magazine",
+      "snippet": "WSL Drops Lower Trestles From 2027 Championship Tour SURFER Magazine",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9hMTRMbkc2WDVXZ3VaakZ5dkR2c2k3clBhS1hjY0NPUS1VaFMwVFY2SDI2OHV5UEl0Ykd1c19ERkFNM0pLcUR6UkdxWERwTzRUSUEtYm56a3dQRWhUOExGY1gtamNlUVdiUjlR?oc=5",
+      "date": "2026-12-28T18:32:02.000Z",
       "tags": [
         "surf"
       ]
@@ -272,6 +284,18 @@
       ]
     },
     {
+      "id": "724764784441",
+      "source": "google_wing",
+      "source_name": "Google News: Wing Foil",
+      "title": "Buffalo lake effect snow: first big event of the season - The Weather Channel",
+      "snippet": "Buffalo lake effect snow: first big event of the season The Weather Channel",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNcmZSY3AtZFZDZVVESXNnazJ1V0dpaWZjZGFvTXo4SXdybW84REhReXZvek9aU2dQUWJ3NWFlSDgzUWNTS3dIb2RBWm1Fb0FjOXRXdlJ0cHFtTEpxM3NtdmNkMzN1bGV0ekY4NUxxdmRqZE9oRWUzeFd0Q0w5dXZxQU1ZSkV0dm9OQ1F0RTFxYjNBbk4zRUxBTVdPNA?oc=5",
+      "date": "2026-12-25T15:39:03.000Z",
+      "tags": [
+        "wing"
+      ]
+    },
+    {
       "id": "e199a4485c80",
       "source": "google_wing",
       "source_name": "Google News: Wing Foil",
@@ -355,30 +379,6 @@
       "image": "https://www.windsurf.co.uk/wp-content/uploads/2026/12/FV26_fs_GRE734_00183-800x600.jpg",
       "tags": [
         "wind"
-      ]
-    },
-    {
-      "id": "2d835500cb0f",
-      "source": "google_surf",
-      "source_name": "Google News: Surfing",
-      "title": "Lake Of The Ozarks Teen Wins World Wakesurfing Championship In China - LakeExpo.com",
-      "snippet": "Lake Of The Ozarks Teen Wins World Wakesurfing Championship In China LakeExpo.com",
-      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOajVLTTZ1VUNkdjFVdkNxbGtXS01EcVc5YmNjMWtJRUhYNFA5eWRVU3duMWVETnVhZmp3OU9tQTZxanBsVGk2NlQxSHI1dmtuaV9rSzhuZTBZeVdJU2hQRmZpV1F2OS03aVdtMC1ydmx6ODJJRWpzYjNrNW5XSmNmUS1lSmo1LXdWT2p4aTFBQzl0RUdaOU83Y2NVUDlzYUMzTm0wRTYtR0pzVUpHYWNpMmFQZzI0TmN5di1oTWxNalRNcmhyQWdjaXNBMTdhQlRiOXlYVXMxX0g3VzllR1hWOHpRMk8wd3hqSVVkLVlFWQ?oc=5",
-      "date": "2026-12-23T20:24:51.000Z",
-      "tags": [
-        "surf"
-      ]
-    },
-    {
-      "id": "defebd615fb4",
-      "source": "google_surf",
-      "source_name": "Google News: Surfing",
-      "title": "From Fiji to Pipeline: Molly Picklum's tale of two titles - Red Bull",
-      "snippet": "From Fiji to Pipeline: Molly Picklum's tale of two titles Red Bull",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNNnEzWDM3Nk15ODB2bTBKLW5SdzBXbk92QmpMU082WlZIVDB3TlM4T2lta3g3VUptNGtRbDI1emZJNkh0Z2hoRFJKZlktVGFCMmM0ZDROTmtEYjFFYXlielhkaGg0U1dZZEh3RURnTWo0ZE1RUG5KbEpKaHVkMkZxb01TS1ZiRENQ?oc=5",
-      "date": "2026-12-23T13:28:44.000Z",
-      "tags": [
-        "surf"
       ]
     }
   ]
