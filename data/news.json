@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T19:55:48.874Z",
+  "generated_at": "2026-12-30T06:20:16.570Z",
   "source_status": {
     "iksurfmag": "ok",
     "windsurf_uk": "ok",
@@ -8,6 +8,55 @@
     "google_surf": "ok"
   },
   "items": [
+    {
+      "id": "9f4ae1f413a7",
+      "source": "google_kite",
+      "source_name": "Google News: Kitesurfing",
+      "title": "Kitesurfer fears water pollution at upcoming world championships in Brazil - Dorset Echo",
+      "snippet": "Kitesurfer fears water pollution at upcoming world championships in Brazil Dorset Echo",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOSVREZ0JpMXdNWGJqV3otdmVORVY5STNtaUM1eEhoQzhXcW1LXzBZcHFvNTRrUXpfMXZCV1ZUUm1tLV9nTmtxR0l3cG5OaE5Ici1yVWF6UzBXZmtfd2dtUzFXZm5CNkJIY0pwclo0bkNSeDBQdlVvVVJ6OUVSM09mT3F2VU1Vc2tsMWZhWVpSaVd4WmE5d0lUOWdPVm54dm9SaXo5NjZZVWNES2RFaFE?oc=5",
+      "date": "2026-12-30T00:07:00.000Z",
+      "tags": [
+        "kite"
+      ]
+    },
+    {
+      "id": "cbece7f0472e",
+      "source": "google_wing",
+      "source_name": "Google News: Wing Foil",
+      "title": "Lough Derg RNLI tasked to locate wing-surfer in difficulty - The Clare Herald",
+      "snippet": "Lough Derg RNLI tasked to locate wing-surfer in difficulty The Clare Herald",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxObUxwSDIzdGNIZ3BXVk5PUHQ3cHBUQVRrMlBjTTdDeGl5SVJMZG5EcVFKVjY4OXRNX1QyVjVkNlBKVGVnbGpqTHZISTRxQ0p3ZDlOWi04M0xvbWkxejE5bU1ndG5LS0VCNDVteGw1R1FWZWxUNV95bjRDWHZSN1hkbVB1WmdncWZzX3BreE1ac2FUUUROTnQ0YndVckYzc1lVLW5nQw?oc=5",
+      "date": "2026-12-29T23:32:26.000Z",
+      "tags": [
+        "wing"
+      ]
+    },
+    {
+      "id": "320145df2263",
+      "source": "iksurfmag",
+      "source_name": "IKSURFMAG",
+      "title": "Tail grab",
+      "snippet": "Tail grab in the fresh snow. The post Tail grab first appeared on IKSURF.",
+      "url": "https://www.iksurfmag.com/kitesurfing-news/2026/12/tail-grab/",
+      "date": "2026-12-29T18:00:00.000Z",
+      "image": "https://www.iksurfmag.com/wp-content/uploads/2026/12/maxresdefault-101.jpg",
+      "tags": [
+        "kite"
+      ]
+    },
+    {
+      "id": "d7daaf4c5873",
+      "source": "google_wing",
+      "source_name": "Google News: Wing Foil",
+      "title": "Maui Surfer Catches Air While Riding Hydrofoil Board Across Ocean Waves - Yahoo",
+      "snippet": "Maui Surfer Catches Air While Riding Hydrofoil Board Across Ocean Waves Yahoo",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOQTc0cmNQVlAyQVJtdUJhVG9VYUszNExaVEJKM1RLNm5TbXkxbFIwYnFQbi05TUQ2VHBkdnRpdU9RMXl6ZHdCLUR3ZHZIeURfblhaaE1VeEV1YVZudWxfbjJRalNDZnNfWHhOR0kzSHBicm5BVkpmalBGS0pGTU1SZDBKbDhtUUI1aFpz?oc=5",
+      "date": "2026-12-29T16:01:12.000Z",
+      "tags": [
+        "wing"
+      ]
+    },
     {
       "id": "cbaedd2be231",
       "source": "iksurfmag",
@@ -60,6 +109,18 @@
       ]
     },
     {
+      "id": "27caea3c509a",
+      "source": "google_kite",
+      "source_name": "Google News: Kitesurfing",
+      "title": "Alex Pastor during the 2016 IKA Kiteboarding World Championships - Sail-World.com",
+      "snippet": "Alex Pastor during the 2016 IKA Kiteboarding World Championships Sail-World.com",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1qYTVPZzlzQzdrN1R4TDBXcUVGV0FneUVkMGJOMTltbEJUNEgtQnRobGJ0NnYwVGVTSFU3b2Q0QTVoN2RmckU0Mkp6Rk9LcHV2?oc=5",
+      "date": "2026-12-29T08:19:31.000Z",
+      "tags": [
+        "kite"
+      ]
+    },
+    {
       "id": "086535e16d50",
       "source": "google_surf",
       "source_name": "Google News: Surfing",
@@ -72,23 +133,11 @@
       ]
     },
     {
-      "id": "4a386879030d",
-      "source": "google_surf",
-      "source_name": "Google News: Surfing",
-      "title": "El Niño forces WSL to skip Trestles in 2027, raising LA28 questions - Yahoo Sports",
-      "snippet": "El Niño forces WSL to skip Trestles in 2027, raising LA28 questions Yahoo Sports",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQN2VzRHdod3I4VkFGM2ZsbmhpdG9YcVZ1ZWRaT3g5TGEwcFRFMTZnSHJfNXAybXBrcEJ0OUdQVndGRHQzWWotZFd4S1ZVT25sak9FdFF2ck8tdGx0M0I5cTZzZEpsSjZIdzlPNWp5R191bk9YRVB4b2dIMTdRTXhOWm1B?oc=5",
-      "date": "2026-12-28T19:05:22.000Z",
-      "tags": [
-        "surf"
-      ]
-    },
-    {
       "id": "f8f76b12e6f5",
       "source": "google_surf",
       "source_name": "Google News: Surfing",
-      "title": "WSL Drops Lower Trestles From 2027 Championship Tour - SURFER Magazine",
-      "snippet": "WSL Drops Lower Trestles From 2027 Championship Tour SURFER Magazine",
+      "title": "'Very Disappointed': World Surf League Drops Lower Trestles From 2027 Championship Tour Due to El Niño Destruction - SURFER Magazine",
+      "snippet": "'Very Disappointed': World Surf League Drops Lower Trestles From 2027 Championship Tour Due to El Niño Destruction SURFER Magazine",
       "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9hMTRMbkc2WDVXZ3VaakZ5dkR2c2k3clBhS1hjY0NPUS1VaFMwVFY2SDI2OHV5UEl0Ykd1c19ERkFNM0pLcUR6UkdxWERwTzRUSUEtYm56a3dQRWhUOExGY1gtamNlUVdiUjlR?oc=5",
       "date": "2026-12-28T18:32:02.000Z",
       "tags": [
@@ -211,19 +260,6 @@
       ]
     },
     {
-      "id": "fb8e1e044543",
-      "source": "iksurfmag",
-      "source_name": "IKSURFMAG",
-      "title": "720 backroll tail grab",
-      "snippet": "Backroll tail grab snow kite edition! The post 720 backroll tail grab first appeared on IKSURF.",
-      "url": "https://www.iksurfmag.com/kitesurfing-news/2026/12/720-backroll-tail-grab/",
-      "date": "2026-12-27T12:00:00.000Z",
-      "image": "https://www.iksurfmag.com/wp-content/uploads/2026/12/maxresdefault-91.jpg",
-      "tags": [
-        "kite"
-      ]
-    },
-    {
       "id": "9eb243649ee5",
       "source": "windsurf_uk",
       "source_name": "Windsurf Magazine",
@@ -342,42 +378,6 @@
       "date": "2026-12-25T15:30:02.000Z",
       "tags": [
         "wing"
-      ]
-    },
-    {
-      "id": "e199a4485c80",
-      "source": "google_wing",
-      "source_name": "Google News: Wing Foil",
-      "title": "Wing foil surfer rides through tumultuous waves off Long Island during Christmas Eve storm - ABC7 New York",
-      "snippet": "Wing foil surfer rides through tumultuous waves off Long Island during Christmas Eve storm ABC7 New York",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1yVWF4SWhFRm41NklMWHpNd29hNFJRQ0txMjk4RUFKVnEzbEtRWkZUcW1SdHFUcnp1Z0xLdlVLNjUxT1l0a2RYd3dCRVczbkk?oc=5",
-      "date": "2026-12-25T14:42:52.000Z",
-      "tags": [
-        "wing"
-      ]
-    },
-    {
-      "id": "f39ec3753ddb",
-      "source": "google_kite",
-      "source_name": "Google News: Kitesurfing",
-      "title": "Missing Israeli kitesurfer rescued six miles offshore - JNS",
-      "snippet": "Missing Israeli kitesurfer rescued six miles offshore JNS",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPVFhPMDd0MUpGVFpFTWczN2d6TTdEWnFIdTdzd29VZWVJQkxaWTlVdkt2SlRHc0l0MnFVcVB0VWJUeDV4N3VtZlBzb0NiR0Z4cHhvT3JUOEVKbWNGV2RSc2dCQ2pRdzBlRWI1a0VtUnFMVjdyaFp0dmNVNUJ0Wm1mU0ZyZENwLXdLU0JsN3p2QU9CWER1?oc=5",
-      "date": "2026-12-25T10:54:23.000Z",
-      "tags": [
-        "kite"
-      ]
-    },
-    {
-      "id": "14a4592e0854",
-      "source": "google_surf",
-      "source_name": "Google News: Surfing",
-      "title": "Erosion Ran the World Surf League Out of Trestles; What About the Olympics? - The Inertia",
-      "snippet": "Erosion Ran the World Surf League Out of Trestles; What About the Olympics? The Inertia",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPTVdxVkh4STNnZ1NpZFhfU2k4TDh1a3ZCR0I1RTJ1LUpyU21NWUZlRE83RE4yTy1ERFlQVzlDMVR5YkQ5YU1ZaEE0Z1dGSTZZd2tpQmk5ajA3TWVBdndJVDZRSFhHdnN5RXdQRDRROVpoQm9nbGFYV0pEOHExYlByekdBbnp1QlNhekcxbzB4VFVodWdiRHFpNnpJQQ?oc=5",
-      "date": "2026-12-24T16:31:43.000Z",
-      "tags": [
-        "surf"
       ]
     }
   ]
