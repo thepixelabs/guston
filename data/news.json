@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T06:20:16.570Z",
+  "generated_at": "2026-12-30T19:29:19.405Z",
   "source_status": {
     "iksurfmag": "ok",
     "windsurf_uk": "ok",
@@ -8,6 +8,95 @@
     "google_surf": "ok"
   },
   "items": [
+    {
+      "id": "8c18e52e187f",
+      "source": "iksurfmag",
+      "source_name": "IKSURFMAG",
+      "title": "This feeling",
+      "snippet": "Is there a better feeling than flying at sunset? The post This feeling first appeared on IKSURF.",
+      "url": "https://www.iksurfmag.com/kitesurfing-news/2026/12/this-feeling-2/",
+      "date": "2026-12-30T15:00:00.000Z",
+      "image": "https://www.iksurfmag.com/wp-content/uploads/2026/12/maxresdefault-104.jpg",
+      "tags": [
+        "kite"
+      ]
+    },
+    {
+      "id": "79c339a60e3f",
+      "source": "google_surf",
+      "source_name": "Google News: Surfing",
+      "title": "The 10 Most Impactful Surfing Stories of 2026 - The Inertia",
+      "snippet": "The 10 Most Impactful Surfing Stories of 2026 The Inertia",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOVFMyUTFKOEU5bEtpMEg2STR3Zjkxb3Q4SVo0c0N1aHB6cGNqMWtkWjkzT3NGVkV5VmdONU4wTDR1VFJkT2FzMU4xa3N5Nk9oeS1aeVpiOEdOdmcwZ2VPUXFDR011ZDFtb1Q5QUtMZVQzekFiUVZxSXB3MzFuSll4NmdjRQ?oc=5",
+      "date": "2026-12-30T13:36:17.000Z",
+      "tags": [
+        "surf"
+      ]
+    },
+    {
+      "id": "35bae33e46be",
+      "source": "iksurfmag",
+      "source_name": "IKSURFMAG",
+      "title": "SHE IN STORMS: When the Dream Has to Wait, What’s Left?",
+      "snippet": "When the dream has to wait, what’s left? An injury left me with a lot of time and a question I couldn’t avoid: who am I when I can’t do the thing my life revol…",
+      "url": "https://www.iksurfmag.com/kitesurfing-news/2026/12/she-in-storms-when-the-dream-has-to-wait-whats-left/",
+      "date": "2026-12-30T12:00:00.000Z",
+      "image": "https://www.iksurfmag.com/wp-content/uploads/2026/12/maxresdefault-103.jpg",
+      "tags": [
+        "kite"
+      ]
+    },
+    {
+      "id": "419de50fff99",
+      "source": "iksurfmag",
+      "source_name": "IKSURFMAG",
+      "title": "Trying to Walk on Water… Nailed It ‍ #kitesurfing #shorts",
+      "snippet": "Have you tried walking on water? The post Trying to Walk on Water… Nailed It ‍ #kitesurfing #shorts first appeared on IKSURF.",
+      "url": "https://www.iksurfmag.com/kitesurfing-news/2026/12/trying-to-walk-on-water-nailed-it-kitesurfing-shorts/",
+      "date": "2026-12-30T09:00:00.000Z",
+      "image": "https://www.iksurfmag.com/wp-content/uploads/2026/12/maxresdefault-102.jpg",
+      "tags": [
+        "kite"
+      ]
+    },
+    {
+      "id": "6ffa4230e2f2",
+      "source": "windsurf_uk",
+      "source_name": "Windsurf Magazine",
+      "title": "GOYA OBI PRO HARNESS: LET THE RIDERS DO THE TALKING!",
+      "snippet": "GOYA OBI PRO HARNESS: LET THE RIDERS DO THE TALKING! GOYA OBI PRO HARNESS: LET THE RIDERS DO THE TALKING! There’s nothing quite like hearing what the riders th…",
+      "url": "https://www.windsurf.co.uk/goya-obi-pro-harness-let-the-riders-do-the-talking/",
+      "date": "2026-12-30T08:10:37.000Z",
+      "image": "https://www.windsurf.co.uk/wp-content/uploads/2026/11/custom-thruster-5-pro-carbon-haiku-package-hero-gigapixel-low_res-scale-2_00x-800x600.jpg",
+      "tags": [
+        "wind"
+      ]
+    },
+    {
+      "id": "34949aadf21f",
+      "source": "windsurf_uk",
+      "source_name": "Windsurf Magazine",
+      "title": "MIKE BYFIELD: HOOKED ON THE EXTREME",
+      "snippet": "MIKE BYFIELD: HOOKED ON THE EXTREME MIKE BYFIELD: HOOKED ON THE EXTREME Some people look at a forecast showing 60-knot gusts and mast-high waves and start maki…",
+      "url": "https://www.windsurf.co.uk/mike-byfield-hooked-on-the-extreme/",
+      "date": "2026-12-30T07:00:14.000Z",
+      "image": "https://www.windsurf.co.uk/wp-content/uploads/2026/10/D2A6943-800x600.jpg",
+      "tags": [
+        "wind"
+      ]
+    },
+    {
+      "id": "5aa72014f686",
+      "source": "google_surf",
+      "source_name": "Google News: Surfing",
+      "title": "Meet the riders: Cash Eygabroad - Aloha State Daily",
+      "snippet": "Meet the riders: Cash Eygabroad Aloha State Daily",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBIMDhPSmxuZXgzNXVZVUVCVGJva0tybUxoMkpjUGNGN1FQOUk0Y21PLXRDRWl5WEE0UVhwLWRtNk9BSm1jNER1UmxtZk9BbjkwQlhhLVFTMEpZMUpQS0xHTWg2UnhocklPeW5weTFnamZWQUc1V0FRRVNB?oc=5",
+      "date": "2026-12-30T02:00:00.000Z",
+      "tags": [
+        "surf"
+      ]
+    },
     {
       "id": "9f4ae1f413a7",
       "source": "google_kite",
@@ -133,6 +222,18 @@
       ]
     },
     {
+      "id": "4a386879030d",
+      "source": "google_surf",
+      "source_name": "Google News: Surfing",
+      "title": "El Niño forces WSL to skip Trestles in 2027, raising LA28 questions - Yahoo Sports",
+      "snippet": "El Niño forces WSL to skip Trestles in 2027, raising LA28 questions Yahoo Sports",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQN2VzRHdod3I4VkFGM2ZsbmhpdG9YcVZ1ZWRaT3g5TGEwcFRFMTZnSHJfNXAybXBrcEJ0OUdQVndGRHQzWWotZFd4S1ZVT25sak9FdFF2ck8tdGx0M0I5cTZzZEpsSjZIdzlPNWp5R191bk9YRVB4b2dIMTdRTXhOWm1B?oc=5",
+      "date": "2026-12-28T19:05:22.000Z",
+      "tags": [
+        "surf"
+      ]
+    },
+    {
       "id": "f8f76b12e6f5",
       "source": "google_surf",
       "source_name": "Google News: Surfing",
@@ -184,19 +285,6 @@
       ]
     },
     {
-      "id": "309426b342ae",
-      "source": "iksurfmag",
-      "source_name": "IKSURFMAG",
-      "title": "One to add to your Christmas movie night list! Great Bear Lake – A Remote Canadian Kite Adventure",
-      "snippet": "One to watch if you haven’t seen it yet. The post One to add to your Christmas movie night list! Great Bear Lake – A Remote Canadian Kite Adventure first appea…",
-      "url": "https://www.iksurfmag.com/kitesurfing-news/2026/12/one-to-add-to-your-christmas-movie-night-list-great-bear-lake-a-remote-canadian-kite-adventure/",
-      "date": "2026-12-28T09:00:00.000Z",
-      "image": "https://www.iksurfmag.com/wp-content/uploads/2026/12/maxresdefault-94.jpg",
-      "tags": [
-        "kite"
-      ]
-    },
-    {
       "id": "028123dc03dd",
       "source": "windsurf_uk",
       "source_name": "Windsurf Magazine",
@@ -207,44 +295,6 @@
       "image": "https://www.windsurf.co.uk/wp-content/uploads/2026/12/marc-pare-storm-chasing-in-north-1-800x600.jpg",
       "tags": [
         "wind"
-      ]
-    },
-    {
-      "id": "ae9f90013404",
-      "source": "iksurfmag",
-      "source_name": "IKSURFMAG",
-      "title": "Inside the world of Duotone – Into the Canadian wilderness with Shayne McAuley",
-      "snippet": "In this episode, we sit down with Shayne McAulay, a commercial airline pilot with a serious appetite for adventure. Alongside his work in aviation, Shayne flie…",
-      "url": "https://www.iksurfmag.com/kitesurfing-news/2026/12/inside-the-world-of-duotone-into-the-canadian-wilderness-with-shayne-mcauley/",
-      "date": "2026-12-27T18:00:00.000Z",
-      "image": "https://www.iksurfmag.com/wp-content/uploads/2026/12/maxresdefault-93.jpg",
-      "tags": [
-        "kite"
-      ]
-    },
-    {
-      "id": "785b9487e4e9",
-      "source": "iksurfmag",
-      "source_name": "IKSURFMAG",
-      "title": "The Christmas session spot! #kiteboarding #courtintheact #paradise #POV #gopro",
-      "snippet": "Christmas sending! Who else got to ride this christmas? The post The Christmas session spot! #kiteboarding #courtintheact #paradise #POV #gopro first appeared…",
-      "url": "https://www.iksurfmag.com/kitesurfing-news/2026/12/the-christmas-session-spot-kiteboarding-courtintheact-paradise-pov-gopro/",
-      "date": "2026-12-27T15:00:00.000Z",
-      "image": "https://www.iksurfmag.com/wp-content/uploads/2026/12/maxresdefault-92.jpg",
-      "tags": [
-        "kite"
-      ]
-    },
-    {
-      "id": "7f7bc01e841f",
-      "source": "google_wing",
-      "source_name": "Google News: Wing Foil",
-      "title": "Travel delays expected in Los Angeles, New York - The Weather Channel",
-      "snippet": "Travel delays expected in Los Angeles, New York The Weather Channel",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQQWxLTFdRMEJRNVE3ZXpRNjRWV2dJVDZoNE9VdmpkOC1aTUVvVkRDQ1EydmR3TnVVb2x1UmxOR3Q0ekg3eFQ1R0pNV0VYaDNBcC1fbWpoZEgtVXlpc2ljcjIwdWtMU1dMV0RqWlVtZFA5alI2ek5zN21pY1NLTjRXWk0tUkxtZnFzNjhYRVRmOXFxMEdmcDJOcklMNXdzM1FLYWp2U2NhSC0yRFc1U0dOd3Znb0lid2pRck9oYUNnUVdYeGN2?oc=5",
-      "date": "2026-12-27T13:20:50.000Z",
-      "tags": [
-        "wing"
       ]
     },
     {
@@ -328,54 +378,6 @@
       "snippet": "Man rides wing foil during Christmas Eve storm ABC7 Los Angeles",
       "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5jZFgzNTRvd0ZYQ21PWjZWbWRtNEUyR2lxbzFDS2NSYkJvcWRRSE5rbndoS0lqT2U5X0xJaG5xZ25RRUFMN3M0Wkd1b1U?oc=5",
       "date": "2026-12-26T06:14:04.000Z",
-      "tags": [
-        "wing"
-      ]
-    },
-    {
-      "id": "f7caf500c83d",
-      "source": "google_kite",
-      "source_name": "Google News: Kitesurfing",
-      "title": "Kitesurfing and windsurfing on Fuerteventura: schools and prices - Teneriffa News",
-      "snippet": "Kitesurfing and windsurfing on Fuerteventura: schools and prices Teneriffa News",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9uWWRWSnhZNk4tUVB3Ti1IUjVIMVFhSXhncC10TmdWTFJNWUJUWDFIVVVuWWo4dm9VZzNCWVVHcHNxVkhvMjBrVXZ5U0JTSVE4M1JtcDktUHdJNmlMekR3ZDFLV3RUZ0VxcDRlQ0FZTFcxeS1rNE9XejlR?oc=5",
-      "date": "2026-12-26T02:43:22.000Z",
-      "tags": [
-        "kite"
-      ]
-    },
-    {
-      "id": "01f2ee596e70",
-      "source": "google_surf",
-      "source_name": "Google News: Surfing",
-      "title": "Longtime SoCal surf competition abruptly canceled over El Niño fears - New York Post",
-      "snippet": "Longtime SoCal surf competition abruptly canceled over El Niño fears New York Post",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOdmw4TE1RVXE0d1VFRHc0bUNNTjExQk9INWF6cnFCYTNRMk1uZmFpeUNjOEFzZHc3MjFvaFFzbXdkc1EwSjB4c0NRSjR2U1dzcVM4ZUxPWWx3SXVFeDgyZ0JfSEYxanNUOTJYeEFPMmQ5MlpaOGhIdklYQk5kTUwwOEJIX2EtRHJRNEJIV2p4amRaY0FJRnhjU1lqeTlKNUZQbmlqYVFpZEZZMTFXdFFnUTVSN2hXa2RnYzBHY25hTDNYNU0?oc=5",
-      "date": "2026-12-26T01:59:00.000Z",
-      "tags": [
-        "surf"
-      ]
-    },
-    {
-      "id": "8bc406311b2c",
-      "source": "google_kite",
-      "source_name": "Google News: Kitesurfing",
-      "title": "My Hoa International Kiteboarding Competition: Raising the scale, expanding connections. - Vietnam.vn",
-      "snippet": "My Hoa International Kiteboarding Competition: Raising the scale, expanding connections. Vietnam.vn",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNVjVRNUZ4djJFMlJuNjIyTy10SGFMVlVKQk5xNGNOMXJBY19wZHpoeVB6cUNuNF9WTTVDZE5HMVc4NEsxRjBTSFFoZzdwa2ZDallGQmJkNFZEQ1hQQTFzbGZiNGRDRXprZVAxM3RmZzl1QXluR19NSzhpNE12OGF4SlRET2RESEhUdnhxOTlBSVZlVEdlMmc?oc=5",
-      "date": "2026-12-25T23:06:57.000Z",
-      "tags": [
-        "kite"
-      ]
-    },
-    {
-      "id": "d1baa4471abc",
-      "source": "google_wing",
-      "source_name": "Google News: Wing Foil",
-      "title": "'Crazy dude' rides wing foil during Christmas Eve storm - ABC7 Chicago",
-      "snippet": "'Crazy dude' rides wing foil during Christmas Eve storm ABC7 Chicago",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE55bVhVMHVNcW1NQTdyQ2lzcGlVRGJ4MUFMMHYzSXN2VkFwdGpJOVByNnNrd05fdXlYcEJWWHJUaU1pT2JndzVDNFRQeTI0QTZJUlRvUVF3?oc=5",
-      "date": "2026-12-25T15:30:02.000Z",
       "tags": [
         "wing"
       ]
