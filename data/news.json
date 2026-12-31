@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T06:16:30.117Z",
+  "generated_at": "2026-12-31T14:39:34.859Z",
   "source_status": {
     "iksurfmag": "ok",
     "windsurf_uk": "ok",
@@ -9,15 +9,66 @@
   },
   "items": [
     {
+      "id": "6d8ec901d195",
+      "source": "iksurfmag",
+      "source_name": "IKSURFMAG",
+      "title": "Is This Water Even Real? Kitesurfing in Mauritius",
+      "snippet": "The lagoon of Le Morne, Mauritius, is one of the most beautiful in the world. The post Is This Water Even Real? Kitesurfing in Mauritius first appeared on IKSU…",
+      "url": "https://www.iksurfmag.com/kitesurfing-news/2026/12/is-this-water-even-real-kitesurfing-in-mauritius/",
+      "date": "2026-12-31T12:00:00.000Z",
+      "image": "https://www.iksurfmag.com/wp-content/uploads/2026/12/maxresdefault-107.jpg",
+      "tags": [
+        "kite"
+      ]
+    },
+    {
+      "id": "aeeccd83819f",
+      "source": "google_surf",
+      "source_name": "Google News: Surfing",
+      "title": "Meet the riders: Valeska Schneider - Aloha State Daily",
+      "snippet": "Meet the riders: Valeska Schneider Aloha State Daily",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE8yc2diNFlydTNMUTlvcE9mY2ttbDhOQ3NmVTNsY2VISzlnaWdBTmRVOUpQcXFOMHJCYzNoNWFPalJSNTg2Y2tDUnp0YVdXeUNUXzdHZzBzNmVYZWk3WnhJMXQyOW5zTzlqcEs2UHZ2clhHMWc0T1A5X1lOcDdlUQ?oc=5",
+      "date": "2026-12-31T11:00:00.000Z",
+      "tags": [
+        "surf"
+      ]
+    },
+    {
+      "id": "58f3a9642813",
+      "source": "windsurf_uk",
+      "source_name": "Windsurf Magazine",
+      "title": "GERALDTON WAVE RALLY WORLD CHAMPIONSHIPS 2027",
+      "snippet": "GERALDTON WAVE RALLY WORLD CHAMPIONSHIPS 2027 GERALDTON WAVE RALLY WORLD CHAMPIONSHIPS 2027 The 2027 Wave Rally is only a few days away which will take place a…",
+      "url": "https://www.windsurf.co.uk/geraldton-wave-rally-world-championships-2027/",
+      "date": "2026-12-31T08:13:43.000Z",
+      "image": "https://www.windsurf.co.uk/wp-content/uploads/2026/12/D2A2182-800x600.jpg",
+      "tags": [
+        "wind"
+      ]
+    },
+    {
       "id": "66045eed4e56",
       "source": "google_surf",
       "source_name": "Google News: Surfing",
-      "title": "The Philippines Pro Wins 2026 Surf Competition Of The Year - STAB",
-      "snippet": "The Philippines Pro Wins 2026 Surf Competition Of The Year STAB",
+      "title": "Cloud 9 Wins 2026 Surf Contest Of The Year - STAB",
+      "snippet": "Cloud 9 Wins 2026 Surf Contest Of The Year STAB",
       "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQby0teFdFQ0k3WTdXVmh6VkdUUld1X001LUREVlBxbTF0ZWNSN2xfMndhUXJxbXZDek4zZFRzZzN5OElnNWNKNmhQSnZvRzRvV0loUEhHM2VDQjI1d0czRmVFb3lrOXVBVlZxTnVBTGxvUUpJQ0NRMGpOU1h0ZUM0aWctRTRSR2IwVTV6dA?oc=5",
-      "date": "2026-12-31T01:22:04.000Z",
+      "date": "2026-12-31T07:12:16.000Z",
       "tags": [
         "surf"
+      ]
+    },
+    {
+      "id": "6ffa4230e2f2",
+      "source": "windsurf_uk",
+      "source_name": "Windsurf Magazine",
+      "title": "GOYA OBI PRO HARNESS: LET THE RIDERS DO THE TALKING!",
+      "snippet": "GOYA OBI PRO HARNESS: LET THE RIDERS DO THE TALKING! GOYA OBI PRO HARNESS: LET THE RIDERS DO THE TALKING! There’s nothing quite like hearing what the riders th…",
+      "url": "https://www.windsurf.co.uk/goya-obi-pro-harness-let-the-riders-do-the-talking/",
+      "date": "2026-12-31T06:10:37.000Z",
+      "image": "https://www.windsurf.co.uk/wp-content/uploads/2026/11/custom-thruster-5-pro-carbon-haiku-package-hero-gigapixel-low_res-scale-2_00x-800x600.jpg",
+      "tags": [
+        "wind"
       ]
     },
     {
@@ -94,19 +145,6 @@
       "image": "https://www.iksurfmag.com/wp-content/uploads/2026/12/maxresdefault-102.jpg",
       "tags": [
         "kite"
-      ]
-    },
-    {
-      "id": "6ffa4230e2f2",
-      "source": "windsurf_uk",
-      "source_name": "Windsurf Magazine",
-      "title": "GOYA OBI PRO HARNESS: LET THE RIDERS DO THE TALKING!",
-      "snippet": "GOYA OBI PRO HARNESS: LET THE RIDERS DO THE TALKING! GOYA OBI PRO HARNESS: LET THE RIDERS DO THE TALKING! There’s nothing quite like hearing what the riders th…",
-      "url": "https://www.windsurf.co.uk/goya-obi-pro-harness-let-the-riders-do-the-talking/",
-      "date": "2026-12-30T08:10:37.000Z",
-      "image": "https://www.windsurf.co.uk/wp-content/uploads/2026/11/custom-thruster-5-pro-carbon-haiku-package-hero-gigapixel-low_res-scale-2_00x-800x600.jpg",
-      "tags": [
-        "wind"
       ]
     },
     {
@@ -308,19 +346,6 @@
       ]
     },
     {
-      "id": "6066683cee33",
-      "source": "iksurfmag",
-      "source_name": "IKSURFMAG",
-      "title": "720 backroll transition",
-      "snippet": "It’s been snowing lots in Europe, who has managed to get to the mointains? The post 720 backroll transition first appeared on IKSURF.",
-      "url": "https://www.iksurfmag.com/kitesurfing-news/2026/12/720-backroll-transition/",
-      "date": "2026-12-28T15:00:00.000Z",
-      "image": "https://www.iksurfmag.com/wp-content/uploads/2026/12/maxresdefault-96.jpg",
-      "tags": [
-        "kite"
-      ]
-    },
-    {
       "id": "028123dc03dd",
       "source": "windsurf_uk",
       "source_name": "Windsurf Magazine",
@@ -356,30 +381,6 @@
       "image": "https://www.windsurf.co.uk/wp-content/uploads/2026/12/JC2-IMG_6615-800x600.jpg",
       "tags": [
         "wind"
-      ]
-    },
-    {
-      "id": "4b5385fdd18e",
-      "source": "google_wing",
-      "source_name": "Google News: Wing Foil",
-      "title": "New Year's week has three storms we're watching across the country - The Weather Channel",
-      "snippet": "New Year's week has three storms we're watching across the country The Weather Channel",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPRWhQbHlRNWpyTFZNVFhySktXNDk4dlFHY08zUU5yck1oSkszVFFfV1l4VEZwcEVtNlJzaHp0MVhiM2FZXzI0cFR4eDZBa1hvZ1VGLXhHdlZKWGdsWG1wRFE0ZXJBcUdadGM0OUFaM0pyYm9VTEp3a3F6aFhTeVRvVHlkcXhwdDI4NnhFcjRpUEZ5Y1pCRm94SFdxTQ?oc=5",
-      "date": "2026-12-26T20:43:14.000Z",
-      "tags": [
-        "wing"
-      ]
-    },
-    {
-      "id": "6bfda78fb6f5",
-      "source": "google_wing",
-      "source_name": "Google News: Wing Foil",
-      "title": "Wing-foil surfing in a storm - The Weather Channel",
-      "snippet": "Wing-foil surfing in a storm The Weather Channel",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPZnBBYmZGTkM1bkxONnpYS3R2ZG52bHRQQXhLaFJCdHo2V3lKeHNfa29kd0dyWnEzcTBVRW9TMjUta1BIcnUxUFdBeHFqNGxlU3U5Z2xkZERKWDhUdTlYdFF5Vm5fekxrMWFBeWZUaGRFUlA1em9keWlTaERqQ0h4akkxQ1A?oc=5",
-      "date": "2026-12-26T16:34:23.000Z",
-      "tags": [
-        "wing"
       ]
     }
   ]
