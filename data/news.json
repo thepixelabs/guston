@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T19:29:19.405Z",
+  "generated_at": "2026-12-31T06:16:30.117Z",
   "source_status": {
     "iksurfmag": "ok",
     "windsurf_uk": "ok",
@@ -8,6 +8,43 @@
     "google_surf": "ok"
   },
   "items": [
+    {
+      "id": "66045eed4e56",
+      "source": "google_surf",
+      "source_name": "Google News: Surfing",
+      "title": "The Philippines Pro Wins 2026 Surf Competition Of The Year - STAB",
+      "snippet": "The Philippines Pro Wins 2026 Surf Competition Of The Year STAB",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQby0teFdFQ0k3WTdXVmh6VkdUUld1X001LUREVlBxbTF0ZWNSN2xfMndhUXJxbXZDek4zZFRzZzN5OElnNWNKNmhQSnZvRzRvV0loUEhHM2VDQjI1d0czRmVFb3lrOXVBVlZxTnVBTGxvUUpJQ0NRMGpOU1h0ZUM0aWctRTRSR2IwVTV6dA?oc=5",
+      "date": "2026-12-31T01:22:04.000Z",
+      "tags": [
+        "surf"
+      ]
+    },
+    {
+      "id": "5042d6a8d60e",
+      "source": "google_kite",
+      "source_name": "Google News: Kitesurfing",
+      "title": "Kitesurfers Take Unexpected Falls During High Speed Flips - Yahoo",
+      "snippet": "Kitesurfers Take Unexpected Falls During High Speed Flips Yahoo",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQc0RheU4xbk9KLTlhcEpwZUs0X0JoQkNzMkhReDR5cDR1U2hYM1RuYzA4MDJsbHJlaFhFUm94d19TUVVrUzdxM0xZNlRaVDFSYzN0Z3pKdnV0aDRKS3FvV0pvUU5GVndrcnBaaEFEZkdQbjRGOTNjUFRUS0VCQl9kMFVReHZmVG9NbXRaSWxGTlMtbk80YmVJSUZ3?oc=5",
+      "date": "2026-12-30T20:00:29.000Z",
+      "tags": [
+        "kite"
+      ]
+    },
+    {
+      "id": "8ac7c8e4e969",
+      "source": "iksurfmag",
+      "source_name": "IKSURFMAG",
+      "title": "What Do You Want to Be When You Grow Up? ‍ #kitesurfing #shorts",
+      "snippet": "What do you want to be when you grow up? Or do you just not want to grow up? The post What Do You Want to Be When You Grow Up? ‍ #kitesurfing #shorts first app…",
+      "url": "https://www.iksurfmag.com/kitesurfing-news/2026/12/what-do-you-want-to-be-when-you-grow-up-kitesurfing-shorts/",
+      "date": "2026-12-30T18:00:00.000Z",
+      "image": "https://www.iksurfmag.com/wp-content/uploads/2026/12/maxresdefault-105.jpg",
+      "tags": [
+        "kite"
+      ]
+    },
     {
       "id": "8c18e52e187f",
       "source": "iksurfmag",
@@ -210,6 +247,18 @@
       ]
     },
     {
+      "id": "0937e90837a0",
+      "source": "google_wing",
+      "source_name": "Google News: Wing Foil",
+      "title": "Lough Derg RNLI requested to locate and assist a wingsurfer in difficulty - RNLI",
+      "snippet": "Lough Derg RNLI requested to locate and assist a wingsurfer in difficulty RNLI",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPRnpyNXBqVVNFeGIyUGVpRWlQa3BoVGpwVEd0ajdrTzU3TlotR2k0blBLOFhveVc5Z3NBekZ4VUlUbkkwMW9udlRKZEJkN0Z1UlhveFBmTmJxeG9JREtoaXpyNHVOUlhfZnhaeXMyN2FPMHh3R3FyMnd4N2JPQXhQZU1neUl4YzE0aTJyZUxqVDBiRzc5V1Q4bmJoaDQyRVVRX3Y3ajNWY0Zud2xmV2xFQ19Ock5jSFFNS2dnU1dEZw?oc=5",
+      "date": "2026-12-29T08:00:00.000Z",
+      "tags": [
+        "wing"
+      ]
+    },
+    {
       "id": "086535e16d50",
       "source": "google_surf",
       "source_name": "Google News: Surfing",
@@ -272,19 +321,6 @@
       ]
     },
     {
-      "id": "cb88c165e31b",
-      "source": "iksurfmag",
-      "source_name": "IKSURFMAG",
-      "title": "When time stops for a moment #shorts #shortvideo #kitesurfing #kitesurf #kiteboarding",
-      "snippet": "Slowing it down for a moment. The post When time stops for a moment #shorts #shortvideo #kitesurfing #kitesurf #kiteboarding first appeared on IKSURF.",
-      "url": "https://www.iksurfmag.com/kitesurfing-news/2026/12/when-time-stops-for-a-moment-shorts-shortvideo-kitesurfing-kitesurf-kiteboarding/",
-      "date": "2026-12-28T12:00:00.000Z",
-      "image": "https://www.iksurfmag.com/wp-content/uploads/2026/12/maxresdefault-95.jpg",
-      "tags": [
-        "kite"
-      ]
-    },
-    {
       "id": "028123dc03dd",
       "source": "windsurf_uk",
       "source_name": "Windsurf Magazine",
@@ -342,42 +378,6 @@
       "snippet": "Wing-foil surfing in a storm The Weather Channel",
       "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPZnBBYmZGTkM1bkxONnpYS3R2ZG52bHRQQXhLaFJCdHo2V3lKeHNfa29kd0dyWnEzcTBVRW9TMjUta1BIcnUxUFdBeHFqNGxlU3U5Z2xkZERKWDhUdTlYdFF5Vm5fekxrMWFBeWZUaGRFUlA1em9keWlTaERqQ0h4akkxQ1A?oc=5",
       "date": "2026-12-26T16:34:23.000Z",
-      "tags": [
-        "wing"
-      ]
-    },
-    {
-      "id": "4bcb61937fa9",
-      "source": "google_wing",
-      "source_name": "Google News: Wing Foil",
-      "title": "Wing foil surfer rides storm waves in Bellport, Long Island - The Weather Channel",
-      "snippet": "Wing foil surfer rides storm waves in Bellport, Long Island The Weather Channel",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPLTk5TkxJVTUxcFhIcUxFLW56MEh0R2xCTE1aNVU0SzhKRTkwX0dWMlp2dHM0ZjVBdEc5TWtwNjkzdUI4T3VvZXhiOE1UN1lWWWVxeWNFS3dKRHY3bTA1clVHalhTY0lLcHB3ajJJVmctRDB1QjhpMzFubW9vbTF5dkJ0Z28wdkVKQm5vanlOZXQtdUc0NnJpSVZGRGs0RWxL?oc=5",
-      "date": "2026-12-26T16:32:24.000Z",
-      "tags": [
-        "wing"
-      ]
-    },
-    {
-      "id": "fb10a541bb0c",
-      "source": "google_wing",
-      "source_name": "Google News: Wing Foil",
-      "title": "Holiday weekend travel: Rain delays expected in SFO, ATL - The Weather Channel",
-      "snippet": "Holiday weekend travel: Rain delays expected in SFO, ATL The Weather Channel",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQS01MTUtpRFBueVZZaXExZl9BWWpSR2NYLVZ2WjN6MEVnN3VTX1hackJrYzdnSElKSWJXZjNmLVZMQWl2WmNaNXZPaDBXVEpfbEhkcEN4ekZCYV9RY2hSbVBIWmFMdTlZX0NhMmc1MWRFOXJrN28wdk9rTlMwaVdvbzZJYTBoNE1Caks5Y1lVNDJNUVBpeFBvUUdPQ3h6Z0QwRUVUNkFsS1N2Y1JydC1wNGd3?oc=5",
-      "date": "2026-12-26T14:52:34.000Z",
-      "tags": [
-        "wing"
-      ]
-    },
-    {
-      "id": "51de0e14a49e",
-      "source": "google_wing",
-      "source_name": "Google News: Wing Foil",
-      "title": "Man rides wing foil during Christmas Eve storm - ABC7 Los Angeles",
-      "snippet": "Man rides wing foil during Christmas Eve storm ABC7 Los Angeles",
-      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5jZFgzNTRvd0ZYQ21PWjZWbWRtNEUyR2lxbzFDS2NSYkJvcWRRSE5rbndoS0lqT2U5X0xJaG5xZ25RRUFMN3M0Wkd1b1U?oc=5",
-      "date": "2026-12-26T06:14:04.000Z",
       "tags": [
         "wing"
       ]
