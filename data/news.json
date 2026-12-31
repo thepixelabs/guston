@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T14:39:34.859Z",
+  "generated_at": "2026-12-31T23:34:47.805Z",
   "source_status": {
     "iksurfmag": "ok",
     "windsurf_uk": "ok",
@@ -8,6 +8,31 @@
     "google_surf": "ok"
   },
   "items": [
+    {
+      "id": "f9ca184890a5",
+      "source": "iksurfmag",
+      "source_name": "IKSURFMAG",
+      "title": "POV How frothed I am to be back in #capetown! #freerideproject #courtintheact #pov #kiteboarding",
+      "snippet": "When you finally get to send it in your happy place. The post POV How frothed I am to be back in #capetown! #freerideproject #courtintheact #pov #kiteboarding…",
+      "url": "https://www.iksurfmag.com/kitesurfing-news/2026/12/pov-how-frothed-i-am-to-be-back-in-capetown-freerideproject-courtintheact-pov-kiteboarding/",
+      "date": "2026-12-31T15:00:00.000Z",
+      "image": "https://www.iksurfmag.com/wp-content/uploads/2026/12/maxresdefault-106.jpg",
+      "tags": [
+        "kite"
+      ]
+    },
+    {
+      "id": "6bbf3a13886e",
+      "source": "google_surf",
+      "source_name": "Google News: Surfing",
+      "title": "Ukraine’s Head of Surfing on Russia Returning to Competition: ‘It’s Shocking’ - The Inertia",
+      "snippet": "Ukraine’s Head of Surfing on Russia Returning to Competition: ‘It’s Shocking’ The Inertia",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNSjdoc1NJWGIxeFdNSkUyS0V4b3RERmRib0ZDeXROa1hnVE9FMkZQNkJfelVqNm9KQ2U0VE1kbmozRkhXMUt2bG4tdTVhQkxvb0l5NEROQXZ5WEY0VjVTc3dmZFhzNkdOT3M0Sm1BRlhaWDV6SFZITEtBdC1RNUxGM1R2NDR6ellBSTBzbE94aGJhVGMzTWJsT0ZTbTR4ajQ?oc=5",
+      "date": "2026-12-31T14:47:00.000Z",
+      "tags": [
+        "surf"
+      ]
+    },
     {
       "id": "6d8ec901d195",
       "source": "iksurfmag",
@@ -69,18 +94,6 @@
       "image": "https://www.windsurf.co.uk/wp-content/uploads/2026/11/custom-thruster-5-pro-carbon-haiku-package-hero-gigapixel-low_res-scale-2_00x-800x600.jpg",
       "tags": [
         "wind"
-      ]
-    },
-    {
-      "id": "5042d6a8d60e",
-      "source": "google_kite",
-      "source_name": "Google News: Kitesurfing",
-      "title": "Kitesurfers Take Unexpected Falls During High Speed Flips - Yahoo",
-      "snippet": "Kitesurfers Take Unexpected Falls During High Speed Flips Yahoo",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQc0RheU4xbk9KLTlhcEpwZUs0X0JoQkNzMkhReDR5cDR1U2hYM1RuYzA4MDJsbHJlaFhFUm94d19TUVVrUzdxM0xZNlRaVDFSYzN0Z3pKdnV0aDRKS3FvV0pvUU5GVndrcnBaaEFEZkdQbjRGOTNjUFRUS0VCQl9kMFVReHZmVG9NbXRaSWxGTlMtbk80YmVJSUZ3?oc=5",
-      "date": "2026-12-30T20:00:29.000Z",
-      "tags": [
-        "kite"
       ]
     },
     {
@@ -309,18 +322,6 @@
       ]
     },
     {
-      "id": "4a386879030d",
-      "source": "google_surf",
-      "source_name": "Google News: Surfing",
-      "title": "El Niño forces WSL to skip Trestles in 2027, raising LA28 questions - Yahoo Sports",
-      "snippet": "El Niño forces WSL to skip Trestles in 2027, raising LA28 questions Yahoo Sports",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQN2VzRHdod3I4VkFGM2ZsbmhpdG9YcVZ1ZWRaT3g5TGEwcFRFMTZnSHJfNXAybXBrcEJ0OUdQVndGRHQzWWotZFd4S1ZVT25sak9FdFF2ck8tdGx0M0I5cTZzZEpsSjZIdzlPNWp5R191bk9YRVB4b2dIMTdRTXhOWm1B?oc=5",
-      "date": "2026-12-28T19:05:22.000Z",
-      "tags": [
-        "surf"
-      ]
-    },
-    {
       "id": "f8f76b12e6f5",
       "source": "google_surf",
       "source_name": "Google News: Surfing",
@@ -333,16 +334,15 @@
       ]
     },
     {
-      "id": "10ff6afcd717",
-      "source": "iksurfmag",
-      "source_name": "IKSURFMAG",
-      "title": "Tune into our latest Podcast episode!",
-      "snippet": "Check out the latest Duotone Kiteboarding Podcast. The post Tune into our latest Podcast episode! first appeared on IKSURF.",
-      "url": "https://www.iksurfmag.com/kitesurfing-news/2026/12/tune-into-our-latest-podcast-episode-4/",
-      "date": "2026-12-28T18:00:00.000Z",
-      "image": "https://www.iksurfmag.com/wp-content/uploads/2026/12/maxresdefault-97.jpg",
+      "id": "add3c7b5b49a",
+      "source": "google_wing",
+      "source_name": "Google News: Wing Foil",
+      "title": "Here’s your January outlook - The Weather Channel",
+      "snippet": "Here’s your January outlook The Weather Channel",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQTGtnVXlCLW1yNU1wUk95TS05aVRQOFBLM3hPNl9SVWx1cHdZZTRwUkh4N19PTkd1eC1qdzhhZzZHZk5NYXJFdGYxdHdWTzBLMHpKbHIyWk5YbWh1UVMwYlN0ZDVfWDBmQWF4cHRVME1qRG1PTEt5TThnRG1KWTVabVlCaThLczNs?oc=5",
+      "date": "2026-12-28T10:37:20.000Z",
       "tags": [
-        "kite"
+        "wing"
       ]
     },
     {
@@ -371,16 +371,15 @@
       ]
     },
     {
-      "id": "9eb243649ee5",
-      "source": "windsurf_uk",
-      "source_name": "Windsurf Magazine",
-      "title": "CHRISTMAS CRACKER: TIMO MULLEN’S IRISH MISSION",
-      "snippet": "CHRISTMAS CRACKER: TIMO MULLEN'S IRISH MISSION CHRISTMAS CRACKER: TIMO MULLEN’S IRISH MISSION Most people spend the run-up to Christmas panic-buying presents,…",
-      "url": "https://www.windsurf.co.uk/christmas-cracker-timo-mullens-irish-mission/",
-      "date": "2026-12-27T06:01:28.000Z",
-      "image": "https://www.windsurf.co.uk/wp-content/uploads/2026/12/JC2-IMG_6615-800x600.jpg",
+      "id": "2c980a8dd87c",
+      "source": "google_surf",
+      "source_name": "Google News: Surfing",
+      "title": "Licensable picture: Indonesia: Young Surfers Compete In Piasan Musim Children's Surfing Competition In Lhoknga - Reuters Connect",
+      "snippet": "Licensable picture: Indonesia: Young Surfers Compete In Piasan Musim Children's Surfing Competition In Lhoknga Reuters Connect",
+      "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxQVFg3MWZKZWhMc0ExdERDdGJtY2lCcjZOdnF5eWtZMzg4bVZ1RGxxcU43NjUzUG9tZ1hhVUVwWmNnX3hVbzZ1M1NkZlFxUVA2aG4zbkUweVVrNVp2SkcyWEdYUVRwb3V3WVUtN0xFaVE4ejhFaFpXTjFobnRYZ18weDR0RU85ei1nRWYyNVR4UUQ4YkZLam02Y3RsNFB4OXQ2U0xvUkt0R2ZwQnREM05nZ2dWaVlBOFpPSjR6RWZmUEpwTUlGUmdSa1NEVERVbmFfTUtld0QxejZoRVdHNlZsTmJWZElUZEw1NkNSVzI3RlFCZ0VrSGJmVm5HcEFwVXRvZDQtOVQxUlpWc2MyWE1Hd0hB?oc=5",
+      "date": "2026-12-27T07:41:00.000Z",
       "tags": [
-        "wind"
+        "surf"
       ]
     }
   ]
