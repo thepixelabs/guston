@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T19:50:01.656Z",
+  "generated_at": "2027-01-02T06:06:52.380Z",
   "source_status": {
     "iksurfmag": "ok",
     "windsurf_uk": "ok",
@@ -8,6 +8,18 @@
     "google_surf": "ok"
   },
   "items": [
+    {
+      "id": "95c9153dc56e",
+      "source": "google_surf",
+      "source_name": "Google News: Surfing",
+      "title": "2026 Surfing Year in Review: World Titles, El Niño Swells & Changing Coastlines in Orange County - lagunabeachindy.com",
+      "snippet": "2026 Surfing Year in Review: World Titles, El Niño Swells & Changing Coastlines in Orange County lagunabeachindy.com",
+      "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxOc0RHYlRHRURTMWxEVkg4V1M4MU9PNWVqRk85Z1RBOE9ILUtMdUhhLUkzUWZTMU5id1Frdl8wU0VkYlh0d20zaDZhYTQxMVdNSy0zQXdFNi01Q2o2UzkwdGZIVmJSZHQ5dlJseW5ZSlVnbzRncEZuOTlkNHZNSk5QbUJfRU1WZkRiSThkNDlUemdOdWczVHBmRWc4eENQVWtkaEJ3aGJPM2pBTHo4UlRaWF9OckRSYnlwMHVDQl9wWG92RS1NUzNNeFN2b3kyQUNzVVhCd0ZIdXVhdWx1S182TkZCOUNXdm1EOGNhU1RweW9sT09yVERfOWhRRThkQktCQUxvbQ?oc=5",
+      "date": "2027-01-01T23:18:00.000Z",
+      "tags": [
+        "surf"
+      ]
+    },
     {
       "id": "37f723556978",
       "source": "iksurfmag",
@@ -160,6 +172,18 @@
       ]
     },
     {
+      "id": "84d93fae797f",
+      "source": "google_surf",
+      "source_name": "Google News: Surfing",
+      "title": "Sky Brown pushes women's surfing forward with a unique backflip - Red Bull",
+      "snippet": "Sky Brown pushes women's surfing forward with a unique backflip Red Bull",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBWSHl2eXloODNWQWV1TGphZVlqUDZsZmQzb1Q1YzZLN0FwTEpjT1pPM1k2S1lWSW1udlc4YV94QU9YekdRNG51cFNReTJtSGszb0xwZUpJa2tSV2NhZ2wyajZYWDdSQVk?oc=5",
+      "date": "2026-12-31T00:48:00.000Z",
+      "tags": [
+        "surf"
+      ]
+    },
+    {
       "id": "8ac7c8e4e969",
       "source": "iksurfmag",
       "source_name": "IKSURFMAG",
@@ -274,18 +298,6 @@
       ]
     },
     {
-      "id": "d7daaf4c5873",
-      "source": "google_wing",
-      "source_name": "Google News: Wing Foil",
-      "title": "Maui Surfer Catches Air While Riding Hydrofoil Board Across Ocean Waves - Yahoo",
-      "snippet": "Maui Surfer Catches Air While Riding Hydrofoil Board Across Ocean Waves Yahoo",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOQTc0cmNQVlAyQVJtdUJhVG9VYUszNExaVEJKM1RLNm5TbXkxbFIwYnFQbi05TUQ2VHBkdnRpdU9RMXl6ZHdCLUR3ZHZIeURfblhaaE1VeEV1YVZudWxfbjJRalNDZnNfWHhOR0kzSHBicm5BVkpmalBGS0pGTU1SZDBKbDhtUUI1aFpz?oc=5",
-      "date": "2026-12-29T16:01:12.000Z",
-      "tags": [
-        "wing"
-      ]
-    },
-    {
       "id": "e15631f01a09",
       "source": "google_kite",
       "source_name": "Google News: Kitesurfing",
@@ -310,6 +322,18 @@
       ]
     },
     {
+      "id": "0937e90837a0",
+      "source": "google_wing",
+      "source_name": "Google News: Wing Foil",
+      "title": "Lough Derg RNLI requested to locate and assist a wingsurfer in difficulty - RNLI",
+      "snippet": "Lough Derg RNLI requested to locate and assist a wingsurfer in difficulty RNLI",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPRnpyNXBqVVNFeGIyUGVpRWlQa3BoVGpwVEd0ajdrTzU3TlotR2k0blBLOFhveVc5Z3NBekZ4VUlUbkkwMW9udlRKZEJkN0Z1UlhveFBmTmJxeG9JREtoaXpyNHVOUlhfZnhaeXMyN2FPMHh3R3FyMnd4N2JPQXhQZU1neUl4YzE0aTJyZUxqVDBiRzc5V1Q4bmJoaDQyRVVRX3Y3ajNWY0Zud2xmV2xFQ19Ock5jSFFNS2dnU1dEZw?oc=5",
+      "date": "2026-12-29T08:00:00.000Z",
+      "tags": [
+        "wing"
+      ]
+    },
+    {
       "id": "086535e16d50",
       "source": "google_surf",
       "source_name": "Google News: Surfing",
@@ -317,18 +341,6 @@
       "snippet": "Meet the riders: Lenny Weinhold Aloha State Daily",
       "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBuX200RDc5TnFMR0NrU09teEtyZ2VPanlyNDBkVU9seDNvVUh1U2VQc2loSUlsNlRKRFZRMU1LdFQ1Ym55YUp5LUMwN292T1ZwbFVWNG1vSnR6U1BmUFZiUWFadzlENUNIQmRhYjVGZmlCSDAwZ2JKMjJ3?oc=5",
       "date": "2026-12-29T00:00:00.000Z",
-      "tags": [
-        "surf"
-      ]
-    },
-    {
-      "id": "f8f76b12e6f5",
-      "source": "google_surf",
-      "source_name": "Google News: Surfing",
-      "title": "'Very Disappointed': World Surf League Drops Lower Trestles From 2027 Championship Tour Due to El Niño Destruction - SURFER Magazine",
-      "snippet": "'Very Disappointed': World Surf League Drops Lower Trestles From 2027 Championship Tour Due to El Niño Destruction SURFER Magazine",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9hMTRMbkc2WDVXZ3VaakZ5dkR2c2k3clBhS1hjY0NPUS1VaFMwVFY2SDI2OHV5UEl0Ykd1c19ERkFNM0pLcUR6UkdxWERwTzRUSUEtYm56a3dQRWhUOExGY1gtamNlUVdiUjlR?oc=5",
-      "date": "2026-12-28T18:32:02.000Z",
       "tags": [
         "surf"
       ]
@@ -368,18 +380,6 @@
       "date": "2026-12-27T13:08:03.000Z",
       "tags": [
         "wing"
-      ]
-    },
-    {
-      "id": "2c980a8dd87c",
-      "source": "google_surf",
-      "source_name": "Google News: Surfing",
-      "title": "Licensable picture: Indonesia: Young Surfers Compete In Piasan Musim Children's Surfing Competition In Lhoknga - Reuters Connect",
-      "snippet": "Licensable picture: Indonesia: Young Surfers Compete In Piasan Musim Children's Surfing Competition In Lhoknga Reuters Connect",
-      "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxQVFg3MWZKZWhMc0ExdERDdGJtY2lCcjZOdnF5eWtZMzg4bVZ1RGxxcU43NjUzUG9tZ1hhVUVwWmNnX3hVbzZ1M1NkZlFxUVA2aG4zbkUweVVrNVp2SkcyWEdYUVRwb3V3WVUtN0xFaVE4ejhFaFpXTjFobnRYZ18weDR0RU85ei1nRWYyNVR4UUQ4YkZLam02Y3RsNFB4OXQ2U0xvUkt0R2ZwQnREM05nZ2dWaVlBOFpPSjR6RWZmUEpwTUlGUmdSa1NEVERVbmFfTUtld0QxejZoRVdHNlZsTmJWZElUZEw1NkNSVzI3RlFCZ0VrSGJmVm5HcEFwVXRvZDQtOVQxUlpWc2MyWE1Hd0hB?oc=5",
-      "date": "2026-12-27T07:41:00.000Z",
-      "tags": [
-        "surf"
       ]
     }
   ]
