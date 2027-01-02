@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-02T06:06:52.380Z",
+  "generated_at": "2027-01-02T13:39:50.330Z",
   "source_status": {
     "iksurfmag": "ok",
     "windsurf_uk": "ok",
@@ -8,6 +8,31 @@
     "google_surf": "ok"
   },
   "items": [
+    {
+      "id": "6840de8ef575",
+      "source": "google_surf",
+      "source_name": "Google News: Surfing",
+      "title": "Carte Blanche coming up: Surfing the Dungeons - The South African",
+      "snippet": "Carte Blanche coming up: Surfing the Dungeons The South African",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOM1FiR3NsakN3TzBjaGZFX09KODYxV29kNWlyV1k0OWxwY1loTW45TjhxR0R5b2Z1YzBhcDNpNTFVNW9TbUliblctcjBvUkp6UkQ5b2MxYWV4aW03Qm1EXzZRcncwS3djbEVLTUVyZlNyU01kM0VuZEV4Z2h4a3ZyUUVOWDZZbjV2TFpoam91aDljSU0wT0F3cVc5Sld4ZGtI?oc=5",
+      "date": "2027-01-02T09:32:17.000Z",
+      "tags": [
+        "surf"
+      ]
+    },
+    {
+      "id": "58f9540a533d",
+      "source": "iksurfmag",
+      "source_name": "IKSURFMAG",
+      "title": "SHE IN STORMS: Big Wave Surfing and Safety",
+      "snippet": "Learning what to do when someone is in trouble is part of being out there together. No matter the size of the waves. This video shares my B.W.R.A.G First Respo…",
+      "url": "https://www.iksurfmag.com/kitesurfing-news/2027/01/she-in-storms-big-wave-surfing-and-safety/",
+      "date": "2027-01-02T09:30:00.000Z",
+      "image": "https://www.iksurfmag.com/wp-content/uploads/2027/01/maxresdefault-3.jpg",
+      "tags": [
+        "kite"
+      ]
+    },
     {
       "id": "95c9153dc56e",
       "source": "google_surf",
@@ -147,18 +172,6 @@
       ]
     },
     {
-      "id": "66045eed4e56",
-      "source": "google_surf",
-      "source_name": "Google News: Surfing",
-      "title": "Cloud 9 Wins 2026 Surf Contest Of The Year - STAB",
-      "snippet": "Cloud 9 Wins 2026 Surf Contest Of The Year STAB",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQby0teFdFQ0k3WTdXVmh6VkdUUld1X001LUREVlBxbTF0ZWNSN2xfMndhUXJxbXZDek4zZFRzZzN5OElnNWNKNmhQSnZvRzRvV0loUEhHM2VDQjI1d0czRmVFb3lrOXVBVlZxTnVBTGxvUUpJQ0NRMGpOU1h0ZUM0aWctRTRSR2IwVTV6dA?oc=5",
-      "date": "2026-12-31T07:12:16.000Z",
-      "tags": [
-        "surf"
-      ]
-    },
-    {
       "id": "6ffa4230e2f2",
       "source": "windsurf_uk",
       "source_name": "Windsurf Magazine",
@@ -285,19 +298,6 @@
       ]
     },
     {
-      "id": "320145df2263",
-      "source": "iksurfmag",
-      "source_name": "IKSURFMAG",
-      "title": "Tail grab",
-      "snippet": "Tail grab in the fresh snow. The post Tail grab first appeared on IKSURF.",
-      "url": "https://www.iksurfmag.com/kitesurfing-news/2026/12/tail-grab/",
-      "date": "2026-12-29T18:00:00.000Z",
-      "image": "https://www.iksurfmag.com/wp-content/uploads/2026/12/maxresdefault-101.jpg",
-      "tags": [
-        "kite"
-      ]
-    },
-    {
       "id": "e15631f01a09",
       "source": "google_kite",
       "source_name": "Google News: Kitesurfing",
@@ -346,18 +346,6 @@
       ]
     },
     {
-      "id": "add3c7b5b49a",
-      "source": "google_wing",
-      "source_name": "Google News: Wing Foil",
-      "title": "Here’s your January outlook - The Weather Channel",
-      "snippet": "Here’s your January outlook The Weather Channel",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQTGtnVXlCLW1yNU1wUk95TS05aVRQOFBLM3hPNl9SVWx1cHdZZTRwUkh4N19PTkd1eC1qdzhhZzZHZk5NYXJFdGYxdHdWTzBLMHpKbHIyWk5YbWh1UVMwYlN0ZDVfWDBmQWF4cHRVME1qRG1PTEt5TThnRG1KWTVabVlCaThLczNs?oc=5",
-      "date": "2026-12-28T10:37:20.000Z",
-      "tags": [
-        "wing"
-      ]
-    },
-    {
       "id": "028123dc03dd",
       "source": "windsurf_uk",
       "source_name": "Windsurf Magazine",
@@ -380,6 +368,18 @@
       "date": "2026-12-27T13:08:03.000Z",
       "tags": [
         "wing"
+      ]
+    },
+    {
+      "id": "04b8aecb0355",
+      "source": "google_surf",
+      "source_name": "Google News: Surfing",
+      "title": "Licensable picture: Indonesia: Young Surfers Compete In Piasan Musim Children's Surfing Competition In Lhoknga - Reuters Connect",
+      "snippet": "Licensable picture: Indonesia: Young Surfers Compete In Piasan Musim Children's Surfing Competition In Lhoknga Reuters Connect",
+      "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxNOGJfT0ZhdndURjBLRlVuUW9vaXhERkFXZ3pUNFB4TkZzNlpyVThYRW1PaXY5OWFTY1FqeWdEQ3VWQV9tUDNFVjc5clpvZnBlN18yeHBZREg5eG1HY3FPY1Y2VHFMYWxKMV9WVGRDbEM3WnlwUmgxUEV2LVVydXVITWwxel8tYkRDVE1UeHNEVDBlUzJDUFM2QmN6MWZlRWZfUGlJTURrdkI4N2RiMnB6Y3hLaGMxU0RIMWFucWJ2X3dJU3dMQ1hUbUFkS0M0NUhEbXZPX3p4VXBVT3ZpelBWbks3TFFGY0RNVlp5THVtMG5HM2hWWkYtSndXVDNRSV9wUUJ5Mnc3R0I1SkVEWGVNdDdB?oc=5",
+      "date": "2026-12-27T07:41:00.000Z",
+      "tags": [
+        "surf"
       ]
     }
   ]
